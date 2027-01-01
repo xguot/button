@@ -1,8 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="Button site icon">
-  <circle cx="12" cy="18" r="5" fill="#c67c47"/>
-  <circle cx="20.5" cy="18.5" r="4.2" fill="#7390a3"/>
-  <circle cx="9.2" cy="12" r="1.9" fill="#c67c47"/>
-  <circle cx="14.2" cy="10.8" r="1.9" fill="#c67c47"/>
-  <circle cx="19" cy="12.2" r="1.7" fill="#7390a3"/>
-  <circle cx="23.5" cy="13.4" r="1.6" fill="#7390a3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="Two-tone paw print">
+  <style>
+    svg { fill: #5e788a; color: #b06e3f; }
+    @media (prefers-color-scheme: dark) {
+      svg { fill: #89a8ba; color: #d89763; }
+    }
+  </style>
+  <g transform="rotate(9 16 16)">
+    <g fill="currentColor">
+      <ellipse cx="4.5" cy="14" rx="3.1" ry="4.3" transform="rotate(-27 4.5 14)"/>
+      <ellipse cx="11.7" cy="7" rx="3.35" ry="4.9" transform="rotate(-9 11.7 7)"/>
+    </g>
+    <ellipse cx="20.3" cy="7" rx="3.35" ry="4.9" transform="rotate(9 20.3 7)"/>
+    <ellipse cx="27.5" cy="14" rx="3.1" ry="4.3" transform="rotate(27 27.5 14)"/>
+    <path d="M16 14c-4 0-5.1 3.9-8.1 6.8C3 25.6 6.6 31.6 12 29.5c3.2-1.2 4.8-1.2 8 0 5.4 2.1 9-3.9 4.1-8.7C21.1 17.9 20 14 16 14Z"/>
+    <path fill="currentColor" d="M16 14c-4 0-5.1 3.9-8.1 6.8C3 25.6 6.6 31.6 12 29.5c1.6-.6 2.8-.9 4-.9C12 23 20 20 16 14Z"/>
+  </g>
 </svg>
