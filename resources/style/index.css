@@ -142,7 +142,23 @@ nav#main {
   transition: color 0.18s ease, transform 0.18s ease;
 }
 
-.home-links a.home-link--resume { --home-icon-color: var(--shiba-coat); }
+.home-intro h1 sup {
+  font: 400 0.8rem/0 var(--sans);
+  letter-spacing: 0;
+  margin-left: 0.15em;
+  vertical-align: super;
+}
+
+.home-intro h1 sup a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 1.5rem;
+  min-height: 1.5rem;
+  text-decoration: none;
+}
+
+.home-links a.home-link--cv { --home-icon-color: var(--shiba-coat); }
 .home-links a.home-link--intern { --home-icon-color: var(--link); }
 .home-links a.home-link--email  { --home-icon-color: var(--button-merle); }
 

@@ -1,37 +1,24 @@
 #+title: Internships
 #+setupfile: setup.org
-#+description: Internship history and projects by [Your Name].
+#+description: Healthcare policy and research internships held by Ruoyu (Lucy) Wu.
 
-Selected internships and team projects. Replace the placeholder entries below with your own terms, teams, and highlights.
-
-* [Intern Role] — [Company]
+* U.S. Government Accountability Office (GAO) — Health Care Team
   :PROPERTIES:
-  :CUSTOM_ID: intern-one
+  :CUSTOM_ID: gao
   :END:
 
-/[Location] · [Summer Year]/
+/Student Trainee / Healthcare Policy Intern · Washington, DC · May 2026–Aug 2026/
 
-- *Team:* [Team or group name]
-- [Main project you delivered during the internship.]
-- [Measurable outcome, presentation, or follow-on work.]
+- Reconciled Medicare appeal and dispute datasets across CMS regions (2018–present) from BFCC-QIO contractors (Acentra and Commence) in a standardized Excel matrix, resolving statutory anomalies across BIPA, Grijalva, and Weichardt categories.
+- Interviewed external stakeholders (CMS officials, Booz Allen Hamilton, American Hospital Association) and synthesized beneficiary findings into verified federal oversight write-ups.
+- Cross-checked quantitative metrics and statutory citations against CMS manuals, Statements of Work, and federal case law.
 
-* [Intern Role] — [Company]
+* UVA Office of the Vice President for Research (OVPR)
   :PROPERTIES:
-  :CUSTOM_ID: intern-two
+  :CUSTOM_ID: ovpr
   :END:
 
-/[Location] · [Summer Year]/
+/Research Communication Intern · Charlottesville, VA · Aug 2026–Dec 2026/
 
-- *Team:* [Team or group name]
-- [Core task or problem solved.]
-- [Key takeaway or skill developed.]
-
-* [Intern Role] — [Organization]
-  :PROPERTIES:
-  :CUSTOM_ID: intern-three
-  :END:
-
-/[Location] · [Term Year]/
-
-- [Summary of responsibilities and project scope.]
-- [Outcome or deliverable.]
+- Synthesized scientific and public health literature into briefings, newsletters, web commentary, and data visuals for leadership and external audiences.
+- Coordinated logistics, registration, and outreach for university-wide research forums and seminars.

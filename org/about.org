@@ -1,8 +1,8 @@
 #+title: About
 #+setupfile: setup.org
-#+description: About [Your Name], Button (2-year-old female Sheltie, 20 lbs), and her 40 lb male Shiba Inu brother.
+#+description: About Ruoyu (Lucy) Wu, Button (2-year-old female Sheltie, 20 lbs), and her 40 lb male Shiba Inu brother.
 
-A short note about me outside of work, along with the two dogs who run the site.
+I’m Ruoyu (Lucy) Wu, a Public Policy and Leadership student at the University of Virginia’s Frank Batten School (Class of 2028), focused on health policy, economics, and federal oversight.
 
 * The Crew
   :PROPERTIES:
@@ -82,11 +82,13 @@ A short note about me outside of work, along with the two dogs who run the site.
   :CUSTOM_ID: contact
   :END:
 
-[[mailto:you@example.com][Email]] · [[https://www.linkedin.com][LinkedIn]]
+For full background and education, see my [[file:cv.org][curriculum vitae]] ([[./Ruoyu_Wu_CV.pdf][PDF]]).
+
+[[mailto:llucywuu@gmail.com][Email]]
 
 * This Site
   :PROPERTIES:
   :CUSTOM_ID: colophon
   :END:
 
-Written in Org mode and published with Emacs.
+Written in Org mode and published with Emacs. [[https://github.com/xguot/button][Source]].

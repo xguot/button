@@ -1,35 +1,48 @@
 #+title: Experience
 #+setupfile: setup.org
-#+description: Work experience and roles held by [Your Name].
+#+description: Research, teaching, and leadership experience of Ruoyu (Lucy) Wu.
 
-Overview of full-time, part-time, and campus work experience. Replace the placeholder entries below with your actual roles and dates.
-
-* [Role Title] — [Company]
+* Teaching & Research
   :PROPERTIES:
-  :CUSTOM_ID: role-one
+  :CUSTOM_ID: research
   :END:
 
-/[Location] · [Month Year – Present]/
+** UVA Department of Statistics
+/Teaching Assistant (STAT 2120) & Grader (STAT 1601) · Aug 2026–Present/
 
-- [Key responsibility, system, or program you owned.]
-- [Concrete result, metric, or cross-team milestone.]
-- [Tools, methods, or domain areas.]
+- Lead weekly R analysis labs for *50+* undergraduates in hypothesis testing, survey methods, and empirical modeling; grade *400+* weekly technical submissions.
 
-* [Role Title] — [Organization]
+** Erisir Lab, University of Virginia
+/Undergraduate Researcher & IACUC-Approved Animal Handler · Oct 2025–Present/
+
+- Execute 3D ultrastructural reconstruction in PyReconstruct and Blender, classifying *100+* synaptic terminals in visual-pathway research alongside tissue processing and behavioral testing under federal compliance protocols.
+
+* Leadership & Innovation
   :PROPERTIES:
-  :CUSTOM_ID: role-two
+  :CUSTOM_ID: leadership
   :END:
 
-/[Location] · [Month Year – Month Year]/
+** Frugal Innovation in Sustainable Healthcare (FISH)
+/Design Team Lead, Clinical Systems · Nov 2025–May 2026/
 
-- [What you built, managed, or supported.]
-- [Measured outcome or takeaway.]
+- Led clinical systems design for an automated pill dispenser for early-stage Parkinson’s patients, evaluating FDA Class I pathways, patent barriers, and sourcing to hit a *sub-$50* unit cost versus $100–$2,000 commercial devices.
 
-* Skills & Tools
+** Cube360 at UVA
+/Vice President (prev. Director of Fundraising and Grant Writing) · Jan 2026–Present/
+
+- Secured *$6,309.88* in Jefferson Trust Flash Funding for CalmSphere and co-negotiated an MOU with a Municipal Assembly in Opembo, Ghana, for a 1.46-acre rural outpatient clinic site.
+
+** Karsh Institute of Democracy
+/Civic Cornerstone Fellow · Spring 2026–Present/
+
+- Facilitated structured, cross-ideological policy dialogues across *400+* students using conflict-resolution frameworks.
+
+* Skills & Certifications
   :PROPERTIES:
   :CUSTOM_ID: skills
   :END:
 
-- *Domains:* [Area one], [Area two], [Area three]
-- *Tools:* [Tool one], [Tool two], [Tool three]
-- *Languages:* [Language one], [Language two]
+- *Tools:* Excel, Word, Office 365, R (RStudio), Stata, Python, Qualtrics, WordPress, Adobe Illustrator.
+- *Policy & research:* Medicare/CMS oversight, FDA and drug policy analysis, legislation tracking, primary-source fact-checking, policy memos and briefings, data visualization.
+- *Certifications:* American Red Cross BLS & CPR/AED; EMT coursework.
+- *Languages:* English (native), Mandarin Chinese (fluent).

@@ -149,7 +149,7 @@
       grassLight: parseHex(cs.getPropertyValue("--grass-light"), dark ? [165, 207, 192] : [122, 163, 145]),
       ball: parseHex(cs.getPropertyValue("--ball-accent"), dark ? [222, 122, 106] : [186, 88, 73]),
       linkTints: {
-        resume: parseHex(cs.getPropertyValue("--shiba-coat"), [168, 95, 48]),
+        cv: parseHex(cs.getPropertyValue("--shiba-coat"), [168, 95, 48]),
         intern: parseHex(cs.getPropertyValue("--grass-mid"), [78, 120, 102]),
         email: parseHex(cs.getPropertyValue("--button-merle"), [85, 106, 120])
       }
@@ -563,9 +563,9 @@
     }
 
     if (linksWrap) {
-      const gaze = {resume: -0.9, intern: 0, email: 0.9};
+      const gaze = {cv: -0.9, intern: 0, email: 0.9};
       for (const [sel, kind] of [
-        [".home-link--resume", "resume"],
+        [".home-link--cv", "cv"],
         [".home-link--intern", "intern"],
         [".home-link--email", "email"]
       ]) {

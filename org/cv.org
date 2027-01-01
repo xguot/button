@@ -1,0 +1,53 @@
+#+title: Curriculum Vitae
+#+setupfile: setup.org
+#+description: Curriculum Vitae of Ruoyu (Lucy) Wu — Public Policy and Leadership at the University of Virginia.
+
+#+begin_export html
+<p>
+  <a class="btn" href="./Ruoyu_Wu_CV.pdf">Download CV (PDF)</a>
+</p>
+#+end_export
+
+*Ruoyu (Lucy) Wu* \\
+B.A. candidate in Public Policy and Leadership, University of Virginia \\
+[[mailto:llucywuu@gmail.com][llucywuu@gmail.com]] · Gainesville, VA \\
+/Health policy; health economics; federal oversight and regulation./
+
+* Education
+  :PROPERTIES:
+  :CUSTOM_ID: education
+  :END:
+
+#+begin_export html
+<div class="cv-item">
+  <div class="cv-heading">
+    <strong>University of Virginia</strong>
+    <span class="cv-date">Expected May 2028</span>
+  </div>
+  <div class="cv-sub">
+    <span>B.A. in Public Policy and Leadership, Frank Batten School · GPA: 3.751 / 4.000</span>
+    <span class="cv-loc">Charlottesville, VA</span>
+  </div>
+</div>
+#+end_export
+
+- *Honors:* Dean’s List (3 semesters); Alpha Alpha Alpha (Tri-Alpha) First-Generation Honor Society; Karsh Civic Cornerstone Fellow.
+- *Coursework & policy work:* Economics of Public Policy, Research Methods & Data Analysis (R, Stata, Python); legislative memo on MOTA 2.0 (methadone prescribing); evaluated 340B drug pricing and state Certificate of Need (CON) barriers.
+
+* Policy & Research Experience
+  :PROPERTIES:
+  :CUSTOM_ID: experience
+  :END:
+
+- See [[file:internships.org][internships]] for *U.S. GAO* and *UVA OVPR*.
+- See [[file:experience.org][experience]] for *UVA Statistics*, *Erisir Lab*, *FISH*, *Cube360*, and *Karsh Institute*.
+
+* Skills, Certifications & Languages
+  :PROPERTIES:
+  :CUSTOM_ID: skills
+  :END:
+
+- *Tools:* Excel, Word, Office 365, R (RStudio), Stata, Python, Qualtrics, WordPress, Adobe Illustrator.
+- *Policy & research:* Medicare/CMS oversight, FDA and drug policy analysis, legislation tracking, primary-source fact-checking, policy memo and briefing writing, data visualization.
+- *Certifications:* American Red Cross BLS & CPR/AED; EMT coursework.
+- *Languages:* English (native), Mandarin Chinese (fluent).

@@ -1,11 +1,12 @@
 #+title: button
 #+options: toc:nil num:nil
 
-Personal site covering work experience and internships, with Button (a 2-year-old, 20 lb Sheltie) and a 40 lb Shiba Inu as the site mascots.
+Personal site for Ruoyu (Lucy) Wu, covering health policy internships and experience, with Button (20 lb Sheltie) and a 40 lb Shiba Inu as site mascots.
 
-Requires Emacs 28+, =htmlize=, and Make (=python3= to preview).
+Requires Emacs 28+, =htmlize=, and Make (=python3= to preview, =pdflatex= for the CV).
 
 #+begin_src sh
 make serve    # build and preview at localhost:8000
 make check    # build and check links/assets
+make cv       # rebuild CV PDF into static/
 #+end_src

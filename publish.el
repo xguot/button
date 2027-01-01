@@ -36,10 +36,10 @@
   (file-name-directory (expand-file-name (or load-file-name buffer-file-name))))
 (defconst site-org-dir (expand-file-name "org/" site-root))
 (defconst site-public-dir (expand-file-name "public/" site-root))
-(defconst site-url "https://example.com")
-(defconst site-title "[Your Name]")
+(defconst site-url "https://xguot.github.io/button")
+(defconst site-title "Ruoyu (Lucy) Wu")
 (defconst site-default-description
-  "Personal site covering work experience and internships, featuring Button (Sheltie, 20 lbs) and her Shiba Inu brother (40 lbs).")
+  "Ruoyu (Lucy) Wu — public policy and leadership at the University of Virginia, focused on health policy, economics, and federal oversight.")
 
 (defun site-esc (s)
   (xml-escape-string (or s "")))
@@ -71,6 +71,7 @@
    ((string-prefix-p "experience" rel-org-path) "experience")
    ((string-prefix-p "internships" rel-org-path) "internships")
    ((string-prefix-p "about" rel-org-path) "about")
+   ((string-prefix-p "cv" rel-org-path) "cv")
    (t "")))
 
 (defun site-read-org-metadata (file)
@@ -91,8 +92,8 @@
         (list :file file :title title :description description)))))
 
 (defun site-build-nav-html (root active)
-  (let ((items `(("experience"  "Experience"  ,(concat root "/experience.html")  "Work experience")
-                 ("internships" "Internships" ,(concat root "/internships.html") "Internships and team projects")
+  (let ((items `(("experience"  "Experience"  ,(concat root "/experience.html")  "Research, teaching, and leadership")
+                 ("internships" "Internships" ,(concat root "/internships.html") "Healthcare policy and research internships")
                  ("about"       "About"       ,(concat root "/about.html")       "About, dogs, and contact"))))
     (concat
      "<a class=\"skip-link\" href=\"#content\">Skip to content</a>\n"
@@ -109,13 +110,13 @@
                 items "\n")
      "\n  </div>\n</nav>\n")))
 
-(defun site-build-postamble-html (_root)
+(defun site-build-postamble-html (root)
   (concat
    "<div class=\"footer-row\">\n"
    (format "<p class=\"author\">© 2027 %s</p>\n" (site-esc site-title))
    "<nav class=\"footer-links\" aria-label=\"Contact\">"
-   "<a href=\"mailto:you@example.com\">Email</a>"
-   "<a href=\"https://www.linkedin.com\" rel=\"noreferrer external\">LinkedIn</a>"
+   "<a href=\"mailto:llucywuu@gmail.com\">Email</a>"
+   (format "<a href=\"%s/Ruoyu_Wu_CV.pdf\">CV</a>" root)
    "</nav>\n</div>"))
 
 (defun site-asset-version (path)
@@ -277,7 +278,8 @@
         (html-files (directory-files-recursively site-public-dir "\\.html$")))
     (cl-flet ((fail (fmt &rest args) (push (apply #'format fmt args) errs)))
       (dolist (rel '(".nojekyll" "index.html" "experience.html" "internships.html"
-                     "about.html" "404.html" "sitemap.xml" "robots.txt"
+                     "about.html" "cv.html" "404.html" "sitemap.xml" "robots.txt"
+                     "Ruoyu_Wu_CV.pdf"
                      "favicon.svg" "resources/js/dogs.js"
                      "resources/style/org.css" "resources/style/index.css"
                      "resources/fonts/droid-serif.woff2"
