@@ -93,8 +93,8 @@
         (list :file file :title title :description description)))))
 
 (defun site-build-nav-html (root active)
-  (let ((items `(("experience"  "Experience"  ,(concat root "/experience.html")  "Research, teaching, and leadership")
-                 ("internships" "Internships" ,(concat root "/internships.html") "Healthcare policy and research internships")
+  (let ((items `(("internships" "Internships" ,(concat root "/internships.html") "Healthcare policy and research internships")
+                 ("experience"  "Experience"  ,(concat root "/experience.html")  "Research, teaching, and leadership")
                  ("about"       "About"       ,(concat root "/about.html")       "About, dogs, and contact"))))
     (concat
      "<a class=\"skip-link\" href=\"#content\">Skip to content</a>\n"
