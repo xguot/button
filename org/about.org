@@ -48,7 +48,7 @@ English and Mandarin along the way.
   :CUSTOM_ID: contact
   :END:
 
-[[file:cv.org][CV]] ([[./Ruoyu_Wu_CV.pdf][PDF]]) · [[mailto:llucywuu@gmail.com][Email]] · [[https://www.linkedin.com/in/lucyruoyuwu/][LinkedIn]]
+[[./Ruoyu_Wu_CV.pdf][CV]] · [[mailto:llucywuu@gmail.com][Email]] · [[https://www.linkedin.com/in/lucyruoyuwu/][LinkedIn]]
 
 * This Site
   :PROPERTIES:

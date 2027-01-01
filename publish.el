@@ -284,7 +284,7 @@
         (html-files (directory-files-recursively site-public-dir "\\.html$")))
     (cl-flet ((fail (fmt &rest args) (push (apply #'format fmt args) errs)))
       (dolist (rel '(".nojekyll" "index.html" "experience.html" "internships.html"
-                     "about.html" "cv.html" "404.html" "sitemap.xml" "robots.txt" "CNAME"
+                     "about.html" "404.html" "sitemap.xml" "robots.txt" "CNAME"
                      "Ruoyu_Wu_CV.pdf"
                      "favicon.svg" "resources/js/dogs.js" "resources/js/photos.js"
                      "resources/style/org.css" "resources/style/index.css"
