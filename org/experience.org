@@ -1,0 +1,35 @@
+#+title: Experience
+#+setupfile: setup.org
+#+description: Work experience and roles held by [Your Name].
+
+Overview of full-time, part-time, and campus work experience. Replace the placeholder entries below with your actual roles and dates.
+
+* [Role Title] — [Company]
+  :PROPERTIES:
+  :CUSTOM_ID: role-one
+  :END:
+
+/[Location] · [Month Year – Present]/
+
+- [Key responsibility, system, or program you owned.]
+- [Concrete result, metric, or cross-team milestone.]
+- [Tools, methods, or domain areas.]
+
+* [Role Title] — [Organization]
+  :PROPERTIES:
+  :CUSTOM_ID: role-two
+  :END:
+
+/[Location] · [Month Year – Month Year]/
+
+- [What you built, managed, or supported.]
+- [Measured outcome or takeaway.]
+
+* Skills & Tools
+  :PROPERTIES:
+  :CUSTOM_ID: skills
+  :END:
+
+- *Domains:* [Area one], [Area two], [Area three]
+- *Tools:* [Tool one], [Tool two], [Tool three]
+- *Languages:* [Language one], [Language two]

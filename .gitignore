@@ -1,0 +1,9 @@
+/public/
+/raw-photos/
+/.org-timestamps/
+
+*.elc
+*~
+#*#
+.#*
+.DS_Store

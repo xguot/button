@@ -1,0 +1,37 @@
+#+title: Internships
+#+setupfile: setup.org
+#+description: Internship history and projects by [Your Name].
+
+Selected internships and team projects. Replace the placeholder entries below with your own terms, teams, and highlights.
+
+* [Intern Role] — [Company]
+  :PROPERTIES:
+  :CUSTOM_ID: intern-one
+  :END:
+
+/[Location] · [Summer Year]/
+
+- *Team:* [Team or group name]
+- [Main project you delivered during the internship.]
+- [Measurable outcome, presentation, or follow-on work.]
+
+* [Intern Role] — [Company]
+  :PROPERTIES:
+  :CUSTOM_ID: intern-two
+  :END:
+
+/[Location] · [Summer Year]/
+
+- *Team:* [Team or group name]
+- [Core task or problem solved.]
+- [Key takeaway or skill developed.]
+
+* [Intern Role] — [Organization]
+  :PROPERTIES:
+  :CUSTOM_ID: intern-three
+  :END:
+
+/[Location] · [Term Year]/
+
+- [Summary of responsibilities and project scope.]
+- [Outcome or deliverable.]

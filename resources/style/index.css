@@ -1,0 +1,312 @@
+/* Quiet masthead with dual dog portraits, subtle wash, and living two-dog dot-matrix canvas. */
+body {
+  background-image:
+    radial-gradient(620px 250px at 38% 18.5rem, rgba(196, 135, 88, 0.11), rgba(168, 95, 48, 0.03) 56%, transparent 82%),
+    radial-gradient(620px 250px at 62% 18.5rem, rgba(119, 170, 153, 0.12), rgba(85, 106, 120, 0.04) 56%, transparent 82%);
+  background-repeat: no-repeat;
+}
+
+@media (prefers-color-scheme: dark) {
+  body {
+    background-image:
+      radial-gradient(600px 260px at 38% 21rem, rgba(207, 137, 86, 0.08), transparent 72%),
+      radial-gradient(640px 260px at 62% 21rem, rgba(137, 160, 174, 0.09), transparent 74%),
+      var(--water-gradient);
+    background-repeat: no-repeat;
+  }
+}
+
+nav#main {
+  position: relative;
+  padding-right: 2.75rem;
+  background: transparent;
+}
+
+.home-intro {
+  padding: 2.75rem 0 0.5rem;
+  text-align: center;
+}
+
+.hero-roost {
+  position: relative;
+  width: fit-content;
+  margin: 0 auto 2.15rem;
+}
+
+.hero-duo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-duo a {
+  display: block;
+  position: relative;
+  transition: transform 0.2s ease;
+}
+
+.hero-duo a:first-child {
+  margin-right: -0.9rem;
+  z-index: 6;
+}
+
+.hero-duo a:last-child {
+  z-index: 5;
+}
+
+.hero-duo a:hover {
+  transform: translateY(-2px);
+  z-index: 7;
+}
+
+.hero-portrait {
+  display: block;
+  width: 8.6rem;
+  height: 8.6rem;
+  object-fit: cover;
+  border-radius: 50%;
+  box-shadow: 0 0 0 1px var(--border-subtle), 0 0 0 5px var(--background);
+}
+
+@media (prefers-color-scheme: dark) {
+  .hero-portrait {
+    box-shadow:
+      0 0 0 1px var(--border-accent),
+      0 0 0 5px var(--background),
+      0 0 28px rgba(137, 160, 174, 0.10);
+  }
+}
+
+.home-intro h1 {
+  margin: 0;
+  font: bold clamp(2rem, 4.5vw, 2.95rem)/1.2 var(--serif);
+  letter-spacing: -0.025em;
+  text-wrap: balance;
+}
+
+#content .home-intro p {
+  max-width: 34rem;
+  margin: 0.95rem auto;
+  line-height: 1.78;
+}
+
+#content .home-intro .subtitle {
+  font: 0.9rem/1.7 var(--sans);
+  color: var(--text-muted);
+  margin: 0.65rem auto 1.15rem;
+}
+
+#content .home-links-wrap {
+  position: relative;
+  width: min(100%, 42rem);
+  margin: 0.2rem auto 0;
+}
+
+.home-thread {
+  position: relative;
+  width: min(88vw, 97%);
+  height: 2.6rem;
+  margin: 0.1rem auto 0.2rem;
+  pointer-events: auto;
+  touch-action: pan-y;
+  z-index: 2;
+}
+
+.home-thread canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+#content .home-links {
+  position: relative;
+  z-index: 6;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem 1.8rem;
+  font: 500 0.91rem/1.5 var(--sans);
+  max-width: none;
+  margin: 0;
+}
+
+.home-links a.home-link {
+  --home-icon-color: var(--link);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.2rem 0.25rem;
+  color: var(--heading);
+  text-decoration: none;
+  transition: color 0.18s ease, transform 0.18s ease;
+}
+
+.home-links a.home-link--resume { --home-icon-color: var(--shiba-coat); }
+.home-links a.home-link--intern { --home-icon-color: var(--link); }
+.home-links a.home-link--email  { --home-icon-color: var(--button-merle); }
+
+.home-links a.home-link svg {
+  flex: 0 0 auto;
+  fill: none;
+  stroke: var(--home-icon-color);
+  stroke-width: 1.45;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  opacity: 0.9;
+}
+
+#content .home-links a.home-link:hover,
+#content .home-links a.home-link:focus-visible {
+  color: var(--home-icon-color);
+  text-decoration: underline;
+  text-underline-offset: 0.28em;
+  transform: translateY(-1px);
+  filter: none;
+}
+
+.home-intro + .outline-2 {
+  margin-top: 2.35rem;
+}
+
+.dogs-motion {
+  position: absolute;
+  top: 1rem;
+  right: 0;
+  width: 2rem;
+  height: 2rem;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--text-muted);
+  cursor: pointer;
+  z-index: 5;
+  opacity: 0.65;
+}
+
+.dogs-motion:hover, .dogs-motion:focus-visible {
+  color: var(--heading);
+  background: var(--border-subtle);
+  opacity: 1;
+}
+
+.dogs-motion svg {
+  display: block;
+  margin: auto;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.dogs-motion[aria-pressed="false"] .play,
+.dogs-motion[aria-pressed="true"] .pause {
+  display: none;
+}
+
+/* Homepage showcase cards for both dogs */
+.dog-cards {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.15rem;
+  margin: 1rem 0 1.25rem;
+}
+
+.dog-card {
+  margin: 0;
+}
+
+.dog-card a {
+  display: block;
+  overflow: hidden;
+  border-radius: 8px;
+  border: 1px solid var(--border-subtle);
+  background: var(--surface-soft);
+}
+
+.dog-card img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: center 25%;
+  transition: transform 0.22s ease;
+}
+
+.dog-card a:hover img {
+  transform: scale(1.03);
+}
+
+.dog-card figcaption {
+  margin-top: 0.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.1rem;
+  font-family: var(--sans);
+}
+
+.dog-card figcaption strong {
+  font-size: 0.94rem;
+  color: var(--heading);
+}
+
+.dog-card figcaption span {
+  font-size: 0.84rem;
+  color: var(--text-muted);
+}
+
+/* Native touch scrolling carries the last frame cleanly between draws */
+@media (pointer: coarse) {
+  canvas.living-dogs {
+    position: absolute;
+  }
+}
+
+@media (max-width: 36rem) {
+  .hero-portrait {
+    width: min(6.6rem, 30vw);
+    height: min(6.6rem, 30vw);
+  }
+
+  .hero-duo a:first-child {
+    margin-right: -0.65rem;
+  }
+
+  .hero-roost {
+    margin-bottom: 1.9rem;
+  }
+
+  .home-intro {
+    padding-top: 2rem;
+  }
+
+  .dog-cards {
+    grid-template-columns: 1fr 1fr;
+    gap: 0.75rem;
+  }
+
+  #content .home-links {
+    gap: 0.3rem 1.25rem;
+    font-size: 0.88rem;
+  }
+
+  .home-thread {
+    width: min(90vw, 97%);
+    height: 2.3rem;
+  }
+
+  nav#main { padding-right: 0; }
+  .dogs-motion { top: 0.8rem; }
+}
+
+@media (prefers-reduced-motion: reduce), print {
+  nav#main { padding-right: 0; }
+  .dogs-motion { display: none; }
+}
+
+@media print {
+  body { background-image: none; }
+  .home-thread { display: none; }
+}

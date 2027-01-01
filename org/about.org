@@ -1,0 +1,60 @@
+#+title: About
+#+setupfile: setup.org
+#+description: About [Your Name], Button (2-year-old female Sheltie, 20 lbs), and her 40 lb male Shiba Inu brother.
+
+A short note about me outside of work, along with the two dogs who run the site.
+
+* The Crew
+  :PROPERTIES:
+  :CUSTOM_ID: crew
+  :END:
+
+- *[Shiba’s Name]* — male Shiba Inu, 40 lbs. Curly tail, sharp ears, loyal rug guardian.
+- *Button* — female Shetland Sheepdog, 2 years old, 20 lbs. Blue merle coat, endless energy, bright smile.
+
+#+begin_export html
+<div class="photo-gallery">
+  <figure>
+    <a href="./shiba-smile.jpg"><img src="./shiba-smile.jpg" alt="Male Shiba Inu grinning on the stairs" width="960" height="1280" loading="lazy" /></a>
+    <figcaption>[Shiba’s Name], smiling by the stairs</figcaption>
+  </figure>
+  <figure>
+    <a href="./button-smile.jpg"><img src="./button-smile.jpg" alt="Button smiling against a green slide" width="960" height="1280" loading="lazy" /></a>
+    <figcaption>Button, playground smile</figcaption>
+  </figure>
+  <figure>
+    <a href="./shiba-play.jpg"><img src="./shiba-play.jpg" alt="Male Shiba Inu lounging with a red toy" width="720" height="1280" loading="lazy" /></a>
+    <figcaption>[Shiba’s Name] with his red lobster</figcaption>
+  </figure>
+  <figure>
+    <a href="./button-lounge.jpg"><img src="./button-lounge.jpg" alt="Button lying down and smiling with her fluffy tail tucked" width="1280" height="960" loading="lazy" /></a>
+    <figcaption>Button lounging</figcaption>
+  </figure>
+  <figure>
+    <a href="./shiba-sit.jpg"><img src="./shiba-sit.jpg" alt="Male Shiba Inu sitting attentively" width="960" height="1280" loading="lazy" /></a>
+    <figcaption>[Shiba’s Name], sitting tall</figcaption>
+  </figure>
+  <figure>
+    <a href="./shiba-rug.jpg"><img src="./shiba-rug.jpg" alt="Male Shiba Inu resting on a striped rug under a desk" width="960" height="1280" loading="lazy" /></a>
+    <figcaption>Desk supervisor</figcaption>
+  </figure>
+  <figure>
+    <a href="./button-sit.jpg"><img src="./button-sit.jpg" alt="Button sitting on a lavender bed smiling" width="960" height="1280" loading="lazy" /></a>
+    <figcaption>Button, ready to play</figcaption>
+  </figure>
+</div>
+#+end_export
+
+* Contact
+  :PROPERTIES:
+  :CUSTOM_ID: contact
+  :END:
+
+[[mailto:you@example.com][Email]] · [[https://www.linkedin.com][LinkedIn]]
+
+* This Site
+  :PROPERTIES:
+  :CUSTOM_ID: colophon
+  :END:
+
+Written in Org mode and published with Emacs.

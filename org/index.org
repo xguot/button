@@ -1,0 +1,92 @@
+#+title: [Your Name] · Experience & Internships
+#+setupfile: setup.org
+#+description: Personal site covering work experience and internships, featuring Button (Sheltie, 20 lbs) and her Shiba Inu brother (40 lbs).
+
+#+begin_export html
+<canvas class="living-dogs" aria-hidden="true"></canvas>
+<section class="home-intro" id="about" aria-labelledby="about-heading">
+  <div class="hero-roost">
+    <div class="hero-duo">
+      <a href="./shiba-smile.jpg" title="Shiba Inu (male, 40 lbs)">
+        <img class="hero-portrait hero-portrait--shiba" src="./shiba-avatar.jpg" alt="Male Shiba Inu, 40 lbs, smiling" width="144" height="144" />
+      </a>
+      <a href="./button-smile.jpg" title="Button (female Sheltie, 2 years old, 20 lbs)">
+        <img class="hero-portrait hero-portrait--button" src="./button-avatar.jpg" alt="Button, a 2-year-old female Shetland Sheepdog, 20 lbs, smiling" width="144" height="144" />
+      </a>
+    </div>
+    <button class="dogs-motion" type="button" aria-label="Hold still" title="Hold still" aria-pressed="false" hidden>
+      <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true">
+        <path class="pause" d="M5 2v12 M11 2v12" />
+        <path class="play" d="M4 2l9 6-9 6Z" />
+      </svg>
+    </button>
+  </div>
+  <h1 id="about-heading">Hi, I’m [Name].</h1>
+  <p class="subtitle">[Major / Role] · [University or Company]</p>
+  <p>[One or two calm lines about your work,<br />plus a little company from the two dogs.]</p>
+  <div class="home-links-wrap">
+    <div class="home-thread" aria-hidden="true"></div>
+    <p class="home-links">
+      <a class="home-link home-link--resume" href="./experience.html" aria-label="Work experience"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2h5.5L12.5 5v9H4Z"/><path d="M9.5 2v3h3"/><path d="M6.2 8.2h4.1M6.2 10.9h2.8"/></svg><span>Experience</span></a>
+      <a class="home-link home-link--intern" href="./internships.html" aria-label="Internships"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><rect x="2" y="5" width="12" height="8" rx="1.2"/><path d="M5.5 5V3.6A1.1 1.1 0 0 1 6.6 2.5h2.8a1.1 1.1 0 0 1 1.1 1.1V5"/></svg><span>Internships</span></a>
+      <a class="home-link home-link--email" href="mailto:you@example.com"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><rect x="2" y="3.5" width="12" height="9" rx="1.2"/><path d="M2.5 4.2 8 8.6l5.5-4.4"/></svg><span>Email</span></a>
+    </p>
+  </div>
+</section>
+#+end_export
+
+* Experience
+  :PROPERTIES:
+  :CUSTOM_ID: experience
+  :END:
+
+#+html: <span id="experience-heading"></span>
+
+- *[Role Title], [Company]* — [Start – End]. [One-sentence summary of what you owned and shipped.]
+- *[Role Title], [Organization]* — [Start – End]. [One-sentence summary of impact or collaboration.]
+
+[[file:experience.org][All experience →]]
+
+* Internships
+  :PROPERTIES:
+  :CUSTOM_ID: internships
+  :END:
+
+#+html: <span id="internships-heading"></span>
+
+- *[Intern Role], [Company]* — [Term Year]. [Short note on the team, project, and outcome.]
+- *[Intern Role], [Company]* — [Term Year]. [Short note on the team, project, and outcome.]
+
+[[file:internships.org][All internships →]]
+
+* The Dogs
+  :PROPERTIES:
+  :CUSTOM_ID: dogs
+  :END:
+
+#+html: <span id="dogs-heading"></span>
+
+#+begin_export html
+<div class="dog-cards">
+  <figure class="dog-card">
+    <a href="./shiba-play.jpg">
+      <img src="./shiba-sit.jpg" alt="Male Shiba Inu, 40 lbs, sitting attentively" width="960" height="1280" loading="lazy" />
+    </a>
+    <figcaption>
+      <strong>[Shiba’s Name]</strong>
+      <span>Male Shiba Inu · 40 lbs</span>
+    </figcaption>
+  </figure>
+  <figure class="dog-card">
+    <a href="./button-lounge.jpg">
+      <img src="./button-sit.jpg" alt="Button, a 2-year-old female Shetland Sheepdog, 20 lbs, sitting on a bed" width="960" height="1280" loading="lazy" />
+    </a>
+    <figcaption>
+      <strong>Button</strong>
+      <span>Female Sheltie · 2 yrs · 20 lbs</span>
+    </figcaption>
+  </figure>
+</div>
+#+end_export
+
+[[file:about.org][More photos & about →]]
