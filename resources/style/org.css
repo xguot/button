@@ -742,7 +742,7 @@ img {
 .about-intro {
   display: grid;
   grid-template-areas: "verse photo";
-  grid-template-columns: minmax(0, 1fr) 11rem;
+  grid-template-columns: minmax(0, 1fr) 13.5rem;
   align-items: center;
   gap: 3rem;
 }
@@ -758,23 +758,38 @@ img {
 
 .personal-photo {
   grid-area: photo;
-  width: 11rem;
+  width: 13.5rem;
   max-width: 100%;
   margin: 0;
 }
 
 @media (max-width: 40rem) {
   .about-intro {
-    grid-template-areas: "verse" "photo";
+    grid-template-areas: "photo" "verse";
     grid-template-columns: minmax(0, 1fr);
-    gap: 1.75rem;
+    gap: 1.5rem;
   }
+}
+
+.personal-photo a {
+  display: block;
+  overflow: hidden;
+  border-radius: 6px;
+  border: 1px solid var(--border-subtle);
+  background: var(--surface-soft);
 }
 
 .personal-photo img {
   display: block;
   width: 100%;
-  border: 1px solid var(--border-subtle);
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  object-position: center;
+  transition: transform 0.22s ease;
+}
+
+.personal-photo a:hover img {
+  transform: scale(1.03);
 }
 
 .personal-photo figcaption {
@@ -1136,18 +1151,14 @@ canvas.living-dogs {
 /* Crew photos */
 .photo-gallery {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 1.15rem;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem;
   margin: 1.35rem 0 2rem;
 }
 
-@media (max-width: 36rem) {
+@media (max-width: 30rem) {
   .photo-gallery {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
-  .photo-gallery figure:first-child {
-    grid-column: 1 / -1;
+    grid-template-columns: minmax(0, 1fr);
   }
 }
 

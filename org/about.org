@@ -1,30 +1,44 @@
 #+title: About
 #+setupfile: setup.org
-#+description: About Ruoyu (Lucy) Wu, Button (female Sheltie, b. Nov 19, 2024, 20 lbs), and Ivan (male Shiba Inu, b. Apr 20, 2022, 40 lbs).
+#+description: About Ruoyu (Lucy) Wu, Ivan (Shiba Inu), and Button (Shetland Sheepdog).
 
-I’m Ruoyu (Lucy) Wu, a Public Policy and Leadership student at the University of Virginia’s Frank Batten School (Class of 2028), focused on health policy, economics, and federal oversight.
+#+begin_export html
+<div class="about-intro">
+<figure class="personal-photo">
+  <a href="./lucy-button.jpg"><img src="./lucy-button.jpg" alt="Lucy smiling with Button tucked under her chin" width="960" height="1280" /></a>
+  <figcaption>Button and me</figcaption>
+</figure>
+<div class="about-verse">
+#+end_export
+
+#+begin_verse
+Ruoyu Wu
+First-gen at UVA’s Batten School (’28).
+
+[[file:internships.org][Policy]] in D.C.,
+[[file:experience.org][data & labs]] in Charlottesville,
+English and Mandarin along the way.
+#+end_verse
+
+#+html: </div></div>
 
 * The Crew
   :PROPERTIES:
   :CUSTOM_ID: crew
   :END:
 
-- *Ivan* — male Shiba Inu, 40 lbs (b. April 20, 2022). Curly tail, sharp ears, loyal rug guardian.
-- *Button* — female Shetland Sheepdog, 20 lbs (b. November 19, 2024). Blue merle coat, endless energy, bright smile.
+- *Ivan* — The older one. Curly tail, sharp ears, loyal rug guardian.
+- *Button* — The younger one. Blue merle, endless energy, rarely not smiling.
 
 #+begin_export html
 <div class="photo-gallery">
-  <figure>
-    <a href="./lucy-button.jpg"><img src="./lucy-button.jpg" alt="Lucy smiling with Button tucked under her chin" width="960" height="1280" loading="lazy" /></a>
-    <figcaption>Button and me</figcaption>
-  </figure>
   <figure>
     <a href="./dogs-stairs.jpg"><img src="./dogs-stairs.jpg" alt="Button and Ivan standing side by side smiling on the stairs" width="960" height="1280" loading="lazy" /></a>
     <figcaption>Both smiling on the stairs</figcaption>
   </figure>
   <figure>
     <a href="./dogs-pose.jpg"><img src="./dogs-pose.jpg" alt="Button peeking behind Ivan on the stairs" width="960" height="1280" loading="lazy" /></a>
-    <figcaption>Classic duo pose</figcaption>
+    <figcaption>Button behind Ivan</figcaption>
   </figure>
 </div>
 #+end_export
@@ -34,9 +48,7 @@ I’m Ruoyu (Lucy) Wu, a Public Policy and Leadership student at the University 
   :CUSTOM_ID: contact
   :END:
 
-For full background and education, see my [[file:cv.org][curriculum vitae]] ([[./Ruoyu_Wu_CV.pdf][PDF]]).
-
-[[mailto:llucywuu@gmail.com][Email]] · [[https://www.linkedin.com/in/lucyruoyuwu/][LinkedIn]]
+[[file:cv.org][CV]] ([[./Ruoyu_Wu_CV.pdf][PDF]]) · [[mailto:llucywuu@gmail.com][Email]] · [[https://www.linkedin.com/in/lucyruoyuwu/][LinkedIn]]
 
 * This Site
   :PROPERTIES:

@@ -13,8 +13,12 @@
   viewer.append(photo, close);
   document.body.append(viewer);
   viewer.addEventListener("click", () => viewer.close());
+  viewer.addEventListener("close", () => {
+    photo.removeAttribute("src");
+    photo.alt = "";
+  });
 
-  for (const link of document.querySelectorAll("a.hero-duo, .dog-card a, .photo-gallery a")) {
+  for (const link of document.querySelectorAll("a.hero-duo, .personal-photo a, .dog-card a, .photo-gallery a")) {
     link.setAttribute("aria-haspopup", "dialog");
     link.addEventListener("click", event => {
       if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
