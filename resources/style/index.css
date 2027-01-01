@@ -93,12 +93,17 @@ nav#main {
 
 .home-thread {
   position: relative;
-  width: min(88vw, 97%);
-  height: 2.75rem;
-  margin: 0.1rem auto 0.2rem;
+  width: min(68vw, 18.5rem);
+  height: 3.6rem;
+  margin: 0.2rem auto 0.35rem;
   pointer-events: auto;
   touch-action: pan-y;
+  cursor: grab;
   z-index: 2;
+}
+
+.home-thread:active {
+  cursor: grabbing;
 }
 
 .home-thread canvas {
@@ -147,9 +152,9 @@ nav#main {
   text-decoration: none;
 }
 
-.home-links a.home-link--cv     { --home-icon-color: var(--shiba-coat); }
-.home-links a.home-link--intern { --home-icon-color: var(--meadow-mid); }
-.home-links a.home-link--email  { --home-icon-color: var(--button-merle); }
+.home-links a.home-link--cv       { --home-icon-color: var(--shiba-coat); }
+.home-links a.home-link--email    { --home-icon-color: var(--meadow-mid); }
+.home-links a.home-link--linkedin { --home-icon-color: var(--button-merle); }
 
 .home-links a.home-link svg {
   flex: 0 0 auto;
@@ -183,8 +188,11 @@ nav#main {
 
 .dogs-motion {
   position: absolute;
-  top: 1rem;
+  top: 50%;
   right: 0;
+  transform: translateY(-50%);
+  display: grid;
+  place-items: center;
   width: 2rem;
   height: 2rem;
   padding: 0;
@@ -195,6 +203,10 @@ nav#main {
   cursor: pointer;
   z-index: 5;
   opacity: 0.65;
+}
+
+.dogs-motion[hidden] {
+  display: none;
 }
 
 .dogs-motion:hover, .dogs-motion:focus-visible {
@@ -301,12 +313,12 @@ nav#main {
   }
 
   .home-thread {
-    width: min(90vw, 97%);
-    height: 2.4rem;
+    width: min(74vw, 17rem);
+    height: 3.1rem;
   }
 
   nav#main { padding-right: 0; }
-  .dogs-motion { top: 0.8rem; }
+  .dogs-motion { top: calc(0.8rem + 1.135rem); transform: translateY(-50%); }
 }
 
 @media (prefers-reduced-motion: reduce), print {

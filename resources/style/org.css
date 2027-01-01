@@ -1184,27 +1184,35 @@ canvas.living-dogs {
 :root {
   --shiba-coat: #a85e2e;
   --shiba-cream: #d4b995;
+  --shiba-brow: #e4c092;
   --shiba-dark: #4f3728;
   --button-merle: #506a7d;
   --button-white: #9eafbb;
   --button-tan: #9f633a;
   --button-dark: #304250;
+  --button-eye: #3298d4;
   --meadow-mid: #5d7a64;
   --meadow-light: #82a089;
   --dandelion: #b88c42;
+  --toy-yellow: #c49a2a;
+  --toy-red: #ac443a;
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
     --shiba-coat: #d89763;
     --shiba-cream: #f4ead9;
+    --shiba-brow: #f0d4ae;
     --shiba-dark: #785842;
     --button-merle: #95b1c4;
     --button-white: #eef2f5;
     --button-tan: #cb8d5f;
     --button-dark: #526878;
+    --button-eye: #76d4fa;
     --meadow-mid: #7d9b84;
     --meadow-light: #b2cbb6;
     --dandelion: #e6cb8c;
+    --toy-yellow: #e4c054;
+    --toy-red: #c8584c;
   }
 }

@@ -116,6 +116,7 @@
    (format "<p class=\"author\">© 2027 %s</p>\n" (site-esc site-title))
    "<nav class=\"footer-links\" aria-label=\"Contact\">"
    "<a href=\"mailto:llucywuu@gmail.com\">Email</a>"
+   "<a href=\"https://www.linkedin.com/in/lucyruoyuwu/\">LinkedIn</a>"
    (format "<a href=\"%s/Ruoyu_Wu_CV.pdf\">CV</a>" root)
    "</nav>\n</div>"))
 

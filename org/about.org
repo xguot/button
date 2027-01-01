@@ -32,7 +32,7 @@ I’m Ruoyu (Lucy) Wu, a Public Policy and Leadership student at the University 
 
 For full background and education, see my [[file:cv.org][curriculum vitae]] ([[./Ruoyu_Wu_CV.pdf][PDF]]).
 
-[[mailto:llucywuu@gmail.com][Email]]
+[[mailto:llucywuu@gmail.com][Email]] · [[https://www.linkedin.com/in/lucyruoyuwu/][LinkedIn]]
 
 * This Site
   :PROPERTIES:

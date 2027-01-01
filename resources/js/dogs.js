@@ -7,81 +7,224 @@
   //   # = main coat   o = cream/white markings   t = tan cheek/brow
   //   d = dark fur accent   n = nose   . = empty/eye/smile
   const SHIBA_GRID = [
-    "...........................#......#",
-    "..........................##......#",
-    "..........................#o#....##d",
-    ".........................##o##...##d",
-    ".........................#ooo######d",
-    ".........................#ooo######dd",
-    "........................##ooo########",
-    ".............dd.........##########.##",
-    "...........ddddd........#########..######",
-    "..........dddddddd.....##################n",
-    ".........dddddoooodd...##################n",
-    "........d#####oooo##...#####ooooo##oo....o",
-    ".......dd#####oooo##..#####ooooooo#oooooo",
-    ".......dd#####..oo##.#######ooooooo#",
-    ".......dd####...###.########oooooooo",
-    ".......dd###....###############oooooo",
-    ".......dd###.......############oooooo#",
-    ".......dd####.....#############ooooooo",
-    "........#oooo....##############ooooooo",
-    "........#ooooo..###############ooooooo",
-    "........#ooooo#################ooooooo",
-    "........#ooooo#################ooooooo",
-    ".........ooooo##################oooooo",
-    "..........oooo###################oooo",
-    "...........ooo####################o##",
-    "............oo#######################",
-    ".............o#######################",
-    ".............########################",
-    ".............########################",
-    "..............#############.#########",
-    "...............###########..#########",
-    "................########oo..######oooo",
-    "...................#####ooo..#ooooooooo"
+    ".......................#o",
+    "......................oo#...d#",
+    "......................#oo..d##",
+    ".....................d##od####",
+    ".....................d##o#####",
+    "....................od#########",
+    "....................#d######tt#",
+    "...................#########nn##",
+    "...................#####ooo#######",
+    "...................####oooooooooonn",
+    "..................o####oooooooooooo",
+    "..................#####oooooonooon",
+    ".................#####d#ooooooooo",
+    ".................d#######ooooo",
+    "................#d#######ooooo",
+    "...............#d######o#ooooo",
+    "..............##d#####ooo#oooo",
+    ".............##########oooooo",
+    "............#############oooo",
+    "...........############o##oooo",
+    "..........o############oooooo",
+    "..........#############oooooo",
+    ".........##############oooooo",
+    "........################oooo",
+    "..oooo..################ooo#",
+    "..#################o####oo##",
+    "oo############o####o####o##o",
+    "oo##d##########o##oo#######",
+    "oo#dod#d#######oooooo######",
+    "o##dd.d#########ooo.o##o###",
+    "oo##dd#########oo##.o##oo##",
+    ".oo############o###.ooo..##",
+    "..ooo#########oo##...oo..##",
+    "...oooo#######o#####.ooo.###",
+    ".......#######ooo###.ooooo###",
+    ".........#####oooo....ooo"
   ];
 
   const BUTTON_GRID = [
-    "....................d",
-    "..............ddd..ddd##",
-    ".............ddddd..dd##",
-    ".............dddd...####",
-    "..............####..####",
-    "...............##########",
-    "..............#tt########",
-    "..............###########",
-    "............###..########",
-    ".......oooooo#############",
-    ".......nooooo####tt#######",
-    ".......no...o##ttttt######",
-    ".......oooooo###tttt#######d",
-    ".............oooooooo######dd",
-    ".............oooooooo#####ddd#",
-    "............ooooooooo####ddd###",
-    "............ooooooooo####ddd####",
-    "............ooooooooo###ddd######",
-    "............ooooooooo##ddd#######d",
-    "...........oooooooooo##ddd######ddd",
-    "...........oooooooooo#ddd#######ddd#",
-    "...........oooooooooo#dd######dddd###...........oo",
-    "...........oooooooooo#dd######ddddd###.........oooo",
-    "............ooooooooo########ddddddd##.......oooooo",
-    ".............oooooooo########ddd#dddd#.....ooooooo",
-    "..............ooooooo#######ddd###ddd######oooooo",
-    "...............ooo.oo######dddd####ddd#####oooooo",
-    "...............ooo.oo######ddd######d######oooooo",
-    "..............oooo.oo######ddd######d######ooooo",
-    "..............oooo.oo######dddd############ooo",
-    ".............oooooooo#######dddd###.#oooooooo",
-    "............ooooooooo#..#######.......oooo"
+    ".....d.......dd",
+    "....d#d.....d#d",
+    "....do#dd.dd###",
+    "....##d###ddo###",
+    "....##oo##dd####",
+    "....##o###dd##o##",
+    "....##ott##dd##d",
+    "....#o####dd###d#",
+    "....o#.ne#dd###d",
+    "..ooot####dd#####",
+    ".oooottttttttd###",
+    "nnooottttttttdd##",
+    "ooooottttttttdd#oo",
+    "..##ooto#tttdd###o",
+    ".....o##oot#dd#oooo",
+    "....oo#ooot#d##oooo",
+    "....ooooooo##oooooo",
+    "...oooooooo#oooooo##.............oo",
+    "...oooooooooooooood###.........ooo",
+    "...ooooooooooooo##d##d........oooo",
+    "...ooooooooooooo#dd#ddd......ooooo",
+    "....ooooooooo#######ddd......oooooo",
+    "....oooooooo#########d##.....ooooooo",
+    "...ooooooooo####d##d###do....ooooooo",
+    "....ooooooooo#####dd###d#.....##oooo",
+    ".....ooooooo###########d##....###ooo",
+    ".....ooooooo#d##d###d######...#####o",
+    ".......ooo#o#########dd##d#...#######",
+    ".......#ooo#o####d#d#######...dd#d###",
+    ".......#ooo#ooooodd####d###d..d#####",
+    ".......#o#oooooodd###d#####dddd#d###o",
+    ".......oo#ooooooo#o#######ddddd#####",
+    ".......oooo.ooooo#oo####d##dddd#####",
+    ".......oo#.ooooo##oo##d#####d#####",
+    ".......oo..oooo####oo#######d#####",
+    ".....oooo..ooo#####o#o######.do##",
+    ".....ooo..oooo...oooooo#####",
+    ".........oooo.....oo"
   ];
 
+  const IVAN_BOW_GRID = [
+    ".........ooo",
+    "......dddooo",
+    ".....ddddoooo",
+    ".....ddddoooo",
+    ".....dddd..###",
+    ".....###....#",
+    ".....####",
+    ".....ooo###",
+    "......oo####",
+    "......oo###########",
+    ".......o############...........#....d",
+    "........##############.........##...d",
+    ".........##############........o#..#dd",
+    ".........########d######......#oo##ttd",
+    ".........########dd######.....#####t##",
+    "..........#######dd########...######n##",
+    "..........#######dd#########..######n#####",
+    "..........#######dd######################nn",
+    "..........######ddd###########oooooo#oooooo",
+    "..........######ddd###########oooooooooooo",
+    ".........#######dd############oooooo",
+    ".........#######dd############ooooo",
+    ".........######ddd###########ooooo#",
+    ".........######ddd..#########ooooo",
+    "..........####ddd.....########oooo",
+    "..........###.ddd........#####oooo",
+    "..........###.ddd.........#####ooddd",
+    "..........###.dd...........#######oooooo",
+    "..........#ooodooo..........######oooooooo",
+    "..........oooooooo..........###.##ooooooo",
+    ""
+  ];
+  const IVAN_BOW_GRID_MOUTH = [0.6355, -0.3419];
+
+  const BUTTON_BOW_GRID = [
+    "..................................ooo",
+    "..................................oooooo",
+    "..................................oooooo",
+    "...................................oooooo",
+    "..................................ooooooo",
+    "..................................oooooo",
+    "..................................######",
+    ".................................#######",
+    "................................#######",
+    "...............................########",
+    "........................#####.#########",
+    "......d....d..........################",
+    "......dd...#.........################",
+    "......##..###.......######dd########",
+    ".....##t#######....######dddd######",
+    ".....##t########..######dddd######",
+    ".....#ne#######.#######dd########",
+    ".....o#e######.#####dd#ddd#######",
+    "nooooottttooo######ddddddd######",
+    "nooooottttoooo#####dddd#dd#######",
+    "oooooo#ttoooooo#####dd##dd#######",
+    ".......#ooooooo##dd#####ddd##dd##",
+    "........ooooooo##dd#####ddd##dd##",
+    "........ooooooo#########ddd#######",
+    "........ooooooo##########dd######",
+    "........ooooooo########..ddd#####",
+    "........ooooooo####.......ddd####",
+    "........ooooooo###........ddd####",
+    "...oooooooooooo##.........ddd####",
+    ".oooooooooooooo..........ooooooo#",
+    "..ooooooooo.###..........ooooooo#",
+    ""
+  ];
+  const BUTTON_BOW_GRID_MOUTH = [-0.5906, -0.3313];
+
   const CYCLE_DURATION = 34;
-  const ARC_DOTS = 88;
-  const GRASS_DOTS = 36;
-  const MOTE_DOTS = 14;
-  const MAX_NODES = 88;
+  const ARC_DOTS = 72;
+  const MOTE_DOTS = 12;
+
+  // Build delicate woven floor cushions in normalized dog-height units (feet sit on oy = 0).
+  function buildIvanCushion() {
+    const pts = [];
+    const w = 1.06, h = 0.115;
+    for (let i = 0; i < 24; i++) {
+      const u = i / 23;
+      const x = (u * 2 - 1) * w * 0.5;
+      const sag = 0.008 * (1 - (u * 2 - 1) ** 2);
+      pts.push({kind: "cushion", dog: "shiba", ox: x, oy: -0.008 + sag * 0.5, tone: "trim", rad: 0.72, alpha: 0.62, seed: fract(i * 0.37)});
+      pts.push({kind: "cushion", dog: "shiba", ox: x, oy: h + sag * 0.85, tone: "border", rad: 0.84, alpha: 0.74, seed: fract(i * 0.53)});
+    }
+    for (const side of [-1, 1]) {
+      pts.push({kind: "cushion", dog: "shiba", ox: side * (w * 0.5 + 0.016), oy: h * 0.46, tone: "gold", rad: 0.96, alpha: 0.82, seed: side > 0 ? 0.2 : 0.7});
+      pts.push({kind: "cushion", dog: "shiba", ox: side * (w * 0.5 + 0.036), oy: h * 0.28, tone: "cream", rad: 0.68, alpha: 0.60, seed: 0.4});
+      pts.push({kind: "cushion", dog: "shiba", ox: side * (w * 0.5 + 0.038), oy: h * 0.72, tone: "cream", rad: 0.68, alpha: 0.60, seed: 0.8});
+    }
+    const cols = 11;
+    for (let j = 0; j < cols; j++) {
+      const u = (j + 0.5) / cols;
+      const x = (u * 2 - 1) * w * 0.42;
+      pts.push({kind: "cushion", dog: "shiba", ox: x, oy: h * 0.32, tone: j % 2 === 0 ? "motif" : "sub", rad: 0.64, alpha: j % 2 === 0 ? 0.64 : 0.42, seed: fract(j * 0.29)});
+      pts.push({kind: "cushion", dog: "shiba", ox: x, oy: h * 0.68, tone: j % 2 === 0 ? "sub" : "motif", rad: 0.64, alpha: j % 2 === 0 ? 0.42 : 0.64, seed: fract(j * 0.61)});
+      if (j < cols - 1) {
+        const xm = x + (w * 0.84 / cols) * 0.5;
+        pts.push({kind: "cushion", dog: "shiba", ox: xm, oy: h * 0.50, tone: j % 2 === 0 ? "gold" : "cream", rad: 0.70, alpha: 0.68, seed: fract(j * 0.43)});
+      }
+    }
+    return pts;
+  }
+
+  function buildButtonPillow() {
+    const pts = [];
+    const w = 1.08, h = 0.125;
+    for (let i = 0; i < 24; i++) {
+      const u = i / 23;
+      const x = (u * 2 - 1) * w * 0.5;
+      const puff = Math.sin(Math.PI * u) ** 0.7;
+      pts.push({kind: "cushion", dog: "button", ox: x, oy: -0.012 - 0.008 * puff, tone: "trim", rad: 0.72, alpha: 0.62, seed: fract(i * 0.41)});
+      pts.push({kind: "cushion", dog: "button", ox: x, oy: h + 0.016 * puff, tone: "border", rad: 0.86, alpha: 0.74, seed: fract(i * 0.59)});
+    }
+    for (const side of [-1, 1]) {
+      pts.push({kind: "cushion", dog: "button", ox: side * (w * 0.5 + 0.014), oy: h * 0.14, tone: "gold", rad: 0.92, alpha: 0.80, seed: 0.25});
+      pts.push({kind: "cushion", dog: "button", ox: side * (w * 0.5 + 0.014), oy: h * 0.86, tone: "gold", rad: 0.92, alpha: 0.80, seed: 0.65});
+      pts.push({kind: "cushion", dog: "button", ox: side * (w * 0.5 + 0.036), oy: h * 0.42, tone: "cream", rad: 0.72, alpha: 0.62, seed: 0.45});
+      pts.push({kind: "cushion", dog: "button", ox: side * (w * 0.5 + 0.042), oy: h * 0.92, tone: "cream", rad: 0.68, alpha: 0.56, seed: 0.85});
+      pts.push({kind: "cushion", dog: "button", ox: side * (w * 0.5 + 0.028), oy: -0.006, tone: "cream", rad: 0.64, alpha: 0.54, seed: 0.15});
+    }
+    // Three delicate 4-petal floral rosettes + tiny framing trellis dots
+    for (const cxU of [-0.28, 0.0, 0.28]) {
+      const mx = cxU * w;
+      const my = h * 0.52;
+      pts.push({kind: "cushion", dog: "button", ox: mx, oy: my, tone: "gold", rad: 0.86, alpha: 0.82, seed: fract(cxU + 0.5)});
+      for (let a = 0; a < 4; a++) {
+        const ang = a * Math.PI * 0.5;
+        pts.push({kind: "cushion", dog: "button", ox: mx + Math.cos(ang) * 0.046, oy: my + Math.sin(ang) * 0.030, tone: "cream", rad: 0.68, alpha: 0.66, seed: fract(a * 0.23)});
+      }
+      for (const sx of [-1, 1]) {
+        for (const sy of [-1, 1]) {
+          pts.push({kind: "cushion", dog: "button", ox: mx + sx * 0.084, oy: my + sy * 0.024, tone: "sub", rad: 0.56, alpha: 0.44, seed: 0.5});
+        }
+      }
+    }
+    return pts;
+  }
 
   function clamp(v, lo, hi) {
     return v < lo ? lo : v > hi ? hi : v;
@@ -171,7 +314,7 @@
       const r = rows[gy];
       for (let gx = 0; gx < r.length; gx++) {
         const ch = r.charAt(gx);
-        if (ch === "#" || ch === "o" || ch === "d" || ch === "t" || ch === "n") {
+        if (ch === "#" || ch === "o" || ch === "d" || ch === "t" || ch === "n" || ch === "e") {
           cells.push({gx, gy, ch});
         }
       }
@@ -191,11 +334,11 @@
         ? (1 - smoothstep(-0.24, -0.02, ny)) * smoothstep(-0.26, 0.20, nx)
         : (1 - smoothstep(-0.24, -0.02, ny)) * smoothstep(0.26, -0.20, nx);
       const tail = facesRight
-        ? (1 - smoothstep(-0.26, -0.06, nx)) * (1 - smoothstep(-0.18, -0.04, ny))
-        : smoothstep(0.22, 0.44, nx) * (1 - smoothstep(-0.26, -0.02, ny));
+        ? (1 - smoothstep(-0.34, -0.18, nx)) * (1 - smoothstep(-0.18, -0.04, ny))
+        : smoothstep(0.20, 0.36, nx) * (1 - smoothstep(-0.10, 0.02, ny));
       const tailTip = facesRight
         ? clamp((-0.24 - nx) / 0.24, 0, 1) * tail
-        : clamp((nx - 0.24) / 0.46, 0, 1) * tail;
+        : clamp((nx - 0.20) / 0.30, 0, 1) * tail;
       const ear = smoothstep(-0.74, -0.92, ny);
       const breathMask = smoothstep(-0.08, -0.34, ny) * (1 - smoothstep(-0.54, -0.74, ny));
       const along = facesRight
@@ -227,7 +370,7 @@
       "#": parseHex(cs.getPropertyValue("--shiba-coat"), dark ? [216, 151, 99] : [168, 94, 46]),
       "o": parseHex(cs.getPropertyValue("--shiba-cream"), dark ? [244, 234, 217] : [222, 201, 170]),
       "d": parseHex(cs.getPropertyValue("--shiba-dark"), dark ? [120, 88, 66] : [79, 55, 40]),
-      "t": parseHex(cs.getPropertyValue("--shiba-coat"), dark ? [216, 151, 99] : [168, 94, 46]),
+      "t": parseHex(cs.getPropertyValue("--shiba-brow"), dark ? [240, 212, 174] : [228, 192, 146]),
       "n": dark ? [38, 32, 28] : [34, 28, 25]
     };
     const button = {
@@ -235,11 +378,19 @@
       "o": parseHex(cs.getPropertyValue("--button-white"), dark ? [238, 242, 245] : [184, 196, 204]),
       "t": parseHex(cs.getPropertyValue("--button-tan"), dark ? [203, 141, 95] : [159, 99, 58]),
       "d": parseHex(cs.getPropertyValue("--button-dark"), dark ? [82, 104, 120] : [50, 68, 82]),
+      "e": parseHex(cs.getPropertyValue("--button-eye"), dark ? [118, 212, 250] : [50, 152, 212]),
       "n": dark ? [30, 34, 38] : [28, 32, 36]
     };
     const meadowMid = parseHex(cs.getPropertyValue("--meadow-mid"), dark ? [125, 155, 132] : [93, 122, 100]);
     const meadowLight = parseHex(cs.getPropertyValue("--meadow-light"), dark ? [178, 203, 182] : [130, 160, 137]);
     const dandelion = parseHex(cs.getPropertyValue("--dandelion"), dark ? [230, 203, 140] : [184, 140, 66]);
+    const toy = {
+      y: parseHex(cs.getPropertyValue("--toy-yellow"), dark ? [228, 192, 84] : [196, 154, 42]),
+      r: parseHex(cs.getPropertyValue("--toy-red"), dark ? [200, 88, 76] : [172, 68, 58]),
+      b: shiba["d"],
+      w: dark ? [244, 239, 228] : [206, 198, 184],
+      k: dark ? [30, 26, 22] : [30, 26, 22]
+    };
     const glow = parseFloat(cs.getPropertyValue("--dot-glow")) || 0;
     const sprites = glow > 0 ? {
       shiba: makeGlowSprite(shiba["#"]),
@@ -247,14 +398,16 @@
       merle: makeGlowSprite(button["#"]),
       white: makeGlowSprite(button["o"]),
       meadow: makeGlowSprite(meadowLight),
-      dandelion: makeGlowSprite(dandelion)
+      dandelion: makeGlowSprite(dandelion),
+      toyYellow: makeGlowSprite(toy.y),
+      toyRed: makeGlowSprite(toy.r)
     } : null;
     const linkTints = {
       cv: shiba["#"],
-      intern: meadowMid,
-      email: button["#"]
+      email: meadowMid,
+      linkedin: button["#"]
     };
-    return {dark, shiba, button, meadowMid, meadowLight, dandelion, glow, sprites, linkTints};
+    return {dark, shiba, button, meadowMid, meadowLight, dandelion, toy, glow, sprites, linkTints};
   }
 
   // Exact analytical damped harmonic oscillator integrated over a frame,
@@ -301,6 +454,27 @@
   // Ivan sits left facing right; Button sits right facing left.
   const shibaCells = parseDogGrid(SHIBA_GRID, "shiba", true);
   const buttonCells = parseDogGrid(BUTTON_GRID, "button", false);
+  function attachBowTargets(sitCells, bowRows, kind, facesRight, mouthNorm) {
+    const bowCells = parseDogGrid(bowRows, kind, facesRight);
+    const key = c => (facesRight ? c.nx : -c.nx) * 1.4 - c.ny * 0.6;
+    const sitOrder = sitCells.map((_, i) => i).sort((a, b) => key(sitCells[a]) - key(sitCells[b]));
+    const bowSorted = [...bowCells].sort((a, b) => key(a) - key(b));
+    for (let k = 0; k < sitOrder.length; k++) {
+      const sc = sitCells[sitOrder[k]];
+      if (k < bowSorted.length) {
+        sc.bow = bowSorted[k];
+        sc.bowPrimary = true;
+      } else {
+        // Extra dots hide softly during play-bow and unfurl during the jump up to the cushion.
+        sc.bow = bowSorted[Math.floor(k * bowSorted.length / sitOrder.length)];
+        sc.bowPrimary = false;
+      }
+      sc.bowMouthX = mouthNorm[0];
+      sc.bowMouthY = mouthNorm[1];
+    }
+  }
+  attachBowTargets(shibaCells, IVAN_BOW_GRID, "shiba", true, IVAN_BOW_GRID_MOUTH);
+  attachBowTargets(buttonCells, BUTTON_BOW_GRID, "button", false, BUTTON_BOW_GRID_MOUTH);
   const items = [];
   for (const c of shibaCells) items.push(c);
   for (const c of buttonCells) items.push(c);
@@ -308,12 +482,8 @@
     const u = i / (ARC_DOTS - 1);
     items.push({kind: "arc", u, seed: fract(Math.sin((i + 7) * 57.19) * 43758.5453)});
   }
-  for (let i = 0; i < GRASS_DOTS; i++) {
-    const side = i < 14 ? -1 : i < 28 ? 1 : 0;
-    const slot = side === -1 ? i : side === 1 ? i - 14 : i - 28;
-    const count = side === 0 ? 8 : 14;
-    items.push({kind: "grass", side, slot, count, seed: fract(Math.sin((i + 3) * 91.73) * 24634.63)});
-  }
+  for (const pt of buildIvanCushion()) items.push(pt);
+  for (const pt of buildButtonPillow()) items.push(pt);
   for (let i = 0; i < MOTE_DOTS; i++) {
     items.push({
       kind: "mote",
@@ -355,6 +525,9 @@
   let last = 0, time = 0, frame = 0, openingDone = false;
   let focusX = null, focusAmt = 0, focusKind = "", lookGoal = 0, look = 0;
   const wake = {x: 0, y: 0, vx: 0, vy: 0, strength: 0, touch: false, ts: 0};
+  // Shared tug-of-war state locking both dogs' poses to the hippo's continuous mouth-to-butt rope.
+  const tug = {active: false, pullL: 0, pullR: 0, shakeY: 0, shakeV: 0, ballSlide: 0, releasedAt: 3.8};
+  const PLAY_TUG = true;
 
   // Gentle rolling meadow contour cradling the circular portrait with a log1p softmax.
   function meadowY(x, b) {
@@ -417,10 +590,10 @@
     const leftRoom = Math.max(0, duoRect.left - 14);
     const rightRoom = Math.max(0, width - duoRect.right - 14);
     const flank = Math.min(leftRoom, rightRoom);
-    const shibaSize = clamp(Math.min(flank / 1.46, duoRect.height * 0.90), 34, 128);
-    const buttonSize = shibaSize * 0.84;
-    const shibaX = clamp(duoRect.left - shibaSize * 0.72 - 12, shibaSize * 0.64 + 4, duoRect.left - shibaSize * 0.66 - 4);
-    const buttonX = clamp(duoRect.right + buttonSize * 0.74 + 12, duoRect.right + buttonSize * 0.68 + 4, width - buttonSize * 0.74 - 4);
+    const shibaSize = clamp(Math.min(flank / 1.24, duoRect.height * 0.94), 38, 134);
+    const buttonSize = shibaSize * 0.89;
+    const shibaX = clamp(duoRect.left - shibaSize * 0.62 - 14, shibaSize * 0.56 + 4, duoRect.left - shibaSize * 0.56 - 4);
+    const buttonX = clamp(duoRect.right + buttonSize * 0.64 + 14, duoRect.right + buttonSize * 0.58 + 4, width - buttonSize * 0.58 - 4);
     const arcHalfSpan = Math.min(width * 0.46, Math.max(shibaX ? cx - shibaX + shibaSize * 0.98 : 0, buttonX - cx + buttonSize * 1.02));
     const meadow = {
       cx,
@@ -431,8 +604,8 @@
       gap: clamp(10.5, 6, 13),
       halfSpan: arcHalfSpan
     };
-    const shibaFootY = meadowY(shibaX, meadow) + 1;
-    const buttonFootY = meadowY(buttonX, meadow) + 1;
+    const shibaFootY = meadowY(shibaX, meadow) - 1;
+    const buttonFootY = meadowY(buttonX, meadow) - 1;
 
     geom = {
       cx,
@@ -567,42 +740,45 @@
       const edge = Math.sin(Math.PI * c.u);
       out.x = x;
       out.y = meadowY(x, meadow) + bowDip + (dxS > 0.25 ? 0.5 : 0);
-      out.z = -0.35;
-      out.r = (0.72 + 0.52 * edge ** 0.7) * clamp(shiba.size / 118, 0.72, 1.04);
-      out.alpha = (palette.dark ? 0.44 : 0.58) * (0.12 + 0.88 * edge ** 0.85);
+      out.z = -0.45;
+      out.r = (0.64 + 0.42 * edge ** 0.7) * clamp(shiba.size / 118, 0.72, 1.04);
+      out.alpha = (palette.dark ? 0.30 : 0.40) * (0.08 + 0.92 * edge ** 0.85);
       out.rgb = palette.meadowMid;
       return;
     }
 
-    if (c.kind === "grass") {
-      let anchorX, spread;
-      if (c.side < 0) {
-        anchorX = shiba.x;
-        spread = shiba.size * 0.56;
-      } else if (c.side > 0) {
-        anchorX = btn.x;
-        spread = btn.size * 0.60;
-      } else {
-        anchorX = meadow.cx;
-        spread = meadow.halfSpan * 0.86;
-      }
-      const u = (c.slot / Math.max(1, c.count - 1)) * 2 - 1;
-      const x = c.side === 0
-        ? anchorX + (u < 0 ? -boxes.R - 18 + u * 26 : boxes.R + 18 + u * 26)
-        : anchorX + u * spread;
-      const base = meadowY(x, meadow) + 1;
-      const tall = c.slot % 3 === 0 ? 5.2 + 3.6 * c.seed : (c.slot % 3 === 1 ? 2.6 + 2.0 * c.seed : 0.6);
-      const scaleH = clamp(shiba.size / 115, 0.62, 1.0);
-      const sway = (st.breeze * (0.9 + 1.3 * st.gust) + 0.45 * Math.sin(t * 2.1 + c.seed * 6.28)) * tall * 0.36;
-      out.x = x + sway;
-      out.y = base - tall * scaleH;
-      out.z = -0.18;
-      out.r = clamp(shiba.size * 0.0082, 0.58, 1.02) * (tall > 4 ? 1.06 : 0.88);
-      out.alpha = tall > 4 ? 0.82 : 0.50;
-      out.rgb = tall > 4 ? palette.meadowLight : palette.meadowMid;
-      out.shine = tall > 4 ? 0.16 * st.gust : 0;
-      out.glow = tall > 4 ? 0.18 * st.gust : 0;
-      out.sprite = palette.sprites?.meadow || null;
+    if (c.kind === "cushion") {
+      const isShiba = c.dog === "shiba";
+      const dog = isShiba ? boxes.shiba : boxes.button;
+      const squish = isShiba ? 0 : (st.buttonBow * 1.45 - st.buttonRecoil * 0.35);
+      const yScale = 1 - clamp(squish, -0.18, 0.24);
+      const xSpread = 1 + clamp(squish, -0.10, 0.14) * 0.22;
+      const px = dog.x + c.ox * dog.size * xSpread;
+      const py = dog.y + c.oy * dog.size * yScale + (squish > 0 ? squish * dog.size * 0.03 : 0);
+      const shimmer = c.tone === "gold"
+        ? 0.26 * (0.5 + 0.5 * Math.sin(t * 1.35 + c.seed * 6.28))
+        : 0;
+      const col = isShiba
+        ? (c.tone === "trim" ? palette.shiba["#"]
+          : c.tone === "border" ? palette.shiba["d"]
+          : c.tone === "gold" ? palette.dandelion
+          : c.tone === "cream" ? palette.shiba["o"]
+          : c.tone === "motif" ? palette.shiba["t"]
+          : palette.meadowMid)
+        : (c.tone === "trim" ? palette.button["#"]
+          : c.tone === "border" ? palette.button["d"]
+          : c.tone === "gold" ? palette.dandelion
+          : c.tone === "cream" ? palette.button["o"]
+          : palette.meadowMid);
+      out.x = px;
+      out.y = py;
+      out.z = -0.28 + (c.tone === "gold" || c.tone === "cream" ? 0.04 : 0);
+      out.r = c.rad * clamp(dog.size * 0.0092, 0.62, 1.18);
+      out.alpha = c.alpha * (palette.dark ? 1.0 : 0.96);
+      out.rgb = col;
+      out.shine = shimmer;
+      out.glow = palette.glow > 0 ? (c.tone === "gold" ? 0.34 + shimmer * 0.5 : c.tone === "cream" ? 0.10 : 0) : 0;
+      out.sprite = palette.sprites ? (c.tone === "gold" ? palette.sprites.dandelion : isShiba ? palette.sprites.cream : palette.sprites.white) : null;
       return;
     }
 
@@ -693,10 +869,10 @@
 
     const pal = isShiba ? palette.shiba : palette.button;
     const rgb = pal[c.ch] || pal["#"];
-    // Airy jewel-like dot radius matching raven.js negative-space delicacy.
-    const baseR = clamp(dog.size * 0.0086, 0.56, 1.18);
+    // Crisp, friendly dot radius matching the cuter lower-row silhouettes.
+    const baseR = clamp(dog.size * 0.0084, 0.56, 1.16);
     const depthSize = 0.90 + 0.16 * c.depth + 0.14 * sheenWave;
-    const accentR = c.ch === "o" ? 1.04 : c.ch === "n" ? 1.08 : c.ch === "d" ? 0.94 : 1.0;
+    const accentR = c.ch === "e" ? 1.24 : c.ch === "o" ? 1.02 : c.ch === "n" ? 1.10 : c.ch === "d" ? 0.92 : 1.0;
 
     out.x = dog.x + rx * dog.size;
     out.y = dog.y + ry * dog.size + (isShiba ? 0 : st.buttonRecoil * 2.2);
@@ -709,7 +885,7 @@
     if (palette.sprites) {
       out.sprite = isShiba
         ? (c.ch === "o" ? palette.sprites.cream : palette.sprites.shiba)
-        : (c.ch === "o" ? palette.sprites.white : palette.sprites.merle);
+        : (c.ch === "e" ? palette.sprites.white : c.ch === "o" ? palette.sprites.white : palette.sprites.merle);
     }
   }
 
@@ -735,37 +911,41 @@
     if (dirty || !geom) measureGeometry();
     if (scrollDirty || !boxes) updateScrollLayout();
 
-    // Initialize delicate opening mist arrival rising from the meadow horizon.
+    // Update opening tug-of-war clock (0..3.6s tug on hippo rope, 3.6..5.8s arc up to cushions).
+    const tugDuration = tug.releasedAt;
+    const tr = boxes.threadRect;
+    const inOpeningTug = PLAY_TUG && !reduceMotion && tr && tr.width > 40 && time < tugDuration + 2.4;
     if (!openingDone) {
       openingDone = true;
-      if (reduceMotion || scrollY > 12) {
+      if (reduceMotion || scrollY > 12 || !tr || tr.width <= 40 || !PLAY_TUG) {
+        tug.active = false;
+        time = Math.max(time, tugDuration + 3.0);
         snap = true;
       } else {
-        for (let i = 0; i < TOTAL; i++) {
-          const d = dots[i];
-          const c = d.cell;
-          const isShiba = c.kind === "shiba";
-          const isBtn = c.kind === "button";
-          const anchor = isShiba ? boxes.shiba : isBtn ? boxes.button : {x: boxes.meadow.cx, y: boxes.meadow.baseY, size: boxes.R * 2};
-          const px = c.kind === "arc"
-            ? boxes.meadow.cx + (c.u * 2 - 1) * boxes.meadow.halfSpan
-            : anchor.x + (d.seed - 0.5) * anchor.size * (isShiba || isBtn ? 0.55 : 0.45);
-          d.x = px;
-          d.y = c.kind === "arc" ? meadowY(px, boxes.meadow) : anchor.y - 4 - d.seed * (isShiba || isBtn ? 22 : 8);
-          d.z = (d.seed - 0.5) * 10;
-          d.vx = (d.seed - 0.5) * 18;
-          d.vy = isShiba || isBtn ? -16 - 18 * d.seed : 0;
-          d.vz = 0;
-          const pal = isShiba ? palette.shiba : isBtn ? palette.button : null;
-          const rgb0 = pal ? (pal[c.ch] || pal["#"]) : (c.kind === "mote" ? palette.dandelion : palette.meadowMid);
-          d.rgb[0] = rgb0[0];
-          d.rgb[1] = rgb0[1];
-          d.rgb[2] = rgb0[2];
-          d.alpha = c.kind === "arc" ? 0.35 : c.kind === "grass" ? 0.22 : (c.kind === "mote" ? 0 : 0.08);
-          d.departAt = c.kind === "arc" ? 0 : c.kind === "grass" ? 0.08 * d.seed : 0.02 + 0.20 * d.seed;
-        }
-        snap = false;
+        tug.active = true;
+        // Start both dogs right beside the ends of the hippo tug toy on frame 0.
+        snap = true;
       }
+    }
+    if (!reduceMotion && tr && tr.width > 40 && time < tugDuration) {
+      tug.active = true;
+      // Alternating playful tug-of-war: Ivan pulls butt-rope left, Button pulls balls right, then quick double-shake.
+      const pL1 = smoothstep(0.25, 0.85, time) * (1 - smoothstep(1.15, 1.55, time));
+      const pR1 = smoothstep(1.35, 1.95, time) * (1 - smoothstep(2.25, 2.65, time));
+      const pSh = smoothstep(2.60, 2.85, time) * (1 - smoothstep(3.30, 3.58, time));
+      const shk = Math.sin((time - 2.60) * 18.0) * pSh;
+      tug.pullL = -10.5 * pL1 + 2.2 * pR1 - 5.5 * pSh + shk * 2.2;
+      tug.pullR = -2.8 * pL1 + 11.5 * pR1 + 5.8 * pSh + shk * 2.2;
+      tug.shakeY = shk * 2.8;
+      // Red balls slide cleanly from Button's end (0) all the way across the rope to Ivan's end (1) and back!
+      tug.ballSlide = clamp(
+        smoothstep(0.28, 1.05, time) * (1 - smoothstep(1.38, 2.15, time)) +
+        0.55 * smoothstep(2.55, 2.95, time) * (1 - smoothstep(3.25, 3.65, time)),
+        0, 1
+      );
+    } else if (tug.active && time >= tugDuration) {
+      tug.active = false;
+      tug.pullL = tug.pullR = tug.shakeY = tug.ballSlide = 0;
     }
 
     look += (lookGoal - look) * (still ? 1 : 1 - Math.exp(-5 * dt));
@@ -784,12 +964,90 @@
       const highlightRgb = palette.dark ? [252, 246, 234] : [255, 250, 242];
       let rCount = 0;
 
+      // Compute opening tug poses with BOTH dogs' mouths clamped directly onto the rope ends!
+      const ropeYNow = tug.ropeY || (tr ? tr.top + tr.height * 0.52 : boxes.shiba.y);
+      const tugLeftEdge = tug.leftEnd || (tr ? tr.left + tr.width * 0.14 : boxes.shiba.x);
+      const tugRightEdge = tug.rightEnd || (tr ? tr.right - tr.width * 0.14 : boxes.button.x);
+      // Size the play-bow dogs so both fit comfortably alongside the hippo rope on desktop AND mobile!
+      const tugLeftRoom = Math.max(20, (tug.actualLeftEnd ?? tugLeftEdge) - 6);
+      const tugRightRoom = Math.max(20, width - (tug.actualRightEnd ?? tugRightEdge) - 6);
+      const tugMaxFlank = Math.min(tugLeftRoom, tugRightRoom);
+      const tugDogS = clamp(Math.min(tugMaxFlank / 1.44, width < 520 ? 52 : 76), 34, 76);
+      const tugDogB = tugDogS * 0.90;
+      const ivanMouthX = tug.actualLeftEnd ?? (tugLeftEdge + tug.pullL);
+      const btnMouthX = tug.actualRightEnd ?? (tugRightEdge + tug.pullR);
+      const mouthY = tug.actualRopeY ?? (ropeYNow + tug.shakeY * 0.65);
+      const tScene = reduceMotion ? 0 : Math.max(0, time - (tugDuration + 1.6));
+
       for (let i = 0; i < TOTAL; i++) {
         const dot = dots[i];
         const c = dot.cell;
-        evaluateTarget(dot, reduceMotion ? 0 : time, st, target);
+        const isDog = c.kind === "shiba" || c.kind === "button";
+        evaluateTarget(dot, tScene, st, target);
 
-        const ready = snap || still || time >= dot.departAt;
+        // During opening tug (0..3.8s) and graceful arc-up (3.8..5.7s), show the crisp 4-paw play-bow grids!
+        let tugOverride = false;
+        let climbPull = 0;
+        if (inOpeningTug && isDog && c.bow) {
+          const isShiba = c.kind === "shiba";
+          const uRaw = (time - (tugDuration + dot.seed * 0.34)) / 1.55;
+          const u = smoothstep(0, 1, uRaw);
+          if (u < 1) {
+            tugOverride = true;
+            const dSize = isShiba ? tugDogS : tugDogB;
+            const b = c.bow;
+            const anchorX = isShiba ? ivanMouthX : btnMouthX;
+            // Subtle tail wag & playful backward head-tug pull (ALL 4 paws stay anchored on floor!).
+            const backDist = clamp((isShiba ? (-0.28 - b.nx) : (b.nx - 0.28)) / 0.36, 0, 1);
+            const wagMask = backDist * smoothstep(-0.48, -0.78, b.ny);
+            const wagX = (isShiba ? 0.025 : 0.036) * Math.sin(time * 9.5 + (isShiba ? 0 : 1.7)) * wagMask;
+            const wagY = (isShiba ? 0.015 : 0.022) * Math.cos(time * 9.5 + (isShiba ? 0 : 1.7)) * wagMask;
+            // Tiny backward pull rock on torso/head while ALL 4 paws (ny > -0.05) stay planted on floor y=0!
+            const pullFactor = isShiba ? clamp(-tug.pullL / 12, -0.2, 1.0) : clamp(tug.pullR / 12, -0.2, 1.0);
+            const pawPin = smoothstep(-0.04, -0.22, b.ny);
+            const leanBack = (isShiba ? -1 : 1) * 0.024 * pullFactor * pawPin;
+            const tx0 = anchorX + (b.nx - c.bowMouthX + wagX + leanBack) * dSize;
+            const ty0 = mouthY + (b.ny - c.bowMouthY + wagY) * dSize + tug.shakeY * 0.35 * pawPin;
+            const palBow = isShiba ? palette.shiba : palette.button;
+            const bowRgb = palBow[b.ch] || palBow["#"];
+            const bowR = clamp(dSize * 0.0102, 0.50, 0.96) * (b.ch === "e" ? 1.24 : b.ch === "n" ? 1.10 : b.ch === "d" ? 0.92 : 1.0);
+            const bowAlpha = c.bowPrimary ? (b.ch === "d" ? 0.88 : 0.95) : 0;
+            if (u <= 0) {
+              target.x = tx0;
+              target.y = ty0;
+              target.z = b.depth * 0.16 + 0.08;
+              target.r = bowR;
+              target.alpha = bowAlpha;
+              target.rgb = bowRgb;
+              target.glow = palette.glow > 0 && b.ch === "e" ? 0.35 : 0;
+            } else {
+              // Sweeping curved ribbon leap well outside the heading & subtitle up to each cushion!
+              const arc = Math.sin(Math.PI * u);
+              const flare = (isShiba ? -1 : 1) * (width < 520 ? 34 : 138) * arc;
+              const swirl = (dot.seed - 0.5) * 14 * arc;
+              target.x = tx0 + (target.x - tx0) * u + flare + swirl;
+              target.y = ty0 + (target.y - ty0) * u - 26 * arc;
+              target.z = 0.15 + 0.25 * arc * Math.sin(u * Math.PI * 2 + dot.seed * 6.28);
+              target.r = bowR * (1 - u) + target.r * u;
+              target.alpha = bowAlpha * (1 - u) + target.alpha * u;
+              target.rgb = [
+                bowRgb[0] + (target.rgb[0] - bowRgb[0]) * u,
+                bowRgb[1] + (target.rgb[1] - bowRgb[1]) * u,
+                bowRgb[2] + (target.rgb[2] - bowRgb[2]) * u
+              ];
+              target.shine = Math.max(target.shine || 0, 0.42 * arc);
+              target.glow = palette.glow > 0 ? Math.max(target.glow, 0.65 * arc) : 0;
+              climbPull = 7.4;
+            }
+          }
+        } else if (inOpeningTug && (c.kind === "cushion" || c.kind === "arc")) {
+          // Softly fade cushions & floor arc in as the dogs climb up to rest on them.
+          const rev = smoothstep(tugDuration + 0.35, tugDuration + 1.55, time);
+          target.alpha *= rev;
+          target.glow *= rev;
+        }
+
+        const ready = snap || still || tugOverride || time >= dot.departAt;
         if (snap || still) {
           dot.x = target.x;
           dot.y = target.y;
@@ -797,11 +1055,11 @@
           dot.vx = dot.vy = dot.vz = 0;
         } else if (ready && dt > 0) {
           const isMote = c.kind === "mote";
-          const isGrass = c.kind === "grass";
-          const pull = isMote ? 2.4 : isGrass ? 9.5 : (c.kind === "arc" ? 5.2 : 6.4);
-          const damping = isMote ? 0.88 : isGrass ? 0.62 : 0.82;
+          const isCushion = c.kind === "cushion";
+          const pull = climbPull || (isMote ? 2.4 : isCushion ? 8.2 : (c.kind === "arc" ? 5.2 : 6.4));
+          const damping = isMote ? 0.88 : isCushion ? 0.80 : 0.82;
           advance(dot, target.x, target.y, target.z, dt, pull, damping, c.kind === "arc");
-          if (wake.strength > 0.02 && c.kind !== "arc") {
+          if (wake.strength > 0.02 && c.kind !== "arc" && c.kind !== "cushion") {
             const dx = dot.x - wake.x;
             const dy = dot.y - wake.y;
             const dist = Math.hypot(dx, dy);
@@ -821,7 +1079,7 @@
         const inkRate = snap || recolor ? 1 : clamp(dt * 8.5, 0, 1);
         dot.r += (target.r - dot.r) * inkRate;
         const goalAlpha = ready ? target.alpha : 0;
-        dot.alpha += (goalAlpha - dot.alpha) * (c.kind === "mote" && !ready ? 1 : inkRate);
+        dot.alpha += (goalAlpha - dot.alpha) * (snap || (c.kind === "mote" && !ready) ? 1 : inkRate);
         dot.glow += (target.glow - dot.glow) * inkRate;
         const shine = target.shine || 0;
         for (let ch = 0; ch < 3; ch++) {
@@ -885,7 +1143,27 @@
     schedule();
   }
 
-  // Quiet damped 1D Kelvin-Voigt dotted ground thread beneath Lucy's bio.
+  // Hasbro Hungry Hungry Hippo plush rope tug-toy (Ivan pulls hippo left, Button pulls red balls right).
+  const HIPPO_GRID = [
+    "....................yy",
+    "................yyy.yy",
+    "................ybyyyyyyy...yy",
+    "................yybyyywyyyyyyyyy",
+    ".......yyyyyyy...yyyyywkyyyyyyyy",
+    "......yyyyyyyyyyyyyyyywkyyyyyyyyy",
+    "...yyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+    "..yyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+    "yy.yyyyyyyyyyyyyyyyyyyyyyyyyyyyw....rrrrr......rrrr",
+    "yy.yyyyyyyyyyyyyyyyyyyyyyww..w.....rrrrrr.....rrrrrr",
+    "...yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyrrrrrryyyyyrrrrryyyyyy",
+    "...yyyyyyyyyyyyyyyyyyyyyyyyw.wyyyyyyrrrrrryyyyrrrrrrywyyyy",
+    ".yyyyyyyyyyyyyyyyyyyyyyyyyyywww.....rrrrr.....rrrrrr",
+    "ybyyyyyyyyyyyyyyyyyyyybyyyyyyyy......rrr.......rrrr",
+    "bbyyyyyyyyyyyyyyyyyyyybb...yy",
+    "ybyyyyyyyyyyyyyyyyyyyyby",
+    ".yyyyy............yyyyb"
+  ];
+
   function mountDividerThread() {
     const linksWrap = document.querySelector(".home-links-wrap");
     if (!threadBand || threadBand.querySelector("canvas")) return;
@@ -894,14 +1172,70 @@
     const tCtx = tCanvas.getContext("2d");
     if (!tCtx) return;
 
-    const nodes = Array.from({length: MAX_NODES}, () => ({dy: 0, vy: 0, glint: 0}));
-    const vyPrev = new Float32Array(MAX_NODES);
-    const wakeT = {x: 0, y: 0, vy: 0, strength: 0, ts: 0};
-    let tw = 0, th = 0, tdpr = 1, tFrame = 0, tLast = 0, active = false;
-
-    function nodeCount(len) {
-      return clamp(Math.round(len / 7.6), 30, MAX_NODES);
+    const H = HIPPO_GRID.length;
+    const W = Math.max(...HIPPO_GRID.map(r => r.length));
+    const cells = [];
+    for (let gy = 0; gy < H; gy++) {
+      const row = HIPPO_GRID[gy];
+      for (let gx = 0; gx < row.length; gx++) {
+        const ch = row.charAt(gx);
+        if (ch === "y" || ch === "r" || ch === "b" || ch === "w" || ch === "k") {
+          // Keep red balls as distinct sliding objects along the continuous butt-to-mouth-to-tip rope!
+          const uRope = clamp(gx / Math.max(1, W - 1), 0, 1);
+          const isTail = gx <= 4;
+          const isBall = ch === "r";
+          cells.push({
+            gx, gy, ch, uRope, isTail,
+            isBall,
+            ballIdx: isBall ? (gx < 45 ? 0 : 1) : -1,
+            isRope: (gy >= 9 && gy <= 12 && (gx <= 3 || gx >= 29)),
+            isThrough: false,
+            nx: (gx + 0.5 - W * 0.5) / W,
+            ny: (gy + 0.5 - H * 0.5) / H,
+            seed: fract(Math.sin(gx * 12.9898 + gy * 78.233) * 43758.5453)
+          });
+        }
+      }
     }
+
+    // Continuous straight braided rope threading straight THROUGH the hippo and under the sliding balls!
+    for (let gx = -10; gx <= -1; gx++) {
+      cells.push({
+        gx, gy: 10.5, ch: gx % 2 === 0 ? "y" : "w",
+        uRope: clamp((gx + 10) / (W + 13), 0, 0.16),
+        isTail: false, isBall: false, isRope: true, isThrough: true,
+        nx: (gx + 0.5 - W * 0.5) / W,
+        ny: (10.5 - H * 0.5) / H,
+        seed: fract(Math.sin(gx * 17.3 + 41.7) * 43758.5453)
+      });
+    }
+    // Unbroken braided rope behind the hippo body and behind the sliding red ball slots (gx = 0..W+3).
+    for (let gx = 0; gx <= W + 2; gx++) {
+      const exposedRight = gx >= 30;
+      if (!exposedRight && gx % 2 !== 0) continue;
+      cells.push({
+        gx, gy: 10.5, ch: exposedRight ? (gx % 2 === 0 ? "y" : "w") : (gx % 4 === 0 ? "b" : "w"),
+        uRope: clamp((gx + 10) / (W + 13), 0, 1),
+        isTail: false, isBall: false, isRope: true, isThrough: true,
+        nx: (gx + 0.5 - W * 0.5) / W,
+        ny: (10.5 - H * 0.5) / H,
+        seed: fract(Math.sin(gx * 29.1 + 13.7) * 43758.5453)
+      });
+    }
+    for (let gx = W; gx <= W + 3; gx++) {
+      cells.push({
+        gx, gy: 10.5, ch: gx % 2 === 0 ? "y" : "w",
+        uRope: clamp((gx + 10) / (W + 13), 0.85, 1),
+        isTail: false, isBall: false, isRope: true, isThrough: true,
+        nx: (gx + 0.5 - W * 0.5) / W,
+        ny: (10.5 - H * 0.5) / H,
+        seed: fract(Math.sin(gx * 19.7 + 71.3) * 43758.5453)
+      });
+    }
+    const wakeT = {x: 0, y: 0, vy: 0, strength: 0, ts: 0};
+    let tw = 0, th = 0, tdpr = 1, tFrame = 0, tLast = 0, tClock = 0;
+    let pullL = 0, pullLv = 0, pullR = 0, pullRv = 0, shakeY = 0, shakeV = 0, dragSide = 0, dragAmt = 0;
+    let glintL = 0, glintR = 0, glintM = 0;
 
     function resizeThread() {
       const r = threadBand.getBoundingClientRect();
@@ -920,53 +1254,45 @@
     }
 
     function inject(u, impulse, glintAdd) {
-      const count = nodeCount(tw || 320);
-      if (reduced.matches || held || count < 6) return;
-      const center = clamp(u, 0.04, 0.96) * (count - 1);
-      const rad = 0.08 * (count - 1);
-      for (let i = Math.max(1, Math.floor(center - rad)); i <= Math.min(count - 2, Math.ceil(center + rad)); i++) {
-        const d = (i - center) / rad;
-        if (Math.abs(d) >= 1) continue;
-        const w = (1 - d * d) ** 2 * Math.sin(Math.PI * i / (count - 1));
-        nodes[i].vy = clamp(nodes[i].vy + impulse * w, -140, 140);
-        nodes[i].glint = Math.min(1, nodes[i].glint + glintAdd * w);
-      }
-      active = true;
+      if (reduced.matches || held) return;
+      shakeV = clamp(shakeV + impulse * 0.55, -80, 80);
+      if (u < 0.48) { pullLv -= 24; glintL = Math.min(1, glintL + glintAdd); }
+      else if (u > 0.62) { pullRv += 24; glintR = Math.min(1, glintR + glintAdd); }
+      else { pullLv -= 14; pullRv += 14; glintM = Math.min(1, glintM + glintAdd); }
       scheduleThread();
     }
 
-    function step(dt, count) {
-      const lastIdx = count - 1;
-      nodes[0].dy = nodes[0].vy = nodes[0].glint = 0;
-      nodes[lastIdx].dy = nodes[lastIdx].vy = nodes[lastIdx].glint = 0;
-      if (wakeT.strength > 0.02) {
-        const rBrush = Math.min(44, tw * 0.1);
-        for (let i = 1; i < lastIdx; i++) {
-          const u = i / lastIdx;
-          const dist = Math.hypot(u * tw - wakeT.x, th * 0.5 + nodes[i].dy - wakeT.y);
-          if (dist < rBrush) {
-            const w = (1 - dist / rBrush) ** 2 * Math.sin(Math.PI * u);
-            nodes[i].vy += clamp(wakeT.vy * 1.4, -700, 700) * w * wakeT.strength * dt;
-            nodes[i].glint = Math.min(1, nodes[i].glint + w * 0.28);
-          }
-        }
+    function step(dt) {
+      tClock += dt;
+      // Gentle unhurried alternating tug-of-war: Ivan pulls the yellow hippo left, Button pulls the red balls right.
+      let goalL, goalR;
+      if (tug.active) {
+        // Locked directly to Ivan & Button during the opening tug-of-war!
+        goalL = tug.pullL;
+        goalR = tug.pullR;
+      } else {
+        const tugPhase = tClock % 11.0;
+        const autoL = -3.4 * smoothstep(1.2, 1.9, tugPhase) * (1 - smoothstep(2.6, 3.5, tugPhase));
+        const autoR = 4.2 * smoothstep(6.2, 6.9, tugPhase) * (1 - smoothstep(7.6, 8.5, tugPhase));
+        const linkPullL = focusKind === "cv" ? -4.8 * focusAmt : 0;
+        const linkPullR = focusKind === "linkedin" ? 5.2 * focusAmt : 0;
+        goalL = autoL + linkPullL + (dragSide < 0 ? dragAmt : 0);
+        goalR = autoR + linkPullR + (dragSide > 0 ? dragAmt : 0);
       }
-      const c2 = (0.45 * lastIdx) ** 2;
-      const visc = 4.2 * (lastIdx / (MAX_NODES - 1)) ** 2;
-      const h = dt / 8;
-      for (let s = 0; s < 8; s++) {
-        for (let i = 0; i <= lastIdx; i++) vyPrev[i] = nodes[i].vy;
-        for (let i = 1; i < lastIdx; i++) {
-          const lapY = nodes[i - 1].dy - 2 * nodes[i].dy + nodes[i + 1].dy;
-          const lapV = vyPrev[i - 1] - 2 * vyPrev[i] + vyPrev[i + 1];
-          nodes[i].vy += (c2 * lapY + visc * lapV - 0.45 * nodes[i].vy) * h;
-        }
-        for (let i = 1; i < lastIdx; i++) {
-          nodes[i].dy = clamp(nodes[i].dy + nodes[i].vy * h, -10, 10);
-        }
-      }
-      const decay = Math.exp(-2.2 * dt);
-      for (let i = 1; i < lastIdx; i++) nodes[i].glint *= decay;
+
+      const kAx = 28, dAx = 7.2;
+      pullLv += ((goalL - pullL) * kAx - dAx * pullLv) * dt;
+      pullL = clamp(pullL + pullLv * dt, -9, 3);
+      pullRv += ((goalR - pullR) * kAx - dAx * pullRv) * dt;
+      pullR = clamp(pullR + pullRv * dt, -3, 10);
+
+      shakeV += (-58 * shakeY - 6.8 * shakeV) * dt;
+      shakeY = clamp(shakeY + shakeV * dt, -6, 6);
+
+      const decay = Math.exp(-2.8 * dt);
+      glintL *= decay;
+      glintR *= decay;
+      glintM *= decay;
     }
 
     function drawThread(now) {
@@ -978,47 +1304,98 @@
       wakeT.strength *= Math.exp(-5.5 * dt);
       const goal = focusX !== null && !reduced.matches ? 1 : 0;
       focusAmt += (goal - focusAmt) * (reduced.matches ? 1 : 1 - Math.exp(-7 * dt));
-      const count = nodeCount(tw);
-      if (!still && dt > 0) step(dt, count);
-      else if (reduced.matches) for (let i = 0; i < count; i++) nodes[i].dy = nodes[i].vy = nodes[i].glint = 0;
+      if (!still && dt > 0) step(dt);
+      else if (reduced.matches) {
+        pullL = pullR = pullLv = pullRv = shakeY = shakeV = 0;
+        glintL = glintR = glintM = 0;
+      }
 
-      const rest = palette.meadowMid;
-      const tint = palette.linkTints[focusKind] || palette.dandelion;
-      const sprite = focusKind === "cv" ? palette.sprites?.shiba
-        : focusKind === "email" ? palette.sprites?.merle
-        : palette.sprites?.meadow;
-      let energy = 0;
+      const drawW = Math.min(tw * 0.66, th * 0.74 * (W / H));
+      const drawH = drawW * (H / W);
+      const cx = tw * 0.53;
+      const cy = th * 0.48;
+      const stepPx = drawW / W;
+      const dotR = clamp(stepPx * 0.34, 0.62, 1.38);
+      const tRectNow = threadBand.getBoundingClientRect();
+      // Publish exact rendered rope-end coordinates (including live elastic pull & shake)
+      // so both Ivan's and Button's jaws stay clamped 0px onto the moving rope tips every frame!
+      const tipL = pullL * (1 - 0) + pullR * 0;
+      const tipR = pullL * 0 + pullR * 1;
+      const liveBounce = (shakeY + (tug.active ? tug.shakeY : 0));
+      tug.leftEnd = tRectNow.left + cx + (-10 + 0.5 - W * 0.5) / W * drawW;
+      tug.rightEnd = tRectNow.left + cx + (W + 3.5 - W * 0.5) / W * drawW;
+      tug.ropeY = tRectNow.top + cy + (10.5 - H * 0.5) / H * drawH;
+      tug.actualLeftEnd = tug.leftEnd + tipL;
+      tug.actualRightEnd = tug.rightEnd + tipR;
+      tug.actualRopeY = tug.ropeY + liveBounce * 0.65;
+
+      const hlL = focusKind === "cv" ? focusAmt : 0;
+      const hlM = focusKind === "email" ? focusAmt : 0;
+      const hlR = focusKind === "linkedin" ? focusAmt : 0;
+      const spY = palette.sprites?.toyYellow || null;
+      const spR = palette.sprites?.toyRed || null;
+
+      // Compute sliding ball offset from right end (0) all the way across the rope to left end (1)!
+      // During opening tug it tracks tug.ballSlide; afterward it gently glides once per idle tug cycle.
+      const idleSlide = !tug.active
+        ? smoothstep(1.2, 2.5, tClock % 11.0) * (1 - smoothstep(5.5, 7.2, tClock % 11.0)) * 0.92
+        : 0;
+      const slideU = tug.active ? tug.ballSlide : clamp(idleSlide + hlL * 0.85 - hlR * 0.15, 0, 1);
+      const slideSpanPx = drawW * 0.78;
+
       tCtx.clearRect(0, 0, tw, th);
-      for (let i = 0; i < count; i++) {
-        const u = i / (count - 1);
-        const edge = Math.sin(Math.PI * u) ** 1.6;
-        const bell = focusX !== null && focusAmt > 0.01
-          ? focusAmt * Math.exp(-(((u * 2 - 1 - focusX) / 0.15) ** 2))
-          : 0;
-        const n = nodes[i];
-        energy = Math.max(energy, Math.abs(n.dy) + Math.abs(n.vy) * 0.03 + n.glint);
-        const r = Math.max(0.75, (0.98 + 0.44 * edge) * (1 + 0.25 * n.glint + 0.16 * bell));
-        const a = clamp((palette.dark ? 0.56 : 0.72) * (0.06 + 0.94 * edge) + n.glint * 0.35 + bell * 0.30, 0, 1);
-        const mix = clamp(Math.max(bell * 0.78, n.glint * 0.65), 0, 1);
-        const px = u * tw;
-        const py = th * 0.5 - 3.5 * bell + n.dy;
-        if (sprite && (n.glint > 0.08 || bell > 0.12)) {
-          const hr = r * 4.2;
-          tCtx.globalAlpha = clamp(Math.max(n.glint, bell) * 0.30, 0, 0.35);
-          tCtx.drawImage(sprite, px - hr, py - hr, hr * 2, hr * 2);
+      // Paint static hippo & continuous rope first, then sliding red balls on top so they visibly travel end-to-end!
+      for (const passBalls of [false, true]) {
+        for (let i = 0; i < cells.length; i++) {
+          const c = cells[i];
+          if (c.isBall !== passBalls) continue;
+          const ropePull = pullL * (1 - c.uRope) + pullR * c.uRope;
+          const ballShift = c.isBall
+            ? -slideU * slideSpanPx + (c.ballIdx === 0 ? 0.0 : -0.02 * slideU * slideSpanPx)
+            : 0;
+          const sideShift = c.isBall
+            ? ropePull * 0.85 + ballShift
+            : c.isRope ? ropePull : (pullL * 0.65 + pullR * 0.30);
+          const tailSway = c.isTail && !still
+            ? Math.sin(tClock * 3.4 + c.gy * 0.6) * (0.9 + Math.abs(pullL) * 0.22)
+            : 0;
+          const bounce = (shakeY + (tug.active ? tug.shakeY : 0)) * (c.isBall ? 0.92 : c.isRope ? (0.5 + 0.6 * c.uRope) : 0.42);
+          const lift = -2.2 * (c.uRope > 0.32 ? hlR : c.uRope > 0 ? hlM : hlL);
+          let px = cx + c.nx * drawW + sideShift;
+          let py = cy + c.ny * drawH + bounce + tailSway + lift;
+
+          if (wakeT.strength > 0.04 && !still) {
+            const dx = px - wakeT.x;
+            const dy = py - wakeT.y;
+            const dist = Math.hypot(dx, dy);
+            if (dist < 30 && dist > 0.5) {
+              const push = (1 - dist / 30) * wakeT.strength * 2.4;
+              py += clamp(wakeT.vy * 0.008, -2.5, 2.5) * push;
+            }
+          }
+
+          const rgb = palette.toy[c.ch] || palette.toy.y;
+          const r = dotR * (c.isThrough ? 0.88 : c.ch === "k" ? 1.08 : c.ch === "w" ? 1.04 : c.ch === "r" ? 1.06 : 0.98);
+          const hl = c.isBall ? Math.max(hlR, glintR, slideU > 0.05 && slideU < 0.95 ? 0.35 : 0) : c.uRope > 0 ? Math.max(hlM, glintM) : Math.max(hlL, glintL);
+          const alpha = clamp((c.isThrough ? 0.88 : c.isBall ? 0.96 : c.ch === "k" ? 0.96 : c.ch === "w" ? 0.92 : 0.88) + hl * 0.12, 0, 1);
+
+          if (palette.glow > 0 && hl > 0.12) {
+            const sp = c.isBall ? spR : spY;
+            if (sp) {
+              const hr = r * 3.8;
+              tCtx.globalAlpha = clamp(hl * 0.24, 0, 0.28);
+              tCtx.drawImage(sp, px - hr, py - hr, hr * 2, hr * 2);
+            }
+          }
+          tCtx.globalAlpha = alpha;
+          tCtx.fillStyle = "rgb(" + rgb[0] + "," + rgb[1] + "," + rgb[2] + ")";
+          tCtx.beginPath();
+          tCtx.arc(px, py, r, 0, Math.PI * 2);
+          tCtx.fill();
         }
-        const cr = Math.round(rest[0] + (tint[0] - rest[0]) * mix);
-        const cg = Math.round(rest[1] + (tint[1] - rest[1]) * mix);
-        const cb = Math.round(rest[2] + (tint[2] - rest[2]) * mix);
-        tCtx.globalAlpha = a;
-        tCtx.fillStyle = "rgb(" + cr + "," + cg + "," + cb + ")";
-        tCtx.beginPath();
-        tCtx.arc(px, py, r, 0, Math.PI * 2);
-        tCtx.fill();
       }
       tCtx.globalAlpha = 1;
-      active = energy > 0.02 || wakeT.strength > 0.02 || Math.abs(goal - focusAmt) > 0.005;
-      if (!still && active) tFrame = requestAnimationFrame(drawThread);
+      if (!still) tFrame = requestAnimationFrame(drawThread);
     }
 
     function scheduleThread() {
@@ -1026,18 +1403,16 @@
     }
 
     if (linksWrap) {
-      const gaze = {cv: -0.9, intern: 0, email: 0.9};
+      const gaze = {cv: -0.9, email: 0, linkedin: 0.9};
       for (const [sel, kind] of [
         [".home-link--cv", "cv"],
-        [".home-link--intern", "intern"],
-        [".home-link--email", "email"]
+        [".home-link--email", "email"],
+        [".home-link--linkedin", "linkedin"]
       ]) {
         const el = linksWrap.querySelector(sel);
         if (!el) continue;
         const set = () => {
-          const br = threadBand.getBoundingClientRect();
-          const er = el.getBoundingClientRect();
-          if (br.width > 0) focusX = clamp(((er.left + er.width * 0.5) - br.left) / (br.width * 0.5) - 1, -0.9, 0.9);
+          focusX = gaze[kind] * 0.82;
           focusKind = kind;
           lookGoal = gaze[kind];
           scheduleThread();
@@ -1066,14 +1441,20 @@
     threadBand.addEventListener("pointerdown", e => {
       if (held || reduced.matches) return;
       const r = threadBand.getBoundingClientRect();
-      if (r.width > 0) inject((e.clientX - r.left) / r.width, 46, 0.85);
+      if (r.width > 0) {
+        const u = (e.clientX - r.left) / r.width;
+        dragSide = u < 0.48 ? -1 : u > 0.62 ? 1 : 0;
+        dragAmt = dragSide * 6.5;
+        inject(u, 42, 0.85);
+        setTimeout(() => { dragSide = 0; dragAmt = 0; }, 220);
+      }
     });
     if (window.ResizeObserver) new ResizeObserver(resizeThread).observe(threadBand);
     theme.addEventListener("change", () => { palette = readPalette(); recolor = true; tLast = 0; scheduleThread(); schedule(); });
     reduced.addEventListener("change", () => { tLast = 0; scheduleThread(); snap = true; schedule(); });
     if (button) button.addEventListener("click", () => { tLast = 0; scheduleThread(); });
     resizeThread();
-    setTimeout(() => inject(0.5, 22, 0.45), 550);
+    if (!PLAY_TUG || reduced.matches || scrollY > 12) setTimeout(() => inject(0.55, 18, 0.45), 650);
   }
 
   if (button) {
