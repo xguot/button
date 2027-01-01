@@ -287,7 +287,10 @@
                      "shiba-avatar.jpg" "shiba-sit.jpg" "shiba-rug.jpg"
                      "shiba-smile.jpg" "shiba-play.jpg"
                      "button-avatar.jpg" "button-lounge.jpg"
-                     "button-sit.jpg" "button-smile.jpg"))
+                     "button-sit.jpg" "button-smile.jpg"
+                     "dogs-stairs.jpg" "dogs-pose.jpg" "dogs-cuddle.jpg"
+                     "dogs-chill.jpg" "dogs-stand.jpg" "dogs-rug.jpg"
+                     "dogs-bandana.jpg" "dogs-playfight.jpg"))
         (unless (file-exists-p (expand-file-name rel site-public-dir))
           (fail "missing file: %s" rel)))
 
