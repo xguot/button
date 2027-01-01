@@ -1,6 +1,6 @@
 #+title: About
 #+setupfile: setup.org
-#+description: About Ruoyu (Lucy) Wu, Button (female Sheltie, b. Nov 19, 2024, 20 lbs), and Ivan (male Shiba Inu, b. Apr 20, 2021, 40 lbs).
+#+description: About Ruoyu (Lucy) Wu, Button (female Sheltie, b. Nov 19, 2024, 20 lbs), and Ivan (male Shiba Inu, b. Apr 20, 2022, 40 lbs).
 
 I’m Ruoyu (Lucy) Wu, a Public Policy and Leadership student at the University of Virginia’s Frank Batten School (Class of 2028), focused on health policy, economics, and federal oversight.
 
@@ -9,7 +9,7 @@ I’m Ruoyu (Lucy) Wu, a Public Policy and Leadership student at the University 
   :CUSTOM_ID: crew
   :END:
 
-- *Ivan* — male Shiba Inu, 40 lbs (b. April 20, 2021). Curly tail, sharp ears, loyal rug guardian.
+- *Ivan* — male Shiba Inu, 40 lbs (b. April 20, 2022). Curly tail, sharp ears, loyal rug guardian.
 - *Button* — female Shetland Sheepdog, 20 lbs (b. November 19, 2024). Blue merle coat, endless energy, bright smile.
 
 #+begin_export html

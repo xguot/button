@@ -75,7 +75,7 @@
     </a>
     <figcaption>
       <strong>Ivan</strong>
-      <span>Male Shiba Inu · b. Apr 20, 2021 · 40 lbs</span>
+      <span>Male Shiba Inu · b. Apr 20, 2022 · 40 lbs</span>
     </figcaption>
   </figure>
   <figure class="dog-card">
