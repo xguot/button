@@ -5,7 +5,7 @@
   // Pre-baked side-profile silhouettes so Safari, Chrome, and Firefox render
   // identical dot lattices without runtime SVG rasterization.
   //   # = main coat   o = cream/white markings   t = tan cheek/brow
-  //   d = dark fur accent   n = nose   . = empty/eye/smile
+  //   d = dark fur accent   n = nose or pupil   e = blue iris   . = empty/eye/smile
   const SHIBA_GRID = [
     ".......................#o",
     "......................oo#...d#",
@@ -525,8 +525,9 @@
       "o": parseHex(cs.getPropertyValue("--button-white"), dark ? [238, 242, 245] : [130, 152, 168]),
       "t": parseHex(cs.getPropertyValue("--button-tan"), dark ? [203, 141, 95] : [159, 99, 58]),
       "d": parseHex(cs.getPropertyValue("--button-dark"), dark ? [82, 104, 120] : [48, 66, 80]),
-      "e": parseHex(cs.getPropertyValue("--button-eye"), dark ? [134, 194, 223] : [51, 120, 152]),
-      "n": dark ? [30, 34, 38] : [28, 32, 36]
+      "e": parseHex(cs.getPropertyValue("--button-eye"), dark ? [125, 206, 255] : [46, 150, 212]),
+      "n": dark ? [30, 34, 38] : [28, 32, 36],
+      pupil: [4, 7, 10]
     };
     const meadowLight = parseHex(cs.getPropertyValue("--meadow-light"), dark ? [178, 203, 182] : [130, 160, 137]);
     const dandelion = parseHex(cs.getPropertyValue("--dandelion"), dark ? [230, 203, 140] : [184, 140, 66]);
@@ -643,6 +644,8 @@
     });
   }
 
+  const winterPupil = items.findIndex(c => c.kind === "button" && c.isEye && c.ch === "n");
+  const winterIris = items.findIndex(c => c.kind === "button" && c.isEye && c.ch === "e");
   const TOTAL = items.length;
   const dots = items.map(cell => ({
     cell,
@@ -1413,7 +1416,8 @@
     const sheenWave = Math.exp(-(((c.along - 1.55 * sheenPhase + 0.24) * 6.8) ** 2));
     const {x, y, depth} = pillowPoint(ds, c);
     const f = ds.facing;
-    const baseRgb = pal[c.ch] || pal["#"];
+    const winterEye = !isShiba && c.isEye;
+    const baseRgb = winterEye && c.ch === "n" ? pal.pupil : pal[c.ch] || pal["#"];
     const eyeClose = c.isEye ? ds.eyeClose : 0;
     const lidA = pal["#"], lidB = pal["d"];
     const rgb = eyeClose > 0.01
@@ -1426,21 +1430,39 @@
 
     const baseR = clamp(dog.size * 0.0084, palette.dark ? 0.56 : 0.64, 1.16);
     const depthSize = 0.90 + 0.16 * c.depth + 0.14 * sheenWave;
-    const accentR = c.ch === "e" ? 1.24 : c.ch === "o" ? 1.02 : c.ch === "n" ? 1.10 : c.ch === "d" ? 0.92 : 1.0;
+    const accentR = winterEye ? 1 : c.ch === "o" ? 1.02 : c.ch === "n" ? 1.10 : c.ch === "d" ? 0.92 : 1.0;
 
     out.x = dog.x + f * (x - 0.10) * dog.size;
     out.y = dog.y + (y - 0.029) * dog.size;
     out.z = depth + (c.depth * 0.18 + (c.ch === "o" ? 0.04 : 0) + (isShiba ? 0.02 : 0.01));
     out.r = baseR * depthSize * accentR * (1 + ds.fold * (0.26 * c.coat.back + 0.12 * c.coat.bib + 0.10 * ds.rollSin));
     out.alpha = (c.ch === "d" ? 0.86 : 0.94) * (0.90 + 0.10 * c.depth);
+    if (winterEye) out.alpha += (1 - out.alpha) * (1 - eyeClose);
     out.rgb = rgb;
-    out.shine = 0.42 * sheenWave + (c.part.startsWith("ear") ? 0.10 * ds.treatAmt : 0);
+    out.shine = winterEye ? 0 : 0.42 * sheenWave + (c.part.startsWith("ear") ? 0.10 * ds.treatAmt : 0);
     out.glow = palette.glow > 0 ? clamp(out.shine * 0.85, 0, 1) : 0;
     if (palette.sprites) {
       out.sprite = isShiba
         ? (c.ch === "o" ? palette.sprites.cream : palette.sprites.shiba)
         : (c.ch === "e" || c.ch === "o" ? palette.sprites.white : palette.sprites.merle);
     }
+  }
+
+  // Bring the two projected dots together at the edge of the pupil.
+  // Leave their grid positions intact for blinks, sleep and the flight.
+  function styleWinterEye(open) {
+    const p = winterPupil, i = winterIris;
+    const dx = rX[i] - rX[p], dy = rY[i] - rY[p];
+    const gap = Math.hypot(dx, dy);
+    const size = rR[p] + rR[i];
+    const amount = open * (1 - smoothstep(2 * size, 3 * size, gap));
+    rR[p] *= 1 + 0.52 * amount;
+    rR[i] *= 1 - 0.28 * amount;
+    const inset = amount * Math.max(0, 1 - (rR[p] + 0.48 * rR[i]) / Math.max(gap, 0.01));
+    rX[p] += dx * inset * 0.4;
+    rY[p] += dy * inset * 0.4;
+    rX[i] -= dx * inset * 0.6;
+    rY[i] -= dy * inset * 0.6;
   }
 
   function packColor(rgb) {
@@ -1583,6 +1605,8 @@
         }
         rOrder[rCount++] = i;
       }
+
+      styleWinterEye(1 - st.button.eyeClose);
 
       // Sort back-to-front so meadow arc & ambient motes tuck delicately behind Ivan & Button.
       const slice = rOrder.slice(0, rCount);
