@@ -15,6 +15,10 @@ I’m Ruoyu (Lucy) Wu, a Public Policy and Leadership student at the University 
 #+begin_export html
 <div class="photo-gallery">
   <figure>
+    <a href="./lucy-button.jpg"><img src="./lucy-button.jpg" alt="Lucy smiling with Button tucked under her chin" width="960" height="1280" loading="lazy" /></a>
+    <figcaption>Button and me</figcaption>
+  </figure>
+  <figure>
     <a href="./dogs-stairs.jpg"><img src="./dogs-stairs.jpg" alt="Button and Ivan standing side by side smiling on the stairs" width="960" height="1280" loading="lazy" /></a>
     <figcaption>Both smiling on the stairs</figcaption>
   </figure>

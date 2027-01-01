@@ -171,6 +171,9 @@
             (when home
               (format "<link rel=\"stylesheet\" href=\"%s/resources/style/index.css?v=%s\" type=\"text/css\" />"
                       root (site-asset-version "resources/style/index.css")))
+            (when (or home (string= rel-org-path "about.org"))
+              (format "<script defer src=\"%s/resources/js/photos.js?v=%s\"></script>"
+                      root (site-asset-version "resources/js/photos.js")))
             (when home
               (format "<script defer src=\"%s/resources/js/dogs.js?v=%s\"></script>"
                       root (site-asset-version "resources/js/dogs.js")))))
@@ -283,13 +286,13 @@
       (dolist (rel '(".nojekyll" "index.html" "experience.html" "internships.html"
                      "about.html" "cv.html" "404.html" "sitemap.xml" "robots.txt" "CNAME"
                      "Ruoyu_Wu_CV.pdf"
-                     "favicon.svg" "resources/js/dogs.js"
+                     "favicon.svg" "resources/js/dogs.js" "resources/js/photos.js"
                      "resources/style/org.css" "resources/style/index.css"
                      "resources/fonts/droid-serif.woff2"
                      "resources/fonts/droid-serif-italic.woff2"
                      "resources/fonts/droid-sans.woff2"
                      "resources/fonts/droid-sans-mono.woff2"
-                     "profile.jpg"
+                     "profile.jpg" "portrait.jpg" "lucy-button.jpg"
                      "shiba-smile.jpg" "button-smile.jpg"
                      "dogs-stairs.jpg" "dogs-pose.jpg"))
         (unless (file-exists-p (expand-file-name rel site-public-dir))

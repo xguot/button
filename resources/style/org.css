@@ -1133,12 +1133,22 @@ canvas.living-dogs {
   }
 }
 
-/* Photo gallery for Ivan and Button together */
+/* Crew photos */
 .photo-gallery {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 1.15rem;
   margin: 1.35rem 0 2rem;
+}
+
+@media (max-width: 36rem) {
+  .photo-gallery {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .photo-gallery figure:first-child {
+    grid-column: 1 / -1;
+  }
 }
 
 .photo-gallery figure {
@@ -1172,6 +1182,52 @@ canvas.living-dogs {
 .photo-gallery figcaption {
   font: 0.85rem/1.4 var(--sans);
   color: var(--text-muted);
+}
+
+a[aria-haspopup="dialog"] {
+  cursor: zoom-in;
+}
+
+html:has(.photo-viewer[open]) {
+  overflow: hidden;
+}
+
+.photo-viewer {
+  border: 0;
+  border-radius: 8px;
+  padding: 0;
+  background: var(--background);
+  cursor: zoom-out;
+}
+
+.photo-viewer::backdrop {
+  background: rgb(12 14 16 / 82%);
+}
+
+.photo-viewer img {
+  display: block;
+  max-width: 94vw;
+  max-height: 90vh;
+  max-height: 90dvh;
+  object-fit: contain;
+}
+
+.photo-viewer button {
+  position: absolute;
+  top: 0.6rem;
+  right: 0.6rem;
+  width: 2.75rem;
+  height: 2.75rem;
+  border: 0;
+  border-radius: 50%;
+  color: white;
+  background: rgb(12 14 16 / 70%);
+  font: 1.65rem/1 var(--sans);
+  cursor: pointer;
+}
+
+.photo-viewer button:focus-visible {
+  outline-color: white;
 }
 
 /* Homepage mascots palette (warm Shiba terracotta + cool Button blue-merle + meadow sage & dandelion) */
