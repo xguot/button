@@ -1019,12 +1019,6 @@ canvas.living-dogs {
   z-index: 4;
 }
 
-
-
-
-
-
-
 /* Postamble footer (orgmode.org #postamble) */
 #postamble {
   width: 100vw;
@@ -1182,19 +1176,19 @@ canvas.living-dogs {
 
 /* Homepage mascots palette (warm Shiba terracotta + cool Button blue-merle + meadow sage & dandelion) */
 :root {
-  --shiba-coat: #a85e2e;
-  --shiba-cream: #d4b995;
-  --shiba-brow: #e4c092;
+  --shiba-coat: #994f24;
+  --shiba-cream: #b59264;
+  --shiba-brow: #bf915c;
   --shiba-dark: #4f3728;
-  --button-merle: #506a7d;
-  --button-white: #9eafbb;
+  --button-merle: #415d72;
+  --button-white: #8298a8;
   --button-tan: #9f633a;
   --button-dark: #304250;
-  --button-eye: #4d8eb0;
-  --meadow-mid: #5d7a64;
+  --button-eye: #337898;
+  --meadow-mid: #526e59;
   --meadow-light: #82a089;
   --dandelion: #b88c42;
-  --toy-yellow: #c49a2a;
+  --toy-yellow: #ad8016;
   --toy-red: #ac443a;
 }
 

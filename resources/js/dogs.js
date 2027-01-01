@@ -514,27 +514,27 @@
     const cs = getComputedStyle(document.documentElement);
     const dark = theme.matches;
     const shiba = {
-      "#": parseHex(cs.getPropertyValue("--shiba-coat"), dark ? [216, 151, 99] : [168, 94, 46]),
-      "o": parseHex(cs.getPropertyValue("--shiba-cream"), dark ? [244, 234, 217] : [212, 185, 149]),
+      "#": parseHex(cs.getPropertyValue("--shiba-coat"), dark ? [216, 151, 99] : [153, 79, 36]),
+      "o": parseHex(cs.getPropertyValue("--shiba-cream"), dark ? [244, 234, 217] : [181, 146, 100]),
       "d": parseHex(cs.getPropertyValue("--shiba-dark"), dark ? [120, 88, 66] : [79, 55, 40]),
-      "t": parseHex(cs.getPropertyValue("--shiba-brow"), dark ? [240, 212, 174] : [228, 192, 146]),
+      "t": parseHex(cs.getPropertyValue("--shiba-brow"), dark ? [240, 212, 174] : [191, 145, 92]),
       "n": dark ? [38, 32, 28] : [34, 28, 25]
     };
     const button = {
-      "#": parseHex(cs.getPropertyValue("--button-merle"), dark ? [149, 177, 196] : [80, 106, 125]),
-      "o": parseHex(cs.getPropertyValue("--button-white"), dark ? [238, 242, 245] : [158, 175, 187]),
+      "#": parseHex(cs.getPropertyValue("--button-merle"), dark ? [149, 177, 196] : [65, 93, 114]),
+      "o": parseHex(cs.getPropertyValue("--button-white"), dark ? [238, 242, 245] : [130, 152, 168]),
       "t": parseHex(cs.getPropertyValue("--button-tan"), dark ? [203, 141, 95] : [159, 99, 58]),
       "d": parseHex(cs.getPropertyValue("--button-dark"), dark ? [82, 104, 120] : [48, 66, 80]),
-      "e": parseHex(cs.getPropertyValue("--button-eye"), dark ? [134, 194, 223] : [77, 142, 176]),
+      "e": parseHex(cs.getPropertyValue("--button-eye"), dark ? [134, 194, 223] : [51, 120, 152]),
       "n": dark ? [30, 34, 38] : [28, 32, 36]
     };
     const meadowLight = parseHex(cs.getPropertyValue("--meadow-light"), dark ? [178, 203, 182] : [130, 160, 137]);
     const dandelion = parseHex(cs.getPropertyValue("--dandelion"), dark ? [230, 203, 140] : [184, 140, 66]);
     const toy = {
-      y: parseHex(cs.getPropertyValue("--toy-yellow"), dark ? [228, 192, 84] : [196, 154, 42]),
+      y: parseHex(cs.getPropertyValue("--toy-yellow"), dark ? [228, 192, 84] : [173, 128, 22]),
       r: parseHex(cs.getPropertyValue("--toy-red"), dark ? [200, 88, 76] : [172, 68, 58]),
       b: shiba["d"],
-      w: dark ? [244, 239, 228] : [206, 198, 184],
+      w: dark ? [244, 239, 228] : [177, 162, 132],
       k: [30, 26, 22]
     };
     // Carry the site's slate, linen and coat colors into the woven patterns.
@@ -542,12 +542,12 @@
     const plaid = {
       base:  dark ? [156, 102, 66] : [148, 96, 62],
       mid:   dark ? [124, 78, 48]  : [118, 74, 46],
-      cream: dark ? [242, 228, 202]: [232, 218, 192],
+      cream: dark ? [242, 228, 202]: [206, 183, 147],
       dark:  dark ? [72, 46, 30]   : [58, 38, 26],
       slate
     };
     const needle = {
-      ivory:  dark ? [214, 210, 200]: [220, 212, 198],
+      ivory:  dark ? [214, 210, 200]: [193, 181, 163],
       indigo: button["#"],
       aqua:   button.e,
       taupe:  dark ? [168, 152, 136]: [150, 136, 122],
@@ -648,6 +648,7 @@
     cell,
     x: 0, y: 0, z: 0,
     vx: 0, vy: 0, vz: 0,
+    brushX: 0, brushY: 0,
     r: 1, alpha: 0, glow: 0,
     rgb: [150, 150, 150],
     rate: 0.82 + 0.36 * cell.seed
@@ -798,7 +799,7 @@
     out.y += start.sink;
     glide(start, x, y, u, c.seed, out);
     out.alpha *= 1 - 0.38 * Math.sin(Math.PI * u) ** 2;
-    const r = clamp(start.size * 0.0086, 0.56, 1.08);
+    const r = clamp(start.size * 0.0086, palette.dark ? 0.56 : 0.64, 1.08);
     out.r = r + (out.r - r) * quintic(u);
   }
 
@@ -1423,7 +1424,7 @@
         ]
       : baseRgb;
 
-    const baseR = clamp(dog.size * 0.0084, 0.56, 1.16);
+    const baseR = clamp(dog.size * 0.0084, palette.dark ? 0.56 : 0.64, 1.16);
     const depthSize = 0.90 + 0.16 * c.depth + 0.14 * sheenWave;
     const accentR = c.ch === "e" ? 1.24 : c.ch === "o" ? 1.02 : c.ch === "n" ? 1.10 : c.ch === "d" ? 0.92 : 1.0;
 
@@ -1475,7 +1476,9 @@
     if (rope && paintThread) paintThread(still, still ? 0 : dt, rope, motion);
 
     if (!still) look += (lookGoal - look) * (1 - Math.exp(-5 * dt));
-    wake.strength *= Math.exp(-5.5 * dt);
+    wake.strength = still ? 0 : wake.strength * Math.exp(-7 * dt);
+    const reach = wake.touch ? 44 : 62;
+    const brushRate = still || snap ? 1 : 1 - Math.exp(-18 * dt);
 
     ctx.setTransform(renderScale, 0, 0, renderScale, 0, 0);
     ctx.clearRect(0, 0, width, bufferCssH);
@@ -1516,8 +1519,7 @@
           if (c.kind === "prop") target.alpha = 0;
         }
 
-        // Spring lag and pointer forces belong to the free motes only.
-        // Sampling attached dots directly keeps contact exact at every FPS.
+        // Only free motes have inertia. Keep all joint positions exact.
         if (snap || still || c.kind !== "mote") {
           dot.x = target.x;
           dot.y = target.y;
@@ -1529,7 +1531,6 @@
             const dx = dot.x - wake.x;
             const dy = dot.y - wake.y;
             const dist = Math.hypot(dx, dy);
-            const reach = wake.touch ? 44 : 62;
             if (dist < reach && dist > 0.5) {
               const imp = (1 - dist / reach) ** 2 * wake.strength * dt;
               const repel = 10 * reach / Math.max(1, dist);
@@ -1544,15 +1545,32 @@
         dot.r += (target.r - dot.r) * inkRate;
         dot.alpha += (target.alpha - dot.alpha) * inkRate;
         dot.glow += (target.glow - dot.glow) * inkRate;
-        const shine = target.shine || 0;
+        const shine = target.shine * (palette.dark ? 1 : 0.50);
         for (let ch = 0; ch < 3; ch++) {
           const lit = target.rgb[ch] + (highlightRgb[ch] - target.rgb[ch]) * shine * 0.72;
           dot.rgb[ch] += (lit - dot.rgb[ch]) * inkRate;
         }
 
-        if (dot.alpha < 0.008) continue;
-        rX[i] = dot.x;
-        rY[i] = dot.y;
+        if (dot.alpha < 0.008) {
+          dot.brushX = dot.brushY = 0;
+          continue;
+        }
+        // A soft, local displacement follows the stroke. Apply it only
+        // at paint time so the coat always returns to the current pose.
+        let brushX = 0, brushY = 0;
+        if (wake.strength > 0.01 && c.kind !== "mote") {
+          const dx = dot.x - wake.x, dy = dot.y - wake.y;
+          const d2 = (dx * dx + dy * dy) / (reach * reach);
+          if (d2 < 1) {
+            const weight = wake.strength * (1 - d2) ** 2;
+            brushX = weight * (0.34 * dx + 0.008 * wake.vx);
+            brushY = weight * (0.34 * dy + 0.008 * wake.vy);
+          }
+        }
+        dot.brushX += (brushX - dot.brushX) * brushRate;
+        dot.brushY += (brushY - dot.brushY) * brushRate;
+        rX[i] = dot.x + dot.brushX;
+        rY[i] = dot.y + dot.brushY;
         rZ[i] = dot.z;
         rR[i] = Math.max(0.32, dot.r * (1 + 0.14 * dot.z));
         rA[i] = clamp(dot.alpha, 0, 1);
@@ -1592,7 +1610,7 @@
       ctx.globalAlpha = 1;
     }
 
-    snap = false;
+    snap = !anyVisible;
     recolor = false;
     if (!still) schedule();
   }
@@ -1671,7 +1689,6 @@
       }
     }
 
-    const wakeT = {x: 0, y: 0, vy: 0, strength: 0, ts: 0};
     let tw = 0, th = 0, tClock = 0;
     let shakeY = 0, shakeV = 0, drag = 0, dragV = 0;
     let glintL = 0, glintR = 0, glintM = 0;
@@ -1722,7 +1739,6 @@
 
     paintThread = function (still, dt, rope, motion) {
       if (!tw || !th) return;
-      wakeT.strength *= Math.exp(-5.5 * dt);
       const goal = focusKind && !reduced.matches ? 1 : 0;
       focusAmt += (goal - focusAmt) * (reduced.matches ? 1 : 1 - Math.exp(-7 * dt));
       if (!still && dt > 0) step(dt);
@@ -1792,6 +1808,8 @@
         tCtx.fill();
       }
 
+      const pointerX = wake.x - boxes.threadRect.left;
+      const pointerY = wake.y - boxes.threadRect.top;
       // All plush dots share the same pivot and rotation.
       const hCx = cx + (16.4 - midCol) * stepPx + hippoShiftX;
       const hCy = cy + liveBounce * 0.42 + hippoY - 2.2 * hlM;
@@ -1802,12 +1820,12 @@
         const ly = (c.gy + 0.5 - H / 2) * stepPx;
         const px = hCx + lx * cosH - ly * sinH;
         let py = hCy + lx * sinH + ly * cosH;
-        if (wakeT.strength > 0.04 && !still) {
-          const dx = px - wakeT.x;
-          const dy = py - wakeT.y;
+        if (wake.strength > 0.04 && !still) {
+          const dx = px - pointerX;
+          const dy = py - pointerY;
           const dist = Math.hypot(dx, dy);
           if (dist < 30 && dist > 0.5) {
-            py += clamp(wakeT.vy * 0.008, -2.5, 2.5) * (1 - dist / 30) * wakeT.strength * 2.4;
+            py += clamp(wake.vy * 0.008, -2.5, 2.5) * (1 - dist / 30) * wake.strength * 2.4;
           }
         }
         const rgb = palette.toy[c.ch] || palette.toy.y;
@@ -1903,17 +1921,6 @@
       }
     }
 
-    threadBand.addEventListener("pointermove", e => {
-      if (held || reduced.matches) return;
-      const r = threadBand.getBoundingClientRect();
-      const dtM = Math.max(0.008, wakeT.ts > 0 ? (e.timeStamp - wakeT.ts) / 1000 : 1);
-      wakeT.x = e.clientX - r.left;
-      wakeT.y = e.clientY - r.top;
-      wakeT.vy = clamp((e.movementY || 0) / dtM, -700, 700);
-      wakeT.strength = 1;
-      wakeT.ts = e.timeStamp;
-      schedule();
-    });
     threadBand.addEventListener("pointerdown", e => {
       if (held || reduced.matches) return;
       const r = threadBand.getBoundingClientRect();
@@ -1940,17 +1947,40 @@
     });
   }
 
-  window.addEventListener("pointermove", e => {
-    if (held || reduced.matches) return;
-    const dtM = Math.max(0.008, wake.ts > 0 ? (e.timeStamp - wake.ts) / 1000 : 1);
-    wake.x = e.clientX;
-    wake.y = e.clientY;
-    wake.vx = clamp((e.movementX || 0) / dtM, -900, 900);
-    wake.vy = clamp((e.movementY || 0) / dtM, -900, 900);
-    wake.touch = e.pointerType === "touch";
+  function brush(x, y, dx, dy, timestamp, touch) {
+    const dt = Math.max(0.008, (timestamp - wake.ts) / 1000);
+    wake.x = x;
+    wake.y = y;
+    wake.vx = clamp(dx / dt, -900, 900);
+    wake.vy = clamp(dy / dt, -900, 900);
+    wake.touch = touch;
     wake.strength = 1;
-    wake.ts = e.timeStamp;
+    wake.ts = timestamp;
+    schedule();
+  }
+
+  window.addEventListener("pointermove", e => {
+    if (e.pointerType === "touch" || held || reduced.matches) return;
+    brush(e.clientX, e.clientY, e.movementX, e.movementY, e.timeStamp, false);
   });
+
+  // Browsers cancel pointer events once a pan starts. Passive touch
+  // samples keep the brush under the finger during native scrolling.
+  let finger = null;
+  function touchBrush(e) {
+    if (held || reduced.matches || e.touches.length !== 1 || e.target.closest?.("a, button")) {
+      finger = null;
+      return;
+    }
+    const {identifier, clientX: x, clientY: y} = e.touches[0];
+    if (e.type === "touchstart") finger = {identifier, x, y};
+    if (!finger || finger.identifier !== identifier) return;
+    brush(x, y, x - finger.x, y - finger.y, e.timeStamp, true);
+    finger.x = x;
+    finger.y = y;
+  }
+  window.addEventListener("touchstart", touchBrush, {passive: true});
+  window.addEventListener("touchmove", touchBrush, {passive: true});
   window.addEventListener("resize", () => { resizeDirty = true; schedule(); });
   window.addEventListener("scroll", () => { scrollDirty = true; schedule(); }, {passive: true});
   touchScreen.addEventListener("change", () => { resizeDirty = true; invalidate(); });

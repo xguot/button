@@ -1,8 +1,8 @@
 /* Quiet masthead with portrait, warm linen & slate wash, and living two-dog meadow canvas. */
 body {
   background-image:
-    radial-gradient(620px 250px at 36% 17.5rem, color-mix(in srgb, var(--shiba-coat) 9%, transparent), color-mix(in srgb, var(--shiba-coat) 3%, transparent) 56%, transparent 82%),
-    radial-gradient(620px 250px at 64% 17.5rem, color-mix(in srgb, var(--button-merle) 10%, transparent), color-mix(in srgb, var(--button-merle) 3%, transparent) 56%, transparent 82%),
+    radial-gradient(620px 250px at 36% 17.5rem, color-mix(in srgb, var(--shiba-coat) 6%, transparent), color-mix(in srgb, var(--shiba-coat) 3%, transparent) 56%, transparent 82%),
+    radial-gradient(620px 250px at 64% 17.5rem, color-mix(in srgb, var(--button-merle) 7%, transparent), color-mix(in srgb, var(--button-merle) 3%, transparent) 56%, transparent 82%),
     radial-gradient(1080px 360px at 50% 21rem, color-mix(in srgb, var(--meadow-mid) 5%, transparent), transparent 78%);
   background-repeat: no-repeat;
 }
@@ -98,6 +98,7 @@ nav#main {
 
 #content .home-intro .subtitle {
   font: 0.9rem/1.7 var(--sans);
+  text-wrap: balance;
   color: var(--text-muted);
   margin: 0.65rem auto 1.15rem;
 }
@@ -203,7 +204,7 @@ nav#main {
   color: var(--text-muted);
   cursor: pointer;
   z-index: 5;
-  opacity: 0.65;
+  opacity: 0.84;
 }
 
 .dogs-motion[hidden] {
