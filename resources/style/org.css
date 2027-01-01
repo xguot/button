@@ -1172,11 +1172,11 @@ canvas.living-dogs {
   }
 }
 
-/* Photo gallery for Button and the Shiba Inu */
+/* Photo gallery for Button and Ivan */
 .photo-gallery {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(12rem, 1fr));
-  gap: 1.1rem;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.15rem;
   margin: 1.35rem 0 2rem;
 }
 

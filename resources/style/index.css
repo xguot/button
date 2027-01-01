@@ -39,32 +39,13 @@ nav#main {
   justify-content: center;
 }
 
-.hero-duo a {
-  display: block;
-  position: relative;
-  transition: transform 0.2s ease;
-}
-
-.hero-duo a:first-child {
-  margin-right: -0.9rem;
-  z-index: 6;
-}
-
-.hero-duo a:last-child {
-  z-index: 5;
-}
-
-.hero-duo a:hover {
-  transform: translateY(-2px);
-  z-index: 7;
-}
-
 .hero-portrait {
   display: block;
-  width: 8.6rem;
-  height: 8.6rem;
+  width: 9rem;
+  height: 9rem;
   object-fit: cover;
   border-radius: 50%;
+  background: #fff;
   box-shadow: 0 0 0 1px var(--border-subtle), 0 0 0 5px var(--background);
 }
 
@@ -282,12 +263,8 @@ nav#main {
 
 @media (max-width: 36rem) {
   .hero-portrait {
-    width: min(6.6rem, 30vw);
-    height: min(6.6rem, 30vw);
-  }
-
-  .hero-duo a:first-child {
-    margin-right: -0.65rem;
+    width: min(7.6rem, 32vw);
+    height: min(7.6rem, 32vw);
   }
 
   .hero-roost {

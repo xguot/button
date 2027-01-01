@@ -15,64 +15,20 @@ I’m Ruoyu (Lucy) Wu, a Public Policy and Leadership student at the University 
 #+begin_export html
 <div class="photo-gallery">
   <figure>
-    <a href="./dogs-stairs.jpg"><img src="./dogs-stairs.jpg" alt="Button and the Shiba Inu standing side by side smiling on the stairs" width="960" height="1280" loading="lazy" /></a>
+    <a href="./dogs-stairs.jpg"><img src="./dogs-stairs.jpg" alt="Button and Ivan standing side by side smiling on the stairs" width="960" height="1280" loading="lazy" /></a>
     <figcaption>Both smiling on the stairs</figcaption>
   </figure>
   <figure>
-    <a href="./dogs-pose.jpg"><img src="./dogs-pose.jpg" alt="Button peeking behind the Shiba Inu on the stairs" width="960" height="1280" loading="lazy" /></a>
+    <a href="./dogs-pose.jpg"><img src="./dogs-pose.jpg" alt="Button peeking behind Ivan on the stairs" width="960" height="1280" loading="lazy" /></a>
     <figcaption>Classic duo pose</figcaption>
   </figure>
   <figure>
-    <a href="./dogs-cuddle.jpg"><img src="./dogs-cuddle.jpg" alt="Button sitting beside the Shiba Inu on a white rug" width="960" height="1280" loading="lazy" /></a>
-    <figcaption>Shoulder to shoulder</figcaption>
-  </figure>
-  <figure>
-    <a href="./dogs-chill.jpg"><img src="./dogs-chill.jpg" alt="The Shiba Inu lounging with crossed paws next to Button" width="960" height="1280" loading="lazy" /></a>
-    <figcaption>Crossed paws</figcaption>
-  </figure>
-  <figure>
-    <a href="./dogs-stand.jpg"><img src="./dogs-stand.jpg" alt="Button and the Shiba Inu standing side by side facing the camera" width="960" height="1280" loading="lazy" /></a>
-    <figcaption>Roll call</figcaption>
-  </figure>
-  <figure>
-    <a href="./dogs-rug.jpg"><img src="./dogs-rug.jpg" alt="Both dogs resting together on a rug" width="960" height="1280" loading="lazy" /></a>
-    <figcaption>Rug hangout</figcaption>
-  </figure>
-  <figure>
-    <a href="./dogs-bandana.jpg"><img src="./dogs-bandana.jpg" alt="Button wearing a blue bandana smiling next to the Shiba Inu" width="960" height="1280" loading="lazy" /></a>
-    <figcaption>Bandana day</figcaption>
-  </figure>
-  <figure>
-    <a href="./dogs-playfight.jpg"><img src="./dogs-playfight.jpg" alt="Both dogs mid-playfight with wide open mouths" width="733" height="1280" loading="lazy" /></a>
-    <figcaption>Noisy playtime</figcaption>
-  </figure>
-  <figure>
-    <a href="./shiba-smile.jpg"><img src="./shiba-smile.jpg" alt="Male Shiba Inu grinning on the stairs" width="960" height="1280" loading="lazy" /></a>
+    <a href="./shiba-smile.jpg"><img src="./shiba-smile.jpg" alt="Ivan grinning on the stairs" width="960" height="1280" loading="lazy" /></a>
     <figcaption>Ivan, smiling by the stairs</figcaption>
   </figure>
   <figure>
     <a href="./button-smile.jpg"><img src="./button-smile.jpg" alt="Button smiling against a green slide" width="960" height="1280" loading="lazy" /></a>
     <figcaption>Button, playground smile</figcaption>
-  </figure>
-  <figure>
-    <a href="./shiba-play.jpg"><img src="./shiba-play.jpg" alt="Male Shiba Inu lounging with a red toy" width="720" height="1280" loading="lazy" /></a>
-    <figcaption>Ivan with his red lobster</figcaption>
-  </figure>
-  <figure>
-    <a href="./button-lounge.jpg"><img src="./button-lounge.jpg" alt="Button lying down and smiling with her fluffy tail tucked" width="1280" height="960" loading="lazy" /></a>
-    <figcaption>Button lounging</figcaption>
-  </figure>
-  <figure>
-    <a href="./shiba-sit.jpg"><img src="./shiba-sit.jpg" alt="Male Shiba Inu sitting attentively" width="960" height="1280" loading="lazy" /></a>
-    <figcaption>Ivan, sitting tall</figcaption>
-  </figure>
-  <figure>
-    <a href="./shiba-rug.jpg"><img src="./shiba-rug.jpg" alt="Male Shiba Inu resting on a striped rug under a desk" width="960" height="1280" loading="lazy" /></a>
-    <figcaption>Desk supervisor</figcaption>
-  </figure>
-  <figure>
-    <a href="./button-sit.jpg"><img src="./button-sit.jpg" alt="Button sitting on a lavender bed smiling" width="960" height="1280" loading="lazy" /></a>
-    <figcaption>Button, ready to play</figcaption>
   </figure>
 </div>
 #+end_export
