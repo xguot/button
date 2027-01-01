@@ -1,13 +1,13 @@
-#+title: Ruoyu (Lucy) Wu · Health Policy & Research
+#+title: Ruoyu Wu
 #+setupfile: setup.org
-#+description: Ruoyu (Lucy) Wu — public policy and leadership at the University of Virginia, focused on health policy, economics, and federal oversight.
+#+description: Ruoyu Wu — public policy and leadership at the University of Virginia, focused on health policy, economics, and federal oversight.
 
 #+begin_export html
 <canvas class="living-dogs" aria-hidden="true"></canvas>
 <section class="home-intro" id="about" aria-labelledby="about-heading">
   <div class="hero-roost">
     <div class="hero-duo">
-      <img class="hero-portrait" src="./profile.jpg" alt="Ruoyu (Lucy) Wu" width="144" height="144" />
+      <img class="hero-portrait" src="./profile.jpg" alt="Ruoyu Wu" width="144" height="144" />
     </div>
     <button class="dogs-motion" type="button" aria-label="Hold still" title="Hold still" aria-pressed="false" hidden>
       <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true">
@@ -16,7 +16,7 @@
       </svg>
     </button>
   </div>
-  <h1 id="about-heading">I’m Lucy.<sup><a id="lucy-ref" href="#lucy-note" role="doc-noteref" aria-label="Legal name">*</a></sup></h1>
+  <h1 id="about-heading">Ruoyu Wu</h1>
   <p class="subtitle">Public Policy &amp; Leadership · University of Virginia</p>
   <p>I study health policy, economics,<br />and federal oversight.</p>
   <div class="home-links-wrap">
@@ -86,9 +86,3 @@
 #+end_export
 
 [[file:about.org][Together photos & about →]]
-
-#+begin_export html
-<aside class="name-note" id="lucy-note" role="doc-footnote">
-  <p><a href="#lucy-ref" role="doc-backlink" aria-label="Back to the introduction">*</a> Legal name: Ruoyu Wu.</p>
-</aside>
-#+end_export

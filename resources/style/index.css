@@ -1,19 +1,19 @@
 /* Quiet masthead with portrait, warm linen & slate wash, and living two-dog meadow canvas. */
 body {
   background-image:
-    radial-gradient(620px 250px at 36% 17.5rem, rgba(208, 134, 78, 0.11), rgba(168, 94, 46, 0.035) 56%, transparent 82%),
-    radial-gradient(620px 250px at 64% 17.5rem, rgba(110, 146, 170, 0.12), rgba(85, 111, 130, 0.035) 56%, transparent 82%),
-    radial-gradient(1080px 360px at 50% 21rem, rgba(125, 155, 132, 0.065), transparent 78%);
+    radial-gradient(620px 250px at 36% 17.5rem, color-mix(in srgb, var(--shiba-coat) 9%, transparent), color-mix(in srgb, var(--shiba-coat) 3%, transparent) 56%, transparent 82%),
+    radial-gradient(620px 250px at 64% 17.5rem, color-mix(in srgb, var(--button-merle) 10%, transparent), color-mix(in srgb, var(--button-merle) 3%, transparent) 56%, transparent 82%),
+    radial-gradient(1080px 360px at 50% 21rem, color-mix(in srgb, var(--meadow-mid) 5%, transparent), transparent 78%);
   background-repeat: no-repeat;
 }
 
 @media (prefers-color-scheme: dark) {
   body {
     background-image:
-      radial-gradient(ellipse 58% 24rem at 50% 0%, rgba(149, 177, 196, 0.06) 0%, rgba(216, 151, 99, 0.025) 50%, transparent 78%),
-      radial-gradient(580px 250px at 37% 20rem, rgba(216, 151, 99, 0.08), transparent 72%),
-      radial-gradient(600px 250px at 63% 20rem, rgba(149, 177, 196, 0.085), transparent 74%),
-      radial-gradient(960px 320px at 50% 23rem, rgba(125, 155, 132, 0.045), transparent 76%),
+      radial-gradient(ellipse 58% 24rem at 50% 0%, color-mix(in srgb, var(--button-merle) 6%, transparent) 0%, color-mix(in srgb, var(--shiba-coat) 2.5%, transparent) 50%, transparent 78%),
+      radial-gradient(580px 250px at 37% 20rem, color-mix(in srgb, var(--shiba-coat) 8%, transparent), transparent 72%),
+      radial-gradient(600px 250px at 63% 20rem, color-mix(in srgb, var(--button-merle) 8.5%, transparent), transparent 74%),
+      radial-gradient(960px 320px at 50% 23rem, color-mix(in srgb, var(--meadow-mid) 4.5%, transparent), transparent 76%),
       var(--water-gradient);
     background-repeat: no-repeat;
   }
@@ -33,7 +33,7 @@ nav#main {
 .hero-roost {
   position: relative;
   width: fit-content;
-  margin: 0 auto 2.55rem;
+  margin: 0 auto 3.35rem;
 }
 
 .hero-duo {
@@ -61,13 +61,14 @@ nav#main {
     box-shadow:
       0 0 0 1px var(--border-accent),
       0 0 0 6px color-mix(in srgb, var(--background) 88%, #342f29),
-      0 0 32px rgba(216, 151, 99, 0.09),
-      0 0 46px rgba(149, 177, 196, 0.07);
+      0 0 32px color-mix(in srgb, var(--shiba-coat) 9%, transparent),
+      0 0 46px color-mix(in srgb, var(--button-merle) 7%, transparent);
   }
 }
 
 .home-intro h1 {
   margin: 0;
+  color: var(--heading);
   font: bold clamp(2rem, 4.5vw, 2.95rem)/1.2 var(--serif);
   letter-spacing: -0.025em;
   text-wrap: balance;
@@ -93,9 +94,9 @@ nav#main {
 
 .home-thread {
   position: relative;
-  width: min(68vw, 18.5rem);
-  height: 3.6rem;
-  margin: 0.2rem auto 0.35rem;
+  width: min(62vw, 15.8rem);
+  height: 6.4rem;
+  margin: 0.4rem auto 0.95rem;
   pointer-events: auto;
   touch-action: pan-y;
   cursor: grab;
@@ -136,22 +137,6 @@ nav#main {
   transition: color 0.18s ease, transform 0.18s ease, text-decoration-color 0.18s ease;
 }
 
-.home-intro h1 sup {
-  font: 400 0.8rem/0 var(--sans);
-  letter-spacing: 0;
-  margin-left: 0.15em;
-  vertical-align: super;
-}
-
-.home-intro h1 sup a {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  min-width: 1.5rem;
-  min-height: 1.5rem;
-  text-decoration: none;
-}
-
 .home-links a.home-link--cv       { --home-icon-color: var(--shiba-coat); }
 .home-links a.home-link--email    { --home-icon-color: var(--meadow-mid); }
 .home-links a.home-link--linkedin { --home-icon-color: var(--button-merle); }
@@ -169,7 +154,7 @@ nav#main {
 
 #content .home-links a.home-link:hover,
 #content .home-links a.home-link:focus-visible {
-  color: var(--home-icon-color);
+  color: color-mix(in srgb, var(--home-icon-color) 75%, var(--heading));
   text-decoration: underline;
   text-decoration-color: color-mix(in srgb, var(--home-icon-color) 62%, transparent);
   text-underline-offset: 0.28em;
@@ -295,7 +280,7 @@ nav#main {
   }
 
   .hero-roost {
-    margin-bottom: 2.2rem;
+    margin-bottom: 2.95rem;
   }
 
   .home-intro {
@@ -313,8 +298,8 @@ nav#main {
   }
 
   .home-thread {
-    width: min(74vw, 17rem);
-    height: 3.1rem;
+    width: min(60vw, 14.5rem);
+    height: 4.9rem;
   }
 
   nav#main { padding-right: 0; }

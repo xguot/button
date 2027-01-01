@@ -86,200 +86,181 @@
     ".........oooo.....oo"
   ];
 
-  const IVAN_BOW_GRID = [
-    ".........ooo",
-    "......dddooo",
-    ".....ddddoooo",
-    ".....ddddoooo",
-    ".....dddd..###",
-    ".....###....#",
-    ".....####",
-    ".....ooo###",
-    "......oo####",
-    "......oo###########",
-    ".......o############...........#....d",
-    "........##############.........##...d",
-    ".........##############........o#..#dd",
-    ".........########d######......#oo##ttd",
-    ".........########dd######.....#####t##",
-    "..........#######dd########...######n##",
-    "..........#######dd#########..######n#####",
-    "..........#######dd######################nn",
-    "..........######ddd###########oooooo#oooooo",
-    "..........######ddd###########oooooooooooo",
-    ".........#######dd############oooooo",
-    ".........#######dd############ooooo",
-    ".........######ddd###########ooooo#",
-    ".........######ddd..#########ooooo",
-    "..........####ddd.....########oooo",
-    "..........###.ddd........#####oooo",
-    "..........###.ddd.........#####ooddd",
-    "..........###.dd...........#######oooooo",
-    "..........#ooodooo..........######oooooooo",
-    "..........oooooooo..........###.##ooooooo",
-    ""
-  ];
-  const IVAN_BOW_GRID_MOUTH = [0.6355, -0.3419];
-
-  const BUTTON_BOW_GRID = [
-    "..................................ooo",
-    "..................................oooooo",
-    "..................................oooooo",
-    "...................................oooooo",
-    "..................................ooooooo",
-    "..................................oooooo",
-    "..................................######",
-    ".................................#######",
-    "................................#######",
-    "...............................########",
-    "........................#####.#########",
-    "......d....d..........################",
-    "......dd...#.........################",
-    "......##..###.......######dd########",
-    ".....##t#######....######dddd######",
-    ".....##t########..######dddd######",
-    ".....#ne#######.#######dd########",
-    ".....o#e######.#####dd#ddd#######",
-    "nooooottttooo######ddddddd######",
-    "nooooottttoooo#####dddd#dd#######",
-    "oooooo#ttoooooo#####dd##dd#######",
-    ".......#ooooooo##dd#####ddd##dd##",
-    "........ooooooo##dd#####ddd##dd##",
-    "........ooooooo#########ddd#######",
-    "........ooooooo##########dd######",
-    "........ooooooo########..ddd#####",
-    "........ooooooo####.......ddd####",
-    "........ooooooo###........ddd####",
-    "...oooooooooooo##.........ddd####",
-    ".oooooooooooooo..........ooooooo#",
-    "..ooooooooo.###..........ooooooo#",
-    ""
-  ];
-  const BUTTON_BOW_GRID_MOUTH = [-0.5906, -0.3313];
-
-  const IVAN_LAY_GRID = [
-    ".................######",
-    ".............##############",
-    "........#...################",
-    "....ddd###.#####################...d",
-    "...dddd#########################...d",
-    "...###########################oo###d",
-    "...################################dd",
-    "...###############################tt##",
-    "...oooooooo########################t##",
-    "...ooooooooo######################nnn##",
-    "...ooooooooo##############oooooooo#nnn##",
-    ".....ooooooo#############ooooooooooo######",
-    "......##ooo##############oooooooooooooooonn",
-    ".......########oooooo#ooooooooooooo#ooooonn",
-    ".........#####ooooooo#ooooooooooooo#ooooo",
-    "................ooo....ooooooooooo",
-    ""
-  ];
-
-  const BUTTON_LAY_GRID = [
-    "....................###########",
-    "...............oooo##############",
-    ".............oooooooo##############",
-    "............oooooooooodd############......ooo",
-    "...........oooooooooooddd###########.....oooo",
-    "..........#oooooooooooddd#############...ooooo",
-    ".........##ooooooooooo#####dddd########.oooooo",
-    "........#ttooooooooooo####ddddd#dddd#########",
-    ".......##ttooooooooooo#####ddd##dddd#########",
-    ".......#nn#####oooooooooo####################",
-    ".......#nnnttttoooooooooodd##################",
-    "......ooo#tttttoooooooooodd##################",
-    "....ooooo#tttt#ooooooooo####################",
-    "..nnooooo####..ooooooooooooooooo#########",
-    "..nnooooo##....ooooooooooooooooo######",
-    "...oo..........oooooooooo..ooo..###",
-    ""
-  ];
-
-  const IVAN_SNIFF_GRID = [
-    ".......d#ooo",
-    "......dd#oooo",
-    ".....ddd#oooo",
-    ".....ddd#.oo",
-    ".....ddd#",
-    ".....ddd#",
-    ".....ddd###",
-    "......dd####",
-    ".......d######...#####",
-    ".......d##################",
-    "........######################",
-    ".........#######################.#",
-    "........##########################...d",
-    ".........##########################..d",
-    ".........#####dd##################o##d",
-    "..........####dd############ooo###o##dd",
-    "..........###ddd############ooo#####tt#",
-    "..........###ddd........####od#######n#",
-    "..........###ddd........####dd#######n##",
-    "..........###ddd........###ddd.#oooo####",
-    ".........####dd.........###.dd..ooooo####",
-    ".........####dd.........###.ddd...ooo#ooooo",
-    ".........####dd.........###.ddd........oooon",
-    ".........####dd.........###.ddd.........oonn",
-    ".........####dd........####.ddd...........o",
-    ".........#oooooo.......#oooodoooo",
-    ".........#oooooo........oooo.dd",
-    ""
-  ];
-
-  const BUTTON_SNIFF_GRID = [
-    "......................######..####",
-    "...................################......ooo",
-    "...............oooo#########d########...ooooo",
-    ".............oooooo###d####ddd##########ooooo",
-    ".......d...d.oooooo#dddd###ddd##########ooooo",
-    ".......##.##ooooooo#dddd################oooo",
-    ".......##.##ooooooo###d########dd#######ooo",
-    ".......#####ooooooo##########dddd#######o",
-    ".......#t####oooooo##########ddd###..###o",
-    "......#######oooooo#########.ddd###",
-    "......#ne#####ooooo##........ddd###",
-    ".....oo#ttt####doo###........ddd###",
-    "....oootttt###.######........######",
-    "..ooooo#tt#....oooooo.........######",
-    "onoooo.........oo.ooo.........######",
-    "nnoo..........ooo.oooo........######",
-    "..............ooo.oooo........######",
-    ".............ooooooooo.......oooooo#",
-    "...............o.ooooo.......oooooo#",
-    ""
-  ];
-
-  const CYCLE_DURATION = 44;
-  const ARC_DOTS = 72;
+  // Seconds after landing. Both tracks wrap at the same point so two
+  // visits to the same activity can never drift into sync. Each dog has
+  // its own order, pauses and turns, even on the second pass.
+  const ROUTINE_SECONDS = 240;
+  const ROUTINES = {
+    shiba: {
+      turns: [34, 96, 163.7, 212],
+      visits: [
+        ["treat", 1.3, 15.4], ["water", 18.8, 32], ["chew", 38, 65],
+        ["sleep", 69, 94, "side"], ["kong", 100, 118],
+        ["treat", 123, 137], ["kong", 142, 161], ["water", 168, 181],
+        ["chew", 185, 210], ["sleep", 216, 238, "stretch"]
+      ]
+    },
+    button: {
+      turns: [0.52, 59.5, 116.5, 193],
+      visits: [
+        ["chew", 3.6, 27], ["sleep", 31, 56, "back"], ["kong", 64, 81],
+        ["treat", 86, 97.7], ["water", 102, 114],
+        ["chew", 120, 146], ["water", 150, 163], ["sleep", 166, 191, "side"],
+        ["kong", 197.5, 215], ["treat", 220, 232]
+      ]
+    }
+  };
   const MOTE_DOTS = 12;
 
-  // Build delicate woven floor cushions in normalized dog-height units (feet sit on oy = 0).
+  const TREAT_GRID = [
+    "oo.....oo",
+    "oyy...yyo",
+    ".yyyyyyy.",
+    "oyy...yyo",
+    "oo.....oo"
+  ];
+  const ANTLER_GRID = [
+    ".t..t...t.",
+    ".i..i..i..",
+    "..iiiii...",
+    "b.ii..ii..",
+    "biiiii.t..",
+    ".bb......."
+  ];
+  const WOOD_GRID = [
+    "..ww...w..",
+    "bbwwwwbbbb",
+    "bwbbwwwbbb",
+    "bbbbwwbbbb",
+    "..b...bb.."
+  ];
+  const KONG_GRID = [
+    "..pp...",
+    ".pkkp..",
+    "..kk...",
+    ".kkkk..",
+    ".khhk..",
+    "kkkkkk.",
+    "khhhhk.",
+    ".kkkk.."
+  ];
+  const BOWL_GRID = [
+    ".waaaaaw.",
+    "wccccccww",
+    "wccssccww",
+    ".wcccccw.",
+    "..wwwww.."
+  ];
+  const Z_SMALL = [
+    "zzzz",
+    "..z.",
+    ".z..",
+    "zzzz"
+  ];
+
+  function buildPropGrid(grid, scene, dog, cellScale, flipX = false, extra = {}) {
+    const pts = [];
+    const h = grid.length;
+    const w = Math.max(...grid.map(r => r.length));
+    for (let gy = 0; gy < h; gy++) {
+      const row = grid[gy];
+      for (let gx = 0; gx < row.length; gx++) {
+        const ch = row.charAt(gx);
+        if (ch === "." || ch === " ") continue;
+        const fx = flipX ? (w - 1 - gx) : gx;
+        const px = ((fx + 0.5) - w * 0.5) * cellScale;
+        const py = (gy + 0.5 - h) * cellScale;
+        pts.push({
+          kind: "prop",
+          scene,
+          dog,
+          ch,
+          lx: px,
+          ly: py,
+          sub: extra.sub || "",
+          idx: extra.idx || 0,
+          seed: fract(Math.sin((gx * 19 + gy * 37 + (dog === "shiba" ? 3 : 11)) * 12.9898) * 43758.5453)
+        });
+      }
+    }
+    return pts;
+  }
+
+  function buildDailyProps() {
+    const pts = [];
+    for (const dog of ["shiba", "button"]) {
+      // 1. Golden bone biscuit treat near mouth + 3 happy crumb sparkles
+      for (const p of buildPropGrid(TREAT_GRID, "treat", dog, 0.024, false)) pts.push(p);
+      for (let i = 0; i < 3; i++) {
+        pts.push({kind: "prop", scene: "treat", dog, ch: i === 0 ? "o" : "y", lx: 0, ly: 0, sub: "crumb", idx: i, seed: fract(0.23 + i * 0.31)});
+      }
+      // 2. Ivan: forked elk antler chew · Button: chunky natural wood chew stick (anchored dynamically to live paws/muzzle!)
+      if (dog === "shiba") {
+        for (const p of buildPropGrid(ANTLER_GRID, "chew", dog, 0.036, false)) pts.push(p);
+      } else {
+        for (const p of buildPropGrid(WOOD_GRID, "chew", dog, 0.036, true)) pts.push(p);
+      }
+      // 3. Classic red rubber peanut-butter Kong
+      for (const p of buildPropGrid(KONG_GRID, "kong", dog, 0.032, false)) pts.push(p);
+      // 4. Ceramic water bowl + 3 animated aqua droplets + pink lapping tongue dot
+      for (const p of buildPropGrid(BOWL_GRID, "water", dog, 0.033, false)) pts.push(p);
+      for (let i = 0; i < 3; i++) {
+        pts.push({kind: "prop", scene: "water", dog, ch: "a", lx: (i - 1) * 0.055, ly: 0, sub: "drop", idx: i, seed: fract(0.17 + i * 0.29)});
+      }
+      pts.push({kind: "prop", scene: "water", dog, ch: "r", lx: 0, ly: 0, sub: "tongue", idx: 0, seed: 0.5});
+      // 5. Two delicate drifting dotted 'z' glyphs floating lazily above each sleeping head
+      for (const p of buildPropGrid(Z_SMALL, "sleep", dog, 0.024, false, {sub: "z0", idx: 0})) pts.push(p);
+      for (const p of buildPropGrid(Z_SMALL, "sleep", dog, 0.030, false, {sub: "z1", idx: 1})) pts.push(p);
+    }
+    return pts;
+  }
+
+  // Build richly filled, delicately woven floor cushions modeled on the two reference pillows:
+  //   - Ivan: warm brown/caramel/cream tartan plaid with espresso & slate-blue pinstripes.
+  //   - Button: woven ivory needlepoint pillow with slate-indigo scrollwork, sky-blue cross & corner pips, and taupe accents.
   function buildIvanCushion() {
     const pts = [];
-    const w = 1.06, h = 0.115;
-    for (let i = 0; i < 24; i++) {
-      const u = i / 23;
-      const x = (u * 2 - 1) * w * 0.5;
-      const sag = 0.008 * (1 - (u * 2 - 1) ** 2);
-      pts.push({kind: "cushion", dog: "shiba", ox: x, oy: -0.008 + sag * 0.5, tone: "trim", rad: 0.72, alpha: 0.62, seed: fract(i * 0.37)});
-      pts.push({kind: "cushion", dog: "shiba", ox: x, oy: h + sag * 0.85, tone: "border", rad: 0.84, alpha: 0.74, seed: fract(i * 0.53)});
-    }
-    for (const side of [-1, 1]) {
-      pts.push({kind: "cushion", dog: "shiba", ox: side * (w * 0.5 + 0.016), oy: h * 0.46, tone: "gold", rad: 0.96, alpha: 0.82, seed: side > 0 ? 0.2 : 0.7});
-      pts.push({kind: "cushion", dog: "shiba", ox: side * (w * 0.5 + 0.036), oy: h * 0.28, tone: "cream", rad: 0.68, alpha: 0.60, seed: 0.4});
-      pts.push({kind: "cushion", dog: "shiba", ox: side * (w * 0.5 + 0.038), oy: h * 0.72, tone: "cream", rad: 0.68, alpha: 0.60, seed: 0.8});
-    }
-    const cols = 11;
-    for (let j = 0; j < cols; j++) {
-      const u = (j + 0.5) / cols;
-      const x = (u * 2 - 1) * w * 0.42;
-      pts.push({kind: "cushion", dog: "shiba", ox: x, oy: h * 0.32, tone: j % 2 === 0 ? "motif" : "sub", rad: 0.64, alpha: j % 2 === 0 ? 0.64 : 0.42, seed: fract(j * 0.29)});
-      pts.push({kind: "cushion", dog: "shiba", ox: x, oy: h * 0.68, tone: j % 2 === 0 ? "sub" : "motif", rad: 0.64, alpha: j % 2 === 0 ? 0.42 : 0.64, seed: fract(j * 0.61)});
-      if (j < cols - 1) {
-        const xm = x + (w * 0.84 / cols) * 0.5;
-        pts.push({kind: "cushion", dog: "shiba", ox: xm, oy: h * 0.50, tone: j % 2 === 0 ? "gold" : "cream", rad: 0.70, alpha: 0.68, seed: fract(j * 0.43)});
+    // Spacious 11 x 51 tartan plaid cushion matching the reference pillow and full lying body length.
+    const cols = 51, rows = 11;
+    const w = 1.38, h = 0.285;
+    for (let ry = 0; ry < rows; ry++) {
+      const v = ry / (rows - 1);
+      const edgeTrim = (ry === 0 || ry === rows - 1) ? 2 : (ry === 1 || ry === rows - 2) ? 1 : 0;
+      for (let cx = edgeTrim; cx < cols - edgeTrim; cx++) {
+        const u = cx / (cols - 1);
+        const sag = 0.011 * (1 - (u * 2 - 1) ** 2);
+        const ox = (u * 2 - 1) * w * 0.5;
+        const oy = -0.016 + v * h + sag * (0.35 + 0.65 * v);
+
+        const hCream = ry === 2 || ry === 8;
+        const hDark  = ry === 3 || ry === 7;
+        const hSlate = ry === 5;
+        const vCream = cx === 7 || cx === 8 || cx === 24 || cx === 26 || cx === 42 || cx === 43;
+        const vDark  = cx === 5 || cx === 10 || cx === 18 || cx === 32 || cx === 40 || cx === 45;
+        const vSlate = cx === 13 || cx === 25 || cx === 37;
+        const isBorder = ry === 0 || ry === rows - 1 || cx === edgeTrim || cx === cols - edgeTrim - 1;
+
+        let tone = "base", rad = 0.99, alpha = 0.95;
+        if (isBorder) {
+          tone = ry === rows - 1 ? "dark" : "mid"; rad = 1.02; alpha = 0.96;
+        } else if (hCream && vCream) {
+          tone = "cream"; rad = 1.06; alpha = 1.0;
+        } else if (hSlate && vSlate) {
+          tone = "slate"; rad = 1.04; alpha = 0.98;
+        } else if (hDark && vDark) {
+          tone = "dark"; rad = 1.00; alpha = 0.98;
+        } else if (hCream || vCream) {
+          tone = (hDark || vDark) ? "mid" : "cream"; rad = 1.02; alpha = 0.97;
+        } else if (hDark || vDark) {
+          tone = "dark"; rad = 0.96; alpha = 0.96;
+        } else if (hSlate || vSlate) {
+          tone = (cx + ry) % 2 === 0 ? "slate" : "mid"; rad = 0.98; alpha = 0.94;
+        } else if ((cx >= 19 && cx <= 31) && (ry >= 4 && ry <= 6)) {
+          tone = "mid"; rad = 1.00; alpha = 0.94;
+        } else if ((cx >= 19 && cx <= 31) || (ry >= 4 && ry <= 6)) {
+          tone = (cx + ry) % 2 === 0 ? "base" : "mid"; rad = 0.99; alpha = 0.94;
+        }
+        pts.push({kind: "cushion", dog: "shiba", ox, oy, tone, rad, alpha, seed: fract((cx * 13 + ry * 29) * 0.137)});
       }
     }
     return pts;
@@ -287,35 +268,51 @@
 
   function buildButtonPillow() {
     const pts = [];
-    const w = 1.08, h = 0.125;
-    for (let i = 0; i < 24; i++) {
-      const u = i / 23;
-      const x = (u * 2 - 1) * w * 0.5;
-      const puff = Math.sin(Math.PI * u) ** 0.7;
-      pts.push({kind: "cushion", dog: "button", ox: x, oy: -0.012 - 0.008 * puff, tone: "trim", rad: 0.72, alpha: 0.62, seed: fract(i * 0.41)});
-      pts.push({kind: "cushion", dog: "button", ox: x, oy: h + 0.016 * puff, tone: "border", rad: 0.86, alpha: 0.74, seed: fract(i * 0.59)});
+    // Spacious symmetric 11 x 51 embroidered needlepoint tapestry matching the reference pillow:
+    //   i=ivory ground, n=slate-indigo scrollwork, a=sky-blue cross & corner pips,
+    //   t=warm taupe stitch rays, b=stitched indigo-slate border trim.
+    const leftHalf = [
+      "..bbbbbbbbbbbbbbbbbbbbbbb",
+      ".binnnibinninbinnibinibii",
+      "binibnbniinbiniaaitiiaiaa",
+      "bninbibnninbiniaaitiiaiaa",
+      "biinbbninibinnibiiitiaaaa",
+      "bninbinnnibinnibiiitiaaaa",
+      "biinbbninibinnibiiitiaaaa",
+      "bninbibnninbiniaaitiiaiaa",
+      "binibnbniinbiniaaitiiaiaa",
+      ".binnnibinninbinnibinibii",
+      "..bbbbbbbbbbbbbbbbbbbbbbb"
+    ];
+    // Mirror the 25 stitches on either side of the center column.
+    const centers = "biaaaaaaaib";
+    const rows = leftHalf.length;
+    const cols = 51;
+    const w = 1.38, h = 0.285;
+    for (let ry = 0; ry < rows; ry++) {
+      const v = ry / (rows - 1);
+      const lh = leftHalf[ry];
+      const rh = lh.split("").reverse().join("");
+      const row = lh + centers.charAt(ry) + rh;
+      for (let cx = 0; cx < cols; cx++) {
+        const ch = row.charAt(cx);
+        if (ch === ".") continue;
+        const u = cx / (cols - 1);
+        const puff = Math.sin(Math.PI * u) ** 0.75;
+        const ox = (u * 2 - 1) * w * 0.5;
+        const oy = -0.016 - 0.008 * puff + v * h + 0.012 * v * puff;
+        let tone = "ivory", rad = 0.99, alpha = 0.93;
+        if (ch === "b") { tone = "trim"; rad = 1.03; alpha = 0.96; }
+        else if (ch === "n") { tone = "indigo"; rad = 1.04; alpha = 0.98; }
+        else if (ch === "a") { tone = "aqua"; rad = 1.06; alpha = 1.0; }
+        else if (ch === "t") { tone = "taupe"; rad = 0.98; alpha = 0.94; }
+        pts.push({kind: "cushion", dog: "button", ox, oy, tone, rad, alpha, seed: fract((cx * 17 + ry * 31) * 0.193)});
+      }
     }
     for (const side of [-1, 1]) {
-      pts.push({kind: "cushion", dog: "button", ox: side * (w * 0.5 + 0.014), oy: h * 0.14, tone: "gold", rad: 0.92, alpha: 0.80, seed: 0.25});
-      pts.push({kind: "cushion", dog: "button", ox: side * (w * 0.5 + 0.014), oy: h * 0.86, tone: "gold", rad: 0.92, alpha: 0.80, seed: 0.65});
-      pts.push({kind: "cushion", dog: "button", ox: side * (w * 0.5 + 0.036), oy: h * 0.42, tone: "cream", rad: 0.72, alpha: 0.62, seed: 0.45});
-      pts.push({kind: "cushion", dog: "button", ox: side * (w * 0.5 + 0.042), oy: h * 0.92, tone: "cream", rad: 0.68, alpha: 0.56, seed: 0.85});
-      pts.push({kind: "cushion", dog: "button", ox: side * (w * 0.5 + 0.028), oy: -0.006, tone: "cream", rad: 0.64, alpha: 0.54, seed: 0.15});
-    }
-    // Three delicate 4-petal floral rosettes + tiny framing trellis dots
-    for (const cxU of [-0.28, 0.0, 0.28]) {
-      const mx = cxU * w;
-      const my = h * 0.52;
-      pts.push({kind: "cushion", dog: "button", ox: mx, oy: my, tone: "gold", rad: 0.86, alpha: 0.82, seed: fract(cxU + 0.5)});
-      for (let a = 0; a < 4; a++) {
-        const ang = a * Math.PI * 0.5;
-        pts.push({kind: "cushion", dog: "button", ox: mx + Math.cos(ang) * 0.046, oy: my + Math.sin(ang) * 0.030, tone: "cream", rad: 0.68, alpha: 0.66, seed: fract(a * 0.23)});
-      }
-      for (const sx of [-1, 1]) {
-        for (const sy of [-1, 1]) {
-          pts.push({kind: "cushion", dog: "button", ox: mx + sx * 0.084, oy: my + sy * 0.024, tone: "sub", rad: 0.56, alpha: 0.44, seed: 0.5});
-        }
-      }
+      pts.push({kind: "cushion", dog: "button", ox: side * (w * 0.5 + 0.016), oy: h * 0.17, tone: "indigo", rad: 1.08, alpha: 0.96, seed: side > 0 ? 0.2 : 0.7});
+      pts.push({kind: "cushion", dog: "button", ox: side * (w * 0.5 + 0.016), oy: h * 0.80, tone: "indigo", rad: 1.08, alpha: 0.96, seed: side > 0 ? 0.5 : 0.9});
+      pts.push({kind: "cushion", dog: "button", ox: side * (w * 0.5 + 0.032), oy: h * 0.48, tone: "aqua", rad: 1.00, alpha: 0.95, seed: 0.35});
     }
     return pts;
   }
@@ -331,10 +328,6 @@
   function smoothstep(e0, e1, x) {
     const t = clamp((x - e0) / (e1 - e0), 0, 1);
     return t * t * (3 - 2 * t);
-  }
-
-  function springBounce(dt, freq, decay) {
-    return dt > 0 ? smoothstep(0, 0.14, dt) * Math.exp(-decay * dt) * Math.sin(freq * dt) : 0;
   }
 
   function parseHex(hex, fallback) {
@@ -400,61 +393,121 @@
     return off;
   }
 
+  // Work in dog heights, with +x always pointing toward the nose.
+  function dogPart(gx, gy, x, y, shiba) {
+    if (shiba ? gx < 7 && gy >= 24 : gx >= 28 && gy >= 17) return "tail";
+    if (gy < (shiba ? 5 : 4)) return gx < (shiba ? 26 : 10) ? "earL" : "earR";
+    if (x >= 0.29 && (shiba ? gy === 12 : gy === 13)) return "jaw";
+    if (y < -0.665 || (x > 0.235 && y < -0.59)) return "head";
+    if (y < -0.53) return "neck";
+    if (y >= -0.21 && x > (shiba ? 0.072 : 0.09)) return y >= -0.075 ? "paw" : "fore";
+    if (y >= -0.21 || (x < -0.14 && y > -0.345)) return "rump";
+    if (x > 0.08 && (y > -0.39 || x > 0.29)) return "upper";
+    if (y > -0.418 - 0.10 * x) return "waist";
+    return "chest";
+  }
+
+  // Diffuse joint weights over the connected grid once. This keeps the
+  // coat continuous without linking dots across empty space between legs.
+  function bindCoat(cells, w, h) {
+    const index = new Int16Array(w * h).fill(-1);
+    cells.forEach((c, i) => { index[c.gy * w + c.gx] = i; });
+    const neighbors = cells.map(({gx, gy}) => {
+      const j = gy * w + gx;
+      return [gx > 0 ? index[j - 1] : -1, gx + 1 < w ? index[j + 1] : -1,
+        index[j - w], index[j + w]].filter(i => i >= 0);
+    });
+
+    // Keep the paws planted and the grip locked to the rigid muzzle.
+    const fixed = cells.map((c, i) =>
+      c.y === 0 || (c.y >= -0.03 && (c.x > 0.2 || c.x < -0.04)) ||
+      c.part === "jaw" || (c.part === "head" && (c.x > 0.35 || c.isEye)) ||
+      c.y < -0.91 || !neighbors[i].length);
+    const parts = new Set(cells.map(c => c.part));
+    for (const part of parts) {
+      let weight = Float32Array.from(cells, c => {
+        // Button’s long leg fur joins the forepaws to the haunch in the grid.
+        if (c.y === 0 && c.kind === "button" && (part === "paw" || part === "rump")) {
+          const front = clamp((c.x + 0.03) / 0.21, 0, 1);
+          return part === "paw" ? front : 1 - front;
+        }
+        return Number(c.part === part);
+      });
+      let next = weight.slice();
+      for (let pass = 0; pass < 44; pass++) {
+        for (let i = 0; i < cells.length; i++) {
+          if (fixed[i]) continue;
+          let sum = 0;
+          for (const j of neighbors[i]) sum += weight[j];
+          next[i] = 0.25 * weight[i] + 0.75 * sum / neighbors[i].length;
+        }
+        [weight, next] = [next, weight];
+      }
+      for (let i = 0; i < cells.length; i++) {
+        if (weight[i] > 0.001) cells[i].skin.push({part, weight: weight[i]});
+      }
+    }
+    for (const c of cells) {
+      const total = c.skin.reduce((s, b) => s + b.weight, 0);
+      for (const b of c.skin) b.weight /= total;
+    }
+    return cells;
+  }
+
+  function coatPoint(pose, c) {
+    let x = 0, y = 0;
+    for (const b of c.skin) {
+      const p = applyDogFK(pose[b.part], c.x, c.y);
+      x += b.weight * p.x;
+      y += b.weight * p.y;
+    }
+    return {x, y};
+  }
+
+  // Bind the long guard hairs to the sloping back and chest of the
+  // seated grid. These weights stay with each dot through every pose.
+  function bindFur(x, y, part) {
+    const back = smoothstep(0.42, 0, x + 0.68 * y + 0.415)
+      * smoothstep(-0.14, -0.43, y) * smoothstep(-0.80, -0.54, y) * smoothstep(-0.32, -0.155, x);
+    const bib = smoothstep(0.01, 0.34, x) * smoothstep(-0.15, -0.375, y) * smoothstep(-0.66, -0.52, y);
+    const elbow = smoothstep(0.07, 0.24, x) * smoothstep(-0.36, -0.21, y) * smoothstep(0, -0.14, y);
+    const ruff = back * smoothstep(-0.48, -0.65, y);
+    const nape = part === "tail" ? 0 : smoothstep(0.29, 0.04, x) * smoothstep(-0.38, -0.72, y);
+    const ribs = smoothstep(-0.08, -0.34, y) * smoothstep(-0.61, -0.41, y);
+    return {back, bib, elbow, ruff, nape, ribs};
+  }
+
   function parseDogGrid(rows, kind, facesRight) {
     const cells = [];
     const h = rows.length;
     const w = Math.max(...rows.map(r => r.length));
     for (let gy = 0; gy < h; gy++) {
-      const r = rows[gy];
-      for (let gx = 0; gx < r.length; gx++) {
-        const ch = r.charAt(gx);
-        if (ch === "#" || ch === "o" || ch === "d" || ch === "t" || ch === "n" || ch === "e") {
-          cells.push({gx, gy, ch});
-        }
+      for (let gx = 0; gx < rows[gy].length; gx++) {
+        const ch = rows[gy][gx];
+        if (ch !== ".") cells.push({gx, gy, ch});
       }
     }
     const depthMap = computeDepthMap(cells);
-    const maxY = h - 1;
-    const cx = w / 2;
-    return cells.map(c => {
-      // Feet rest cleanly at ny = 0; silhouette centers on nx = 0.
-      const nx = (c.gx + 0.5 - cx) / h;
-      const ny = (c.gy + 0.5 - maxY) / h;
-      const dp = Math.min(depthMap.get(c.gx + "," + c.gy) || 0, 5) / 5;
-      const head = facesRight
-        ? smoothstep(-0.02, 0.20, nx) * (1 - smoothstep(-0.56, -0.34, ny))
-        : smoothstep(0.02, -0.20, nx) * (1 - smoothstep(-0.56, -0.34, ny));
-      const chestBow = facesRight
-        ? (1 - smoothstep(-0.24, -0.02, ny)) * smoothstep(-0.26, 0.20, nx)
-        : (1 - smoothstep(-0.24, -0.02, ny)) * smoothstep(0.26, -0.20, nx);
-      const tail = facesRight
-        ? (1 - smoothstep(-0.34, -0.18, nx)) * (1 - smoothstep(-0.18, -0.04, ny))
-        : smoothstep(0.20, 0.36, nx) * (1 - smoothstep(-0.10, 0.02, ny));
-      const tailTip = facesRight
-        ? clamp((-0.24 - nx) / 0.24, 0, 1) * tail
-        : clamp((nx - 0.20) / 0.30, 0, 1) * tail;
-      const ear = smoothstep(-0.74, -0.92, ny);
-      const breathMask = smoothstep(-0.08, -0.34, ny) * (1 - smoothstep(-0.54, -0.74, ny));
-      const along = facesRight
-        ? clamp((nx - ny * 0.45 + 0.72) / 1.55, 0, 1)
-        : clamp((-nx - ny * 0.45 + 0.72) / 1.55, 0, 1);
-      const seed = fract(Math.sin(c.gx * 12.9898 + c.gy * 78.233) * 43758.5453);
+    return bindCoat(cells.map(({gx, gy, ch}) => {
+      const x = (gx + 0.5 - w / 2) / h * (facesRight ? 1 : -1);
+      const y = (gy + 1 - h) / h;
+      const part = dogPart(gx, gy, x, y, facesRight);
+      const leg = part === "tail" || y < -0.245 ? -1
+        : x < -0.116 ? 0 : x < 0.069 ? 1 : x < 0.193 ? 2 : 3;
+      const depth = Math.min(depthMap.get(gx + "," + gy) || 0, 5) / 5;
+      const coat = bindFur(x, y, part);
+      // A fixed depth sample per grid dot keeps the coat stable through turns and rolls.
+      const lateral = 2 * fract(gx * 0.618034 + gy * 0.414214) - 1;
+      const z = lateral * (0.07 + 0.13 * Math.sqrt(depth));
       return {
-        kind,
-        ch: c.ch,
-        nx,
-        ny,
-        depth: dp,
-        along,
-        head,
-        chestBow,
-        tail,
-        tailTip,
-        ear,
-        breathMask,
-        seed
+        kind, ch, part, x, y, gx, gy, z, lateral, leg, coat, skin: [],
+        depth,
+        along: clamp((x - y * 0.45 + 0.72) / 1.55, 0, 1),
+        isEye: facesRight ? gy === 7 && (gx === 28 || gx === 29)
+          : gy === 8 && (gx === 7 || gx === 8),
+        seed: fract(Math.sin(gx * 12.9898 + gy * 78.233) * 43758.5453)
       };
-    });
+    }), w, h);
   }
 
   function readPalette() {
@@ -462,20 +515,19 @@
     const dark = theme.matches;
     const shiba = {
       "#": parseHex(cs.getPropertyValue("--shiba-coat"), dark ? [216, 151, 99] : [168, 94, 46]),
-      "o": parseHex(cs.getPropertyValue("--shiba-cream"), dark ? [244, 234, 217] : [222, 201, 170]),
+      "o": parseHex(cs.getPropertyValue("--shiba-cream"), dark ? [244, 234, 217] : [212, 185, 149]),
       "d": parseHex(cs.getPropertyValue("--shiba-dark"), dark ? [120, 88, 66] : [79, 55, 40]),
       "t": parseHex(cs.getPropertyValue("--shiba-brow"), dark ? [240, 212, 174] : [228, 192, 146]),
       "n": dark ? [38, 32, 28] : [34, 28, 25]
     };
     const button = {
-      "#": parseHex(cs.getPropertyValue("--button-merle"), dark ? [149, 177, 196] : [85, 111, 130]),
-      "o": parseHex(cs.getPropertyValue("--button-white"), dark ? [238, 242, 245] : [184, 196, 204]),
+      "#": parseHex(cs.getPropertyValue("--button-merle"), dark ? [149, 177, 196] : [80, 106, 125]),
+      "o": parseHex(cs.getPropertyValue("--button-white"), dark ? [238, 242, 245] : [158, 175, 187]),
       "t": parseHex(cs.getPropertyValue("--button-tan"), dark ? [203, 141, 95] : [159, 99, 58]),
-      "d": parseHex(cs.getPropertyValue("--button-dark"), dark ? [82, 104, 120] : [50, 68, 82]),
-      "e": parseHex(cs.getPropertyValue("--button-eye"), dark ? [118, 212, 250] : [50, 152, 212]),
+      "d": parseHex(cs.getPropertyValue("--button-dark"), dark ? [82, 104, 120] : [48, 66, 80]),
+      "e": parseHex(cs.getPropertyValue("--button-eye"), dark ? [134, 194, 223] : [77, 142, 176]),
       "n": dark ? [30, 34, 38] : [28, 32, 36]
     };
-    const meadowMid = parseHex(cs.getPropertyValue("--meadow-mid"), dark ? [125, 155, 132] : [93, 122, 100]);
     const meadowLight = parseHex(cs.getPropertyValue("--meadow-light"), dark ? [178, 203, 182] : [130, 160, 137]);
     const dandelion = parseHex(cs.getPropertyValue("--dandelion"), dark ? [230, 203, 140] : [184, 140, 66]);
     const toy = {
@@ -483,7 +535,39 @@
       r: parseHex(cs.getPropertyValue("--toy-red"), dark ? [200, 88, 76] : [172, 68, 58]),
       b: shiba["d"],
       w: dark ? [244, 239, 228] : [206, 198, 184],
-      k: dark ? [30, 26, 22] : [30, 26, 22]
+      k: [30, 26, 22]
+    };
+    // Carry the site's slate, linen and coat colors into the woven patterns.
+    const slate = parseHex(cs.getPropertyValue("--primary"), button["#"]);
+    const plaid = {
+      base:  dark ? [156, 102, 66] : [148, 96, 62],
+      mid:   dark ? [124, 78, 48]  : [118, 74, 46],
+      cream: dark ? [242, 228, 202]: [232, 218, 192],
+      dark:  dark ? [72, 46, 30]   : [58, 38, 26],
+      slate
+    };
+    const needle = {
+      ivory:  dark ? [214, 210, 200]: [220, 212, 198],
+      indigo: button["#"],
+      aqua:   button.e,
+      taupe:  dark ? [168, 152, 136]: [150, 136, 122],
+      trim:   parseHex(cs.getPropertyValue("--secondary"), slate)
+    };
+    const props = {
+      y: dark ? [224, 176, 108] : [186, 128, 60],   // toasted biscuit gold
+      o: dark ? [246, 232, 200] : [224, 198, 152],  // biscuit cream highlight
+      i: dark ? [232, 222, 204] : [172, 150, 122],  // elk antler ivory
+      t: dark ? [176, 144, 110] : [114, 84, 56],    // antler tine tip
+      b: dark ? [116, 84, 62]   : [92, 64, 44],     // antler burl / wood bark
+      w: dark ? [214, 168, 120] : [168, 122, 78],   // split wood chew grain
+      k: toy.r,                                    // classic Kong red rubber
+      h: dark ? [232, 118, 102] : [208, 94, 80],    // Kong rubber highlight ring
+      p: dark ? [228, 178, 104] : [184, 128, 58],   // peanut butter swirl
+      c: slate,                                    // ceramic bowl body
+      s: dark ? [168, 188, 202] : [132, 156, 174],  // ceramic glaze stripe
+      a: button.e,                                 // cool shimmering water
+      r: dark ? [228, 130, 130] : [206, 98, 106],   // pink lapping tongue
+      z: dark ? [224, 214, 186] : [132, 118, 100]   // sleepy z glyphs
     };
     const glow = parseFloat(cs.getPropertyValue("--dot-glow")) || 0;
     const sprites = glow > 0 ? {
@@ -496,18 +580,13 @@
       toyYellow: makeGlowSprite(toy.y),
       toyRed: makeGlowSprite(toy.r)
     } : null;
-    const linkTints = {
-      cv: shiba["#"],
-      email: meadowMid,
-      linkedin: button["#"]
-    };
-    return {dark, shiba, button, meadowMid, meadowLight, dandelion, toy, glow, sprites, linkTints};
+    return {dark, shiba, button, meadowLight, dandelion, toy, plaid, needle, props, glow, sprites};
   }
 
   // Exact analytical damped harmonic oscillator integrated over a frame,
   // with per-dot natural frequency for silky, organic spring follow-through.
-  function advance(dot, tx, ty, tz, dt, pull, damping, coherent = false) {
-    const frequency = pull * (coherent ? 1 : dot.rate);
+  function advance(dot, tx, ty, tz, dt, pull, damping) {
+    const frequency = pull * dot.rate;
     const decay = damping * frequency;
     const oscillation = frequency * Math.sqrt(1 - damping * damping);
     const envelope = Math.exp(-decay * dt);
@@ -548,60 +627,12 @@
   // Ivan sits left facing right; Button sits right facing left.
   const shibaCells = parseDogGrid(SHIBA_GRID, "shiba", true);
   const buttonCells = parseDogGrid(BUTTON_GRID, "button", false);
-  function attachBowTargets(sitCells, bowRows, kind, facesRight, mouthNorm) {
-    const bowCells = parseDogGrid(bowRows, kind, facesRight);
-    const key = c => (facesRight ? c.nx : -c.nx) * 1.4 - c.ny * 0.6;
-    const sitOrder = sitCells.map((_, i) => i).sort((a, b) => key(sitCells[a]) - key(sitCells[b]));
-    const bowSorted = [...bowCells].sort((a, b) => key(a) - key(b));
-    for (let k = 0; k < sitOrder.length; k++) {
-      const sc = sitCells[sitOrder[k]];
-      if (k < bowSorted.length) {
-        sc.bow = bowSorted[k];
-        sc.bowPrimary = true;
-      } else {
-        // Extra dots hide softly during play-bow and unfurl during the jump up to the cushion.
-        sc.bow = bowSorted[Math.floor(k * bowSorted.length / sitOrder.length)];
-        sc.bowPrimary = false;
-      }
-      sc.bowMouthX = mouthNorm[0];
-      sc.bowMouthY = mouthNorm[1];
-    }
-  }
-  attachBowTargets(shibaCells, IVAN_BOW_GRID, "shiba", true, IVAN_BOW_GRID_MOUTH);
-  attachBowTargets(buttonCells, BUTTON_BOW_GRID, "button", false, BUTTON_BOW_GRID_MOUTH);
-
-  // Attach dedicated lay (39.jpg curled loaf) and sniff/wander poses scaled to each dog's true sitting size.
-  function attachPose(sitCells, poseRows, kind, facesRight, refH, propName) {
-    const raw = parseDogGrid(poseRows, kind, facesRight);
-    const scale = poseRows.length / refH;
-    const poseCells = raw.map(c => ({...c, nx: c.nx * scale, ny: c.ny * scale}));
-    const key = c => (facesRight ? c.nx : -c.nx) * 1.35 - c.ny * 0.65;
-    const sitOrder = sitCells.map((_, i) => i).sort((a, b) => key(sitCells[a]) - key(sitCells[b]));
-    const sorted = [...poseCells].sort((a, b) => key(a) - key(b));
-    for (let k = 0; k < sitOrder.length; k++) {
-      const sc = sitCells[sitOrder[k]];
-      if (k < sorted.length) {
-        sc[propName] = sorted[k];
-        sc[propName + "Primary"] = true;
-      } else {
-        sc[propName] = sorted[Math.floor(k * sorted.length / sitOrder.length)];
-        sc[propName + "Primary"] = false;
-      }
-    }
-  }
-  attachPose(shibaCells, IVAN_LAY_GRID, "shiba", true, SHIBA_GRID.length, "lay");
-  attachPose(buttonCells, BUTTON_LAY_GRID, "button", false, BUTTON_GRID.length, "lay");
-  attachPose(shibaCells, IVAN_SNIFF_GRID, "shiba", true, SHIBA_GRID.length, "sniff");
-  attachPose(buttonCells, BUTTON_SNIFF_GRID, "button", false, BUTTON_GRID.length * 0.78, "sniff");
   const items = [];
   for (const c of shibaCells) items.push(c);
   for (const c of buttonCells) items.push(c);
-  for (let i = 0; i < ARC_DOTS; i++) {
-    const u = i / (ARC_DOTS - 1);
-    items.push({kind: "arc", u, seed: fract(Math.sin((i + 7) * 57.19) * 43758.5453)});
-  }
   for (const pt of buildIvanCushion()) items.push(pt);
   for (const pt of buildButtonPillow()) items.push(pt);
+  for (const pt of buildDailyProps()) items.push(pt);
   for (let i = 0; i < MOTE_DOTS; i++) {
     items.push({
       kind: "mote",
@@ -619,9 +650,7 @@
     vx: 0, vy: 0, vz: 0,
     r: 1, alpha: 0, glow: 0,
     rgb: [150, 150, 150],
-    rate: 0.82 + 0.36 * cell.seed,
-    departAt: 0,
-    seed: cell.seed
+    rate: 0.82 + 0.36 * cell.seed
   }));
 
   const rX = new Float32Array(TOTAL);
@@ -641,11 +670,153 @@
   let lastTransform = "", geom = null, boxes = null;
   let dirty = true, scrollDirty = true, resizeDirty = false, held = false, snap = true, recolor = false;
   let last = 0, time = 0, frame = 0, openingDone = false;
-  let focusX = null, focusAmt = 0, focusKind = "", lookGoal = 0, look = 0;
+  let focusAmt = 0, focusKind = "", lookGoal = 0, look = 0;
   const wake = {x: 0, y: 0, vx: 0, vy: 0, strength: 0, touch: false, ts: 0};
-  // Shared tug-of-war state locking both dogs' poses to the hippo's continuous mouth-to-butt rope.
-  const tug = {active: false, pullL: 0, pullR: 0, shakeY: 0, shakeV: 0, ballSlide: 0, releasedAt: 3.8};
-  const PLAY_TUG = true;
+  const PAW_TRAVEL = 0.108;
+  const RELEASE = 4.65;
+  const FLIGHT = 0.40;
+  const BUTTON_START = RELEASE + 1.46;
+  const IVAN_START = RELEASE + 2.67;
+  const GLIDE = 5.45;
+  const STAGGER = 1.38;
+  const LANDED = IVAN_START + GLIDE + STAGGER;
+  const SLIP = -2.5;
+  const KNOT = -24.2, INNER_BALL = 17.6, OUTER_BALL = 25.6;
+  let paintThread;
+
+  function tugMotion(t) {
+    const after = t - RELEASE;
+    if (after >= 0) {
+      const decay = Math.exp(-3.8 * after);
+      return {
+        slide: SLIP * decay * Math.cos(12 * after),
+        shake: 3.2 * decay * Math.sin(15 * after)
+      };
+    }
+    const pull = (a, b, c, d) => quintic((t - a) / (b - a)) * (1 - quintic((t - c) / (d - c)));
+    const ivan = pull(0.14, 0.82, 1.05, 1.72);
+    const button = pull(1.43, 2.12, 2.28, 2.88);
+    const shake = pull(2.55, 2.91, 3.18, 3.64) * Math.sin(17 * (t - 2.55));
+    const heave = quintic((t - 3.26) / 0.72);
+    const tire = quintic((t - 4.03) / 0.62);
+    return {
+      slide: -3.45 * ivan + 3.45 * button + 1.2 * shake - 3.55 * heave + (3.55 + SLIP) * tire,
+      shake: -1.8 * ivan + 1.6 * button + 2.8 * shake + 3.4 * (heave - tire)
+    };
+  }
+
+  // Both canvases sample this geometry in the same frame, including on
+  // resize. The knot and both balls have fixed distances along the braid.
+  function ropeGeometry(tr) {
+    const step = Math.min(tr.width * 0.74 / 58, (width < 520 ? 44 : 54) / HIPPO_GRID.length);
+    return {step, x: tr.left + tr.width / 2, y: tr.top + tr.height * 0.38 + 2 * step};
+  }
+
+  function openingDog(shiba, t, rope, motion, size) {
+    const f = shiba ? 1 : -1;
+    const bite = shiba ? IVAN_BITE : BUTTON_BITE;
+    const after = Math.max(0, t - RELEASE);
+    const slide = after > 0 ? SLIP : motion.slide;
+    const grip = rope.x + ((shiba ? KNOT : OUTER_BALL) + slide) * rope.step;
+    const floor = rope.y + 0.50 * size;
+    if (!shiba) size *= 0.90;
+
+    // Solve the two joint angles to meet the grip. Both feet stay on a
+    // common floor. Give ground a little at the end of each strong pull.
+    const give = f * slide * 0.015;
+    const reach = 0.498 + give;
+    const dx = reach - HIP.x;
+    const dy = (rope.y + (after > 0 ? 0 : motion.shake) - floor) / size - HIP.y;
+    let [spine, pitch] = jointAngles(HIP, NECK, bite, dx, dy, 1);
+    let x = grip - f * reach * size, y = floor;
+    // Counter the shift of the hips with the front legs until release.
+    const brace = clamp(0.36 + (give - f * slide * rope.step / size) / PAW_TRAVEL, 0.04, 0.92);
+    let fold = brace, pawLift = 0, ears = -0.14, tilt = 0;
+    const effort = 1 - smoothstep(0, 0.42, after);
+    const fatigue = shiba ? smoothstep(3.7, RELEASE, t) : 0;
+    const wag = (shiba ? 0.08 : 0.14) * Math.sin(t * (shiba ? 7.4 : 9.6)) * effort * (1 - fatigue);
+    ears -= 0.12 * fatigue * effort;
+    if (shiba) {
+      const watch = quintic((after - 0.43) / 0.64);
+      const exhale = smoothstep(0, 0.25, after) * (1 - watch);
+      fold *= 1 - 0.8 * watch;
+      spine += 0.05 * exhale - 0.10 * watch;
+      x -= size * 0.092 * smoothstep(0, 0.28, after);
+      pitch += 0.10 * exhale - (pitch + 0.17) * watch;
+      ears += 0.16 * watch + 0.09 * Math.sin(after * 13) * watch;
+    } else {
+      // Launch backward, land rump first, then let the front paws catch up.
+      const air = Math.min(after, FLIGHT);
+      const gravity = 10.4;
+      const speed = 1.36;
+      const brake = clamp((after - FLIGHT) / 0.16, 0, 1);
+      x += size * speed * (air + 0.16 * brake * (1 - 0.5 * brake));
+      y += size * 0.5 * gravity * air * (air - FLIGHT);
+      const lift = quintic(air / FLIGHT);
+      const impact = after - FLIGHT;
+      const land = smoothstep(0.04, 0.23, impact) * (1 - smoothstep(0.23, 0.67, impact));
+      const arc = 4 * air * (FLIGHT - air) / (FLIGHT * FLIGHT);
+      const tip = smoothstep(0, 0.34, air) * (1 - quintic(impact / 0.24));
+      spine += (0.12 - spine) * lift + 0.29 * land;
+      pitch += (0.08 - pitch) * lift - 0.10 * arc + 0.25 * land;
+      fold += (0.20 - brace) * lift + 0.42 * land;
+      pawLift = 0.058 * arc;
+      ears += 0.14 * lift - 0.19 * arc + 0.15 * land;
+      tilt = -0.44 * tip;
+    }
+    const root = joint(-0.25, 0, tilt);
+    const arrival = t - (shiba ? IVAN_START : BUTTON_START) - GLIDE;
+    const sink = 0.034 * size *
+      smoothstep(-0.16, 0.34, arrival) * (1 - smoothstep(0.34, STAGGER, arrival));
+    return {x, y, f, size, root, sink, pose: dogPose(shiba, spine, pitch, fold, wag, ears, {pawLift})};
+  }
+
+  // The first stitches travel ahead of the dogs on the same arc.
+  // Depart sideways, climb clear of the text, then settle from above.
+  function glide(start, x, y, u, seed, out) {
+    const margin = Math.max(10, width / 2 - 302);
+    const spread = clamp(margin * 0.5, 6, 32);
+    const edge = margin + (seed * 2 - 1) * spread;
+    const lane = start.f > 0 ? edge : width - edge;
+    const rise = quintic((u - 0.06) / 0.86);
+    const leave = quintic(u / 0.39);
+    const arrive = quintic((u - 0.54) / 0.46);
+    const arc = 4 * u * (1 - u);
+    out.x = x + (lane - x) * leave + (out.x - lane) * arrive;
+    out.y = y + (out.y - y) * rise - arc * arc * (21 + 20 * seed);
+    out.shine += 0.25 * arc;
+    if (palette.glow > 0) out.glow += 0.4 * arc;
+  }
+
+  function openingTarget(c, start, t, out) {
+    const local = coatPoint(start.pose, c);
+    const p = applyDogFK(start.root, local.x, local.y);
+    const x = start.x + start.f * p.x * start.size;
+    const y = start.y + p.y * start.size;
+    const delay = STAGGER * (0.65 * c.seed + 0.35 * (1 + c.y));
+    const u = clamp((t - delay) / GLIDE, 0, 1);
+    out.y += start.sink;
+    glide(start, x, y, u, c.seed, out);
+    out.alpha *= 1 - 0.38 * Math.sin(Math.PI * u) ** 2;
+    const r = clamp(start.size * 0.0086, 0.56, 1.08);
+    out.r = r + (out.r - r) * quintic(u);
+  }
+
+  function weavePillow(c, start, t, out) {
+    // Follow the leading thread from the outside seam across the weave.
+    const column = (start.f * c.ox + 0.73) / 1.46;
+    const delay = STAGGER * (column * 0.88 + c.oy * 0.52 + c.seed * 0.13);
+    const u = clamp((t - delay) / (GLIDE * 0.73), 0, 1);
+    const x = start.x + start.size * (c.seed - 0.5) * 0.5;
+    const y = start.y - start.size * (0.18 + 0.45 * c.seed);
+    glide(start, x, y, u, c.seed, out);
+    // Give under the dog without moving the bottom or the corner tassels.
+    out.y += start.sink * (1 - smoothstep(0, 0.26, c.oy)) * (1 - smoothstep(0.36, 0.73, Math.abs(c.ox)));
+    const woven = smoothstep(0.77, 1, u);
+    out.alpha *= smoothstep(0.05, 0.32, u) * (0.32 + 0.68 * woven);
+    out.r *= 0.67 + 0.33 * woven;
+    out.shine += 0.42 * Math.sin(Math.PI * woven);
+  }
 
   // Gentle rolling meadow contour cradling the circular portrait with a log1p softmax.
   function meadowY(x, b) {
@@ -708,10 +879,11 @@
     const leftRoom = Math.max(0, duoRect.left - 14);
     const rightRoom = Math.max(0, width - duoRect.right - 14);
     const flank = Math.min(leftRoom, rightRoom);
-    const shibaSize = clamp(Math.min(flank / 1.24, duoRect.height * 0.94), 38, 134);
-    const buttonSize = shibaSize * 0.89;
-    const shibaX = clamp(duoRect.left - shibaSize * 0.62 - 14, shibaSize * 0.56 + 4, duoRect.left - shibaSize * 0.56 - 4);
-    const buttonX = clamp(duoRect.right + buttonSize * 0.64 + 14, duoRect.right + buttonSize * 0.58 + 4, width - buttonSize * 0.58 - 4);
+    // Keep the cushions and extended paws clear of the portrait and viewport edges.
+    const shibaSize = clamp(Math.min(flank / (width < 520 ? 1.58 : 1.50), duoRect.height * 0.92), 38, 128);
+    const buttonSize = shibaSize * 0.90;
+    const shibaX = clamp(duoRect.left - shibaSize * (width < 520 ? 0.74 : 0.78) - (width < 520 ? 10 : 18), shibaSize * 0.71 + 6, duoRect.left - shibaSize * 0.71 - 6);
+    const buttonX = clamp(duoRect.right + buttonSize * (width < 520 ? 0.76 : 0.80) + (width < 520 ? 10 : 18), duoRect.right + buttonSize * 0.71 + 6, width - buttonSize * 0.71 - 6);
     const arcHalfSpan = Math.min(width * 0.46, Math.max(shibaX ? cx - shibaX + shibaSize * 0.98 : 0, buttonX - cx + buttonSize * 1.02));
     const meadow = {
       cx,
@@ -783,7 +955,7 @@
     scrollDirty = false;
   }
 
-  // Keep drifting dandelion motes and cursor-pushed particles safely clear of Lucy's portrait.
+  // Keep drifting dandelion motes and cursor-pushed particles safely clear of the portrait.
   function deflectPortrait(dot) {
     const dx = dot.x - boxes.cx;
     const dy = dot.y - boxes.cy;
@@ -802,72 +974,273 @@
     }
   }
 
-  // Quiet ~34-second choreography shared by both dogs and the meadow breeze.
-  function storyState(t) {
-    const tc = t % CYCLE_DURATION;
-    // Breeze sweeps gently left -> right across grass, ruff, and tail plume.
-    const breeze = 0.55 * Math.sin(t * 0.92) + 0.45 * Math.sin(t * 1.7 + 1.1);
-    const gust = smoothstep(4.2, 6.2, tc) * (1 - smoothstep(8.2, 10.6, tc));
+  function quintic(x) {
+    const s = clamp(x, 0, 1);
+    return s * s * s * (s * (s * 6 - 15) + 10);
+  }
 
-    // Ivan: occasional glance up toward Lucy, proud double tail-bob, calm ear perks.
-    const shibaGlanceUp = -0.11 * smoothstep(4.8, 5.5, tc) * (1 - smoothstep(7.2, 8.0, tc));
-    const shibaBob =
-      (smoothstep(10.0, 10.35, tc) * (1 - smoothstep(12.2, 12.8, tc)) * Math.sin((tc - 10.0) * 8.2)) * 0.85 +
-      (smoothstep(26.5, 26.85, tc) * (1 - smoothstep(28.3, 28.9, tc)) * Math.sin((tc - 26.5) * 7.8)) * 0.65;
-    const shibaPerk =
-      smoothstep(3.8, 4.1, tc) * (1 - smoothstep(4.6, 5.2, tc)) +
-      0.85 * smoothstep(18.6, 19.0, tc) * (1 - smoothstep(19.6, 20.2, tc));
+  const HIP = {x: -0.035, y: -0.235};
+  const NECK = {x: 0.16, y: -0.62};
+  const IVAN_BITE = {x: 16 / 36, y: -24 / 36};
+  const BUTTON_BITE = {x: 16 / 38, y: -24 / 38};
 
-    // Button: dainty weight-shift dip (~14.5-17s) with damped meadow rebound, joyful perk on dandelion pass.
-    const dipEnv = smoothstep(14.3, 14.85, tc) * (1 - smoothstep(15.65, 16.45, tc));
-    const buttonRecoil = springBounce(tc - 15.85, 9.2, 3.0);
-    const buttonBow = 0.095 * dipEnv - 0.025 * buttonRecoil;
-    const buttonPerk =
-      smoothstep(13.0, 13.4, tc) * (1 - smoothstep(14.1, 14.7, tc)) +
-      1.15 * smoothstep(23.8, 24.3, tc) * (1 - smoothstep(25.4, 26.2, tc));
-    const buttonWagBoost = 1 + 0.9 * smoothstep(23.2, 24.2, tc) * (1 - smoothstep(26.2, 27.4, tc)) + 0.6 * dipEnv;
+  // Cache the rigid transforms once per pose. The muzzle, ears and every
+  // coat dot use the same parent joints, even during the opening tug.
+  function joint(x, y, angle, parent) {
+    const cos = Math.cos(angle), sin = Math.sin(angle);
+    const p = parent ? applyDogFK(parent, x, y) : {x, y};
+    return {cos, sin, x: p.x - x * cos + y * sin, y: p.y - x * sin - y * cos};
+  }
 
-    // Drifting hero dandelion puff (19s -> 26.8s) arcs delicately below/right of Lucy's portrait toward Button.
-    const puffU = clamp((tc - 19.0) / 7.8, 0, 1);
-    const puffActive = tc >= 19.0 && tc <= 26.8;
-    const puffTrack = smoothstep(19.2, 20.1, tc) * (1 - smoothstep(25.8, 26.8, tc));
-    const shibaTrack = puffTrack * (-0.07 + 0.14 * smoothstep(0.15, 0.72, puffU));
-    const buttonTrack = puffTrack * (-0.11 + 0.16 * smoothstep(0.35, 0.85, puffU));
+  function applyDogFK(bone, x, y) {
+    return {x: bone.x + x * bone.cos - y * bone.sin, y: bone.y + x * bone.sin + y * bone.cos};
+  }
 
-    // Staggered looping behaviors (smoothly blended weights in 0..1):
-    // Ivan:   0-8 sit -> 8-16 wander/sniff -> 16-24 lick paw -> 24-36 lay down -> 36-44 sit
-    const shibaSniffW = smoothstep(7.6, 8.8, tc) * (1 - smoothstep(15.2, 16.4, tc));
-    const shibaLickW  = smoothstep(16.2, 17.1, tc) * (1 - smoothstep(22.6, 23.5, tc));
-    const shibaLayW   = smoothstep(23.8, 25.0, tc) * (1 - smoothstep(35.0, 36.2, tc));
-    const shibaWalkU = clamp((tc - 8.2) / 7.6, 0, 1);
-    const shibaWalkX = -Math.sin(Math.PI * shibaWalkU) * 0.18;
-    const shibaTurnOut = 1 - smoothstep(0.47, 0.53, shibaWalkU);
-    const shibaFaceYaw = shibaSniffW > 0.01 ? Math.PI * shibaTurnOut : 0;
+  // Solve a two-link chain for a contact point relative to its root.
+  // The signed bend chooses the anatomical side of the joint.
+  function jointAngles(root, pivot, tip, dx, dy, side) {
+    const ax = pivot.x - root.x, ay = pivot.y - root.y;
+    const bx = tip.x - pivot.x, by = tip.y - pivot.y;
+    const a = Math.hypot(ax, ay), b = Math.hypot(bx, by);
+    const bend = side * Math.acos(clamp((dx * dx + dy * dy - a * a - b * b) / (2 * a * b), -1, 1));
+    const base = Math.atan2(dy, dx) - Math.atan2(b * Math.sin(bend), a + b * Math.cos(bend));
+    return [base - Math.atan2(ay, ax), base + bend - Math.atan2(by, bx)];
+  }
 
-    // Button: 0-10 sit -> 10-21 lay down (39.jpg) -> 21-29 lick paw -> 29-39 wander/sniff -> 39-44 sit
-    const btnLayW   = smoothstep(9.8, 11.0, tc) * (1 - smoothstep(20.0, 21.2, tc));
-    const btnLickW  = smoothstep(21.4, 22.3, tc) * (1 - smoothstep(27.8, 28.7, tc));
-    const btnSniffW = smoothstep(29.0, 30.2, tc) * (1 - smoothstep(38.0, 39.2, tc));
-    const btnWalkU = clamp((tc - 29.6) / 9.0, 0, 1);
-    const btnWalkX = Math.sin(Math.PI * btnWalkU) * 0.18;
-    const btnTurnOut = 1 - smoothstep(0.47, 0.53, btnWalkU);
-    const btnFaceYaw = btnSniffW > 0.01 ? Math.PI * btnTurnOut : 0;
+  const SHOULDER = {x: 0.13, y: -0.315};
+  const ELBOW = {x: 0.13, y: -0.196};
+  const WRIST = {x: 0.18, y: -0.06};
 
-    const btnPillowSquish = buttonBow * (1 - btnLayW - btnSniffW) + 0.10 * btnLayW;
-    const shibaMatSquish = 0.08 * shibaLayW;
+  function dogPose(shiba, spine, pitch, fold, wag, ears, options = {}) {
+    const {pawLift = 0, jawOpen = 0, bend = 0, settle = 0} = options;
+    const chest = joint(HIP.x, HIP.y, spine);
+    const waist = joint(-0.17, -0.35, 0.27 * spine);
+    const upper = joint(0.018, -0.30, 0.36 * spine + 0.08 * fold);
+    // Lower the head on a neck hinged at the withers. The muzzle, ears
+    // and jaw all inherit the same shoulder movement.
+    const withers = joint(0.005, -0.38, spine + bend, chest);
+    withers.x += 0.027 * settle;
+    withers.y += 0.085 * settle;
+    const neck = joint(NECK.x, NECK.y, (spine + bend + pitch) / 2, withers);
+    const head = joint(NECK.x, NECK.y, pitch, withers);
+    const jaw = joint(0.29, -0.675, pitch + jawOpen, head);
+    const earL = joint(shiba ? 0.17 : 0.32, -0.87, pitch + ears, head);
+    const earR = joint(shiba ? 0.31 : 0.13, -0.87, pitch + 0.75 * ears, head);
+    const tail = joint(-0.27, -0.15, wag);
+    const rump = joint(0, 0, 0);
 
-    return {
-      tc, breeze, gust,
-      shibaGlanceUp: shibaGlanceUp * (1 - Math.max(shibaSniffW, shibaLickW, shibaLayW)),
-      shibaBob: shibaBob * (1 - Math.max(shibaSniffW, shibaLickW, shibaLayW)),
-      shibaPerk, shibaTrack: shibaTrack * (1 - Math.max(shibaSniffW, shibaLickW, shibaLayW)),
-      buttonBow: buttonBow * (1 - Math.max(btnSniffW, btnLickW, btnLayW)),
-      buttonRecoil: buttonRecoil * (1 - Math.max(btnSniffW, btnLickW, btnLayW)),
-      buttonPerk, buttonWagBoost, buttonTrack: buttonTrack * (1 - Math.max(btnSniffW, btnLickW, btnLayW)),
-      shibaSniffW, shibaLickW, shibaLayW, shibaWalkX, shibaFaceYaw, shibaMatSquish,
-      btnSniffW, btnLickW, btnLayW, btnWalkX, btnFaceYaw, btnPillowSquish,
-      puffU, puffActive
+    const scapula = joint(HIP.x, HIP.y, 0.48 * fold ** 1.65);
+    const shoulder = applyDogFK(scapula, SHOULDER.x, SHOULDER.y);
+    const [armAngle, foreAngle] = jointAngles(SHOULDER, ELBOW, WRIST,
+      WRIST.x + PAW_TRAVEL * fold - shoulder.x, WRIST.y - pawLift - shoulder.y, -1);
+    const arm = joint(SHOULDER.x, SHOULDER.y, armAngle, scapula);
+    const fore = joint(ELBOW.x, ELBOW.y, foreAngle, arm);
+    const paw = joint(WRIST.x, WRIST.y, 0, fore);
+    const bite = shiba ? IVAN_BITE : BUTTON_BITE;
+    const mouth = applyDogFK(head, bite.x, bite.y);
+    return {upper, waist, chest, neck, paw, head, jaw, earL, earR, tail, rump, fore, mouth};
+  }
+
+  // Work in the dog's resting frame. The chest and ruff share a cylindrical
+  // cross section, tapering at the muzzle and the base of the tail.
+  function rollPoint(ds, c, x, y, tail) {
+    const axis = -0.214;
+    const radius = 0.222 - 0.107 * tail - 0.118 * smoothstep(0.5, 0.69, x);
+    const halfWidth = Math.sqrt(Math.max(0.0016, radius ** 2 - (y - axis) ** 2));
+    let z = c.lateral * halfWidth * (1 - 0.65 * smoothstep(-0.58, -0.77, c.y));
+    if (c.part === "tail") z = 0.074 * c.lateral;
+    if (c.part === "earL") z = -0.086;
+    if (c.part === "earR") z = 0.086;
+
+    // Bend the limbs locally before rotating the whole dog. The neck,
+    // ears and muzzle use exactly the same rotation as the ribs and hips.
+    if (c.leg >= 0) {
+      const leg = ds.legs[c.leg];
+      const length = c.y + 0.245;
+      const bend = Math.max(0, length - 0.13);
+      x += length * leg.swing + bend * leg.curl;
+      y += length * leg.extend - bend * leg.fold;
+      z += smoothstep(-0.245, -0.04, c.y) * (leg.z - 0.74 * z);
+    }
+    const depth = (y - axis) * ds.rollSin + z * ds.rollCos;
+    y = axis + (y - axis) * ds.rollCos - z * ds.rollSin + ds.support;
+    x += 0.095 * ds.rollSin * depth;
+
+    // The tail drapes over the seam and the ears fold against the fabric.
+    y += tail * (0.026 * ds.side + 0.13 * ds.belly);
+    y += ds.belly * smoothstep(-0.08, -0.31, x) * clamp(-y, 0, 0.112);
+    if (y > -0.05 && ds.belly) {
+      const pad = y + 0.05;
+      y -= ds.belly * (pad - 0.06 * Math.tanh(pad / 0.06));
+    }
+    return {x, y, depth};
+  }
+
+  function pillowPoint(ds, c) {
+    const p = coatPoint(ds.pose, c);
+    let x = p.x, y = p.y, depth = 0;
+    const {side, stretch, fold} = ds;
+    const fur = c.coat;
+    if (fold) {
+      // The elbows tuck under the ribs. Let the ruff fan out around
+      // the shoulders, keeping the lower edge of the bib on the pillow.
+      x += fold * (0.021 * fur.bib - 0.034 * fur.elbow - 0.033 * fur.back);
+      y += fold * (0.042 * fur.elbow - ds.loft * fur.back);
+      y += fold * fur.bib * Math.min(-y, 0.071 + 0.01 * stretch);
+    }
+    if (stretch) {
+      const tail = smoothstep(-0.23, -0.46, x);
+      x -= stretch * (0.041 * fur.ruff + 0.042 * fur.nape);
+      y += stretch * (0.014 * tail + 0.065 * fur.ribs + 0.019 * fur.elbow
+        - 0.073 * fur.ruff - 0.058 * fur.nape);
+      // Keep the ruff level with the back all the way to the skull.
+      const crest = smoothstep(0.09, 0.31, x) * smoothstep(0.47, 0.33, x);
+      y -= stretch * crest * smoothstep(-0.08, -0.34, y) * 0.099 * smoothstep(-0.94, -0.78, c.y);
+      if (side) return rollPoint(ds, c, x, y, tail);
+    }
+    if (ds.turn) {
+      // Lead with the head. Lift each paw on its own half of the pivot.
+      const lead = ds.turnSin * (smoothstep(-0.15, -0.72, c.y) - 0.5) * 0.64;
+      const yaw = ds.yaw + lead;
+      depth = Math.sin(yaw) * (x - 0.1);
+      x = 0.1 + (x - 0.1) * Math.cos(yaw) + c.z * Math.sin(yaw);
+      if (c.leg >= 0) {
+        const step = c.leg % 2 ? ds.turn : ds.turn - 0.5;
+        y -= 0.041 * smoothstep(-0.18, -0.03, c.y) * Math.max(0, Math.sin(2 * Math.PI * step)) ** 2;
+      }
+    }
+    return {x, y, depth};
+  }
+
+  function dogSchedule(dog, t) {
+    const isShiba = dog === "shiba";
+    const routine = ROUTINES[dog];
+    const clock = t % ROUTINE_SECONDS;
+    let facing = isShiba ? 1 : -1, turn = 0;
+    for (const start of routine.turns) {
+      if (clock < start) break;
+      if (clock < start + 1.66) {
+        turn = quintic((clock - start) / 1.66);
+        break;
+      }
+      facing *= -1;
+    }
+
+    const visit = routine.visits.find(([, start, end]) => clock >= start && clock < end);
+    const [activity, start, end, style] = visit || ["idle", 0, 0];
+    const tc = clock - start;
+    const duration = end - start;
+    const winEnv = (a, b, fade) => smoothstep(a, a + fade, tc) * (1 - smoothstep(b - fade, b, tc));
+
+    // Let the object settle and the ears prick before the elbows fold.
+    // Keep the bite and lap rhythms independent of the length of a visit.
+    const visible = winEnv(0, duration, 0.93);
+    const chewAmt = activity === "chew" ? visible : 0;
+    const kongAmt = activity === "kong" ? visible : 0;
+    const waterAmt = activity === "water" ? visible : 0;
+    const treatAmt = activity === "treat" ? visible : 0;
+    const lower = (chewAmt ? 3.15 : 2.54) * (isShiba ? 1 : 0.91);
+    const down = Math.max(chewAmt, kongAmt, waterAmt) * quintic((tc - 1.58) / lower)
+      * (1 - quintic((tc - duration + 3.12) / 2.18));
+    const contact = winEnv(1.48 + lower, duration - 2.85, 0.85);
+    const chewPause = winEnv(8.8, 11.4, 0.89) + winEnv(duration - 8.6, duration - 6.8, 0.76);
+    const swallow = winEnv(6.08, 7.77, 0.71);
+    const chewGnaw = chewAmt * contact * (1 - 0.78 * chewPause);
+    const kongPlay = kongAmt * contact * (1 - 0.53 * winEnv(8.25, 10.56, 1.03));
+    const waterLap = waterAmt * contact * (1 - 0.77 * swallow);
+
+    const take = isShiba ? 4.66 : 4.19;
+    const pickup = smoothstep(take - 0.15, take + 0.13, tc);
+    const reach = treatAmt * quintic((tc - take + 2.88) / 2.78) * (1 - quintic((tc - take - 0.33) / 1.94));
+    const crumbs = tc - take - 2.65;
+    const treatMunch = treatAmt * winEnv(take + 1.22, duration - 0.65, 0.86)
+      * (1 - 0.92 * winEnv(take + 3.82, take + 5.12, 0.53));
+    const treatEat = smoothstep(take + 2.65, duration - 1.32, tc);
+
+    const nap = activity === "sleep" ? tc : 0;
+    const wakeAt = duration - 3.25;
+    const rest = quintic(nap / 2.88) * (1 - quintic((nap - wakeAt) / 3.12));
+    const sleepTuck = quintic((nap - 1.71) / 2.48) * (1 - quintic((nap - wakeAt) / 1.88));
+    const sleepAmt = smoothstep(2.85, 4.65, nap) * (1 - smoothstep(wakeAt - 0.47, wakeAt + 0.83, nap));
+    const lie = Math.max(reach, down, rest);
+    const side = style === "side" || style === "back" ? winEnv(6.62, wakeAt - 0.24, 2.48) : 0;
+    const belly = style === "back" ? winEnv(11.42, 18.62, 2.24) : 0;
+
+    // Settle through the elbows before lowering the head. Breathing is a
+    // small rotation of the rib cage, with the feet and haunches at rest.
+    const phase = t * (isShiba ? 1.42 : 1.67) + (isShiba ? 0 : 1.15);
+    const breath = (1 - sleepTuck) * Math.sin(phase) + sleepTuck * Math.sin(phase * 0.63);
+    const quiet = 1 - Math.max(chewGnaw, kongPlay, waterLap, sleepTuck, reach);
+    const notice = Math.max(chewAmt, kongAmt, waterAmt, treatAmt * (1 - pickup)) * (1 - lie);
+    const chewPhase = t * (isShiba ? 7.4 : 9.1) + 0.52 * Math.sin(t * 2.2);
+    const bite = 0.5 + 0.5 * Math.cos(chewPhase);
+    const sniff = Math.sin(t * (isShiba ? 3.4 : 4.1));
+    const lapPhase = t * (isShiba ? 3.1 : 3.55) + 0.095 * Math.sin(phase);
+    const lap = 0.5 - 0.5 * Math.cos(2 * Math.PI * lapPhase);
+    const munch = 0.5 + 0.5 * Math.sin(t * (isShiba ? 9.3 : 11.5) + 0.74 * Math.sin(phase));
+    const bend = sleepTuck * (isShiba ? 0.12 : 0.19);
+    const spine = 0.83 * lie + 0.295 * sleepTuck + 0.24 * reach + 0.008 * breath
+      + 0.096 * chewGnaw + 0.062 * waterLap + 0.055 * kongPlay;
+    const pitch = 0.235 * lie + 0.12 * notice + quiet * (0.03 * Math.sin(t * 0.81) + look * 0.09)
+      + treatMunch * (0.05 + 0.08 * munch)
+      + chewGnaw * (0.355 + 0.065 * bite)
+      + kongPlay * (0.25 + 0.027 * sniff)
+      + waterLap * (0.325 + 0.025 * lap)
+      + sleepTuck * (isShiba ? 0.162 : 0.075) + 0.56 * reach;
+    const wag = ((isShiba ? 0.04 : 0.075) * Math.sin(t * (isShiba ? 2.1 : 2.9))
+      + (treatAmt * 0.12 + kongPlay * 0.08) * Math.sin(t * (isShiba ? 6.8 : 8.3)))
+      * (1 - sleepTuck);
+    const ears = 0.09 * notice + 0.05 * treatAmt - 0.58 * sleepTuck - 0.07 * side - 0.09 * belly + 0.035 * sniff * quiet;
+    const jawOpen = 0.085 * (treatMunch * (1 - munch) + chewGnaw * (1 - bite)) + 0.09 * waterLap * lap;
+    const tail = wag - (isShiba ? 0.13 : 0.82) * sleepTuck;
+    const pose = dogPose(isShiba, spine, pitch, lie, tail, ears, {jawOpen, bend, settle: sleepTuck});
+    const yaw = Math.PI * turn;
+    // Roll onto a flank, then optionally onto the back. Return by
+    // reversing the same motion before pushing up through the elbows.
+    const flank = side - belly;
+    const roll = 0.38 * flank + Math.PI * belly;
+    const legs = side ? [[0.045, -0.04], [0.25, 0.02], [0.18, -0.25], [0.51, 0.12]].map(([splay, tuck], i) => {
+      const front = i >= 2;
+      const twitch = i === 2 ? winEnv(14.7, 15.35, 0.31) : 0;
+      return {
+        swing: splay * flank + tuck * belly,
+        curl: (front ? -0.71 : 0.67) * belly + 0.17 * twitch,
+        extend: (i % 2 ? 0.60 : 0.78) * belly,
+        fold: (i % 2 ? 0.39 : 0.24) * belly + 0.1 * twitch,
+        z: (i % 2 ? -0.24 : -0.21) * flank + (i % 2 ? -0.086 : 0.086) * belly
+      };
+    }) : null;
+    const blink = smoothstep(0.984, 1, Math.cos(t * (isShiba ? 1.29 : 1.63) + Math.sin(t * 0.43) + 2));
+    const state = {
+      facing, pickup, turn, side, belly, legs, stretch: sleepTuck,
+      rollCos: Math.cos(roll), rollSin: Math.sin(roll), support: 0, fold: lie,
+      loft: (isShiba ? 0.083 : 0.116) - 0.041 * sleepTuck + 0.008 * breath,
+      yaw, turnSin: Math.sin(yaw),
+      crumbs, pose, bite, sniff, lap, lapPhase, eyeClose: Math.max(blink, sleepAmt),
+      treatAmt, treatEat, chewAmt, chewGnaw,
+      kongAmt, kongPlay, waterAmt, waterLap: smoothstep(0.78, 1, waterLap), sleepAmt
     };
+    // Anchor the load-bearing surface, allowing paws to hang over the seam.
+    // Neither a long ear nor the plume of the tail should lift the torso.
+    if (side) {
+      let bottom = -Infinity;
+      for (const c of isShiba ? shibaCells : buttonCells) {
+        if (c.part === "tail" || c.part.startsWith("ear")) continue;
+        const clearance = c.leg >= 0 ? 0.065 * flank : 0;
+        bottom = Math.max(bottom, pillowPoint(state, c).y - clearance);
+      }
+      state.support = -bottom * side;
+    }
+    return state;
+  }
+
+  function storyState(t) {
+    const shiba = dogSchedule("shiba", t);
+    const button = dogSchedule("button", t);
+    const tc = t % 38;
+    const puffU = clamp((tc - 16.0) / 7.8, 0, 1);
+    const puffActive = tc >= 16.0 && tc <= 23.8;
+    return {shiba, button, puffU, puffActive};
   }
 
   function evaluateTarget(dot, t, st, out) {
@@ -878,59 +1251,115 @@
     out.glow = 0;
     out.sprite = null;
 
-    if (c.kind === "arc") {
-      const x = meadow.cx + (c.u * 2 - 1) * meadow.halfSpan;
-      const dxS = Math.exp(-(((x - shiba.x) / (shiba.size * 0.55)) ** 2));
-      const dxB = Math.exp(-(((x - btn.x) / (btn.size * 0.55)) ** 2));
-      const bowDip = st.buttonRecoil * 2.2 * dxB + (st.buttonBow * 14) * dxB;
-      const edge = Math.sin(Math.PI * c.u);
-      out.x = x;
-      out.y = meadowY(x, meadow) + bowDip + (dxS > 0.25 ? 0.5 : 0);
-      out.z = -0.45;
-      out.r = (0.64 + 0.42 * edge ** 0.7) * clamp(shiba.size / 118, 0.72, 1.04);
-      out.alpha = (palette.dark ? 0.30 : 0.40) * (0.08 + 0.92 * edge ** 0.85);
-      out.rgb = palette.meadowMid;
+    if (c.kind === "prop") {
+      const isShiba = c.dog === "shiba";
+      const dog = isShiba ? shiba : btn;
+      const ds = isShiba ? st.shiba : st.button;
+      const f = ds.facing;
+
+      const mouthX = f * (ds.pose.mouth.x - 0.10);
+      const mouthY = ds.pose.mouth.y - 0.029;
+      let vis = 0, ax = mouthX, ay = -0.020, dx = 0, dy = 0, scale = 1, glowBoost = 0, shine = 0;
+      let angle = 0;
+      if (c.scene === "treat") {
+        const plate = isShiba ? 0.56 : 0.52;
+        ax = f * plate + (mouthX + f * 0.038 - f * plate) * ds.pickup;
+        ay += (mouthY + 0.072 - ay) * ds.pickup;
+        if (c.sub === "crumb") {
+          const u = clamp((ds.crumbs - c.idx * 0.84) / 0.48, 0, 1);
+          vis = ds.treatAmt * Math.sin(Math.PI * u);
+          dx = f * (c.idx - 1) * 0.085 * u;
+          dy = -0.06 - 0.14 * u + 0.44 * u * u;
+          scale = 0.72;
+          glowBoost = 0.35 * vis;
+        } else {
+          vis = ds.treatAmt * (1 - smoothstep(0.65, 1, ds.treatEat));
+          scale = 1 - 0.48 * ds.treatEat;
+          dx = -f * 0.04 * ds.treatEat;
+          dy = -0.055 * ds.treatEat;
+          shine = 0.22 * ds.treatAmt;
+        }
+      } else if (c.scene === "chew") {
+        // Rest one end between the paws. Only the free end tips up on a bite.
+        ax = f * (isShiba ? 0.446 : 0.425);
+        vis = ds.chewAmt;
+        angle = -f * ds.chewGnaw * (0.085 - 0.07 * ds.bite);
+        dy = -0.13 * Math.abs(angle);
+      } else if (c.scene === "kong") {
+        ax = f * (isShiba ? 0.55 : 0.52);
+        vis = ds.kongAmt;
+        angle = f * 0.10 * ds.kongPlay * ds.sniff;
+        dy = -0.05 * Math.abs(angle);
+        shine = c.ch === "p" ? 0.18 * ds.kongAmt : 0;
+      } else if (c.scene === "water") {
+        ax = f * 0.522;
+        if (c.sub === "tongue") {
+          ax = mouthX;
+          ay = mouthY + (-0.174 - mouthY) * ds.lap;
+          vis = ds.waterLap * smoothstep(0.12, 0.55, ds.lap);
+        } else if (c.sub === "drop") {
+          const age = fract((ds.lapPhase - 0.5 + c.idx) / 3);
+          const u = clamp(age * 3.5, 0, 1);
+          vis = ds.waterLap * Math.sin(Math.PI * u);
+          ay = -0.166 - (0.17 + 0.13 * c.seed) * u * (1 - u);
+          dx = (c.idx - 1) * 0.035 * u;
+          scale = 0.8;
+          glowBoost = 0.42 * vis;
+        } else {
+          vis = ds.waterAmt;
+          if (c.ch === "a") {
+            shine = 0.28 * ds.lap * ds.waterLap;
+            glowBoost = 0.24 * ds.waterAmt;
+          }
+        }
+      } else if (c.scene === "sleep") {
+        const zPhase = fract(t * 0.23 + (isShiba ? 0 : 0.35) + c.idx * 0.46);
+        ax = mouthX - f * (0.24 - c.idx * 0.13);
+        ay = -0.54 - 0.11 * ds.belly - c.idx * 0.12;
+        vis = ds.sleepAmt * smoothstep(0, 0.18, zPhase) * (1 - smoothstep(0.68, 1, zPhase));
+        dx = f * 0.14 * zPhase + 0.024 * Math.sin(zPhase * Math.PI * 2);
+        dy = -0.22 * zPhase;
+        scale = 0.78 + 0.28 * zPhase;
+        glowBoost = 0.25 * vis;
+      }
+
+      const cos = Math.cos(angle), sin = Math.sin(angle);
+      out.x = dog.x + (ax + dx + scale * (c.lx * cos - c.ly * sin)) * dog.size;
+      out.y = dog.y + (ay + dy + scale * (c.lx * sin + c.ly * cos)) * dog.size;
+      out.z = c.scene === "sleep" ? 0.36 : 0.29;
+      out.r = clamp(dog.size * 0.0102, 0.56, 1.32) * (c.scene === "sleep" ? 0.88 : 1.0) * (c.sub ? 0.86 : 1.0);
+      out.alpha = clamp(vis * (c.scene === "sleep" ? 0.72 : 0.96), 0, 1);
+      out.rgb = palette.props[c.ch] || palette.props.y;
+      out.shine = shine;
+      out.glow = palette.glow > 0 ? clamp(glowBoost, 0, 1) : 0;
+      out.sprite = palette.sprites
+        ? (c.ch === "k" || c.ch === "h" ? palette.sprites.toyRed
+          : c.ch === "a" ? palette.sprites.white
+          : palette.sprites.dandelion)
+        : null;
       return;
     }
 
     if (c.kind === "cushion") {
       const isShiba = c.dog === "shiba";
       const dog = isShiba ? boxes.shiba : boxes.button;
-      const squish = isShiba ? st.shibaMatSquish : (st.btnPillowSquish * 1.35 - st.buttonRecoil * 0.35);
-      const yScale = 1 - clamp(squish, -0.18, 0.24);
-      const xSpread = 1 + clamp(squish, -0.10, 0.14) * 0.22;
-      const px = dog.x + c.ox * dog.size * xSpread;
-      const py = dog.y + c.oy * dog.size * yScale + (squish > 0 ? squish * dog.size * 0.03 : 0);
-      const shimmer = c.tone === "gold"
-        ? 0.26 * (0.5 + 0.5 * Math.sin(t * 1.35 + c.seed * 6.28))
-        : 0;
       const col = isShiba
-        ? (c.tone === "trim" ? palette.shiba["#"]
-          : c.tone === "border" ? palette.shiba["d"]
-          : c.tone === "gold" ? palette.dandelion
-          : c.tone === "cream" ? palette.shiba["o"]
-          : c.tone === "motif" ? palette.shiba["t"]
-          : palette.meadowMid)
-        : (c.tone === "trim" ? palette.button["#"]
-          : c.tone === "border" ? palette.button["d"]
-          : c.tone === "gold" ? palette.dandelion
-          : c.tone === "cream" ? palette.button["o"]
-          : palette.meadowMid);
-      out.x = px;
-      out.y = py;
-      out.z = -0.28 + (c.tone === "gold" || c.tone === "cream" ? 0.04 : 0);
-      out.r = c.rad * clamp(dog.size * 0.0092, 0.62, 1.18);
-      out.alpha = c.alpha * (palette.dark ? 1.0 : 0.96);
+        ? (palette.plaid[c.tone] || palette.plaid.base)
+        : (palette.needle[c.tone] || palette.needle.ivory);
+      out.x = dog.x + c.ox * dog.size;
+      out.y = dog.y + c.oy * dog.size;
+      out.z = -0.34 + (c.tone === "aqua" || c.tone === "cream" ? 0.03 : 0);
+      out.r = c.rad * clamp(dog.size * 0.0094, 0.62, 1.18);
+      out.alpha = c.alpha * (palette.dark ? 0.94 : 0.97);
       out.rgb = col;
-      out.shine = shimmer;
-      out.glow = palette.glow > 0 ? (c.tone === "gold" ? 0.34 + shimmer * 0.5 : c.tone === "cream" ? 0.10 : 0) : 0;
-      out.sprite = palette.sprites ? (c.tone === "gold" ? palette.sprites.dandelion : isShiba ? palette.sprites.cream : palette.sprites.white) : null;
+      out.shine = c.tone === "aqua" ? 0.14 * (0.5 + 0.5 * Math.sin(t * 1.2 + c.seed * 6.28)) : 0;
+      out.glow = palette.glow > 0 && c.tone === "aqua" ? 0.18 : 0;
+      out.sprite = palette.sprites ? (c.tone === "aqua" ? palette.sprites.white : null) : null;
       return;
     }
 
     if (c.kind === "mote") {
       if (c.hero) {
-        // Three delicate hero dandelion seed specks arcing around the portrait rim from Ivan to Button.
         const off = c.idx * 0.04;
         const u = clamp(st.puffU - off, 0, 1);
         const startX = shiba.x + shiba.size * 0.25;
@@ -954,7 +1383,6 @@
         out.glow = vis * (c.idx === 0 ? 1.0 : 0.65);
         out.sprite = palette.sprites?.dandelion || null;
       } else {
-        // Quiet ambient sunlit pollen motes drifting slowly across the meadow flanks.
         const cycle = fract(t * (0.018 + 0.014 * c.seed) + c.phase);
         const mx = meadow.cx + (cycle * 2 - 1) * meadow.halfSpan * 1.06;
         const driftY = meadow.baseY - 12 - (0.18 + 0.72 * c.seed) * shiba.size * 0.95
@@ -976,137 +1404,41 @@
 
     const isShiba = c.kind === "shiba";
     const dog = isShiba ? shiba : btn;
-    const facing = isShiba ? 1 : -1;
+    const ds = isShiba ? st.shiba : st.button;
+    const pal = isShiba ? palette.shiba : palette.button;
 
     // Gentle coat sheen shimmer sweeping softly across each dog every ~13s.
     const sheenPhase = isShiba ? fract(t / 13.0) : fract(t / 13.0 + 0.46);
     const sheenWave = Math.exp(-(((c.along - 1.55 * sheenPhase + 0.24) * 6.8) ** 2));
-    const breath = 0.011 * Math.sin(t * (isShiba ? 1.38 : 1.78) + (isShiba ? 0 : 1.15)) * c.breathMask;
+    const {x, y, depth} = pillowPoint(ds, c);
+    const f = ds.facing;
+    const baseRgb = pal[c.ch] || pal["#"];
+    const eyeClose = c.isEye ? ds.eyeClose : 0;
+    const lidA = pal["#"], lidB = pal["d"];
+    const rgb = eyeClose > 0.01
+      ? [
+          baseRgb[0] + ((lidA[0] * 0.55 + lidB[0] * 0.45) - baseRgb[0]) * eyeClose,
+          baseRgb[1] + ((lidA[1] * 0.55 + lidB[1] * 0.45) - baseRgb[1]) * eyeClose,
+          baseRgb[2] + ((lidA[2] * 0.55 + lidB[2] * 0.45) - baseRgb[2]) * eyeClose
+        ]
+      : baseRgb;
 
-    // Physically distinct tail motion:
-    // - Ivan: proud curled Shiba tail gives crisp occasional double-bobs.
-    // - Button: silky feathery Sheltie plume waves continuously with traveling tip lag.
-    const tailX = isShiba
-      ? (0.014 * Math.sin(t * 1.9 + c.ny * 1.5) + 0.040 * st.shibaBob) * c.tailTip
-      : (0.026 * Math.sin(t * 2.75 * st.buttonWagBoost - c.nx * 5.2) + 0.018 * st.breeze * st.gust) * c.tail;
-    const tailY = isShiba
-      ? (-Math.abs(0.026 * st.shibaBob) + 0.008 * Math.cos(t * 1.9)) * c.tailTip
-      : (0.014 * Math.sin(t * 2.75 * st.buttonWagBoost - c.nx * 5.2 + 0.8) - 0.022 * st.buttonBow * 6) * c.tail;
-
-    const earPerk = (isShiba ? 0.022 * st.shibaPerk : 0.020 * st.buttonPerk) * c.ear;
-    const idleTilt = 0.032 * Math.sin(t * 0.72 + (isShiba ? 0 : 2.1)) * Math.max(0, Math.sin(t * 0.34)) ** 5;
-    const lickW = isShiba ? st.shibaLickW : st.btnLickW;
-    const lickBeat = lickW > 0.01 ? Math.max(0, Math.sin(t * 4.8 + (isShiba ? 0 : 1.4))) ** 1.4 : 0;
-    const lickTilt = facing * lickW * (0.28 + 0.14 * lickBeat);
-    const tilt = (
-      idleTilt +
-      look * 0.12 +
-      (isShiba ? st.shibaGlanceUp + st.shibaTrack : st.buttonTrack + st.buttonBow * 1.6) +
-      lickTilt
-    ) * c.head;
-
-    const bowShift = isShiba ? 0 : st.buttonBow * c.chestBow;
-    const px = c.nx + tailX - (isShiba ? 0 : 0.18 * bowShift);
-    const py = c.ny - breath - earPerk + tailY + bowShift;
-
-    // Pivot the head smoothly around the neck while keeping feet planted.
-    const headX = facing * 0.12;
-    const headY = -0.54;
-    const cosT = Math.cos(tilt);
-    const sinT = Math.sin(tilt);
-    const rx = headX + (px - headX) * cosT - (py - headY) * sinT;
-    const ry = headY + (px - headX) * sinT + (py - headY) * cosT;
-
-    const pal = isShiba ? palette.shiba : palette.button;
-    const rgb = pal[c.ch] || pal["#"];
-    // Crisp, friendly dot radius matching the cuter lower-row silhouettes.
     const baseR = clamp(dog.size * 0.0084, 0.56, 1.16);
     const depthSize = 0.90 + 0.16 * c.depth + 0.14 * sheenWave;
     const accentR = c.ch === "e" ? 1.24 : c.ch === "o" ? 1.02 : c.ch === "n" ? 1.10 : c.ch === "d" ? 0.92 : 1.0;
 
-    // --- Gentle paw-licking lift: outer front paw arcs cleanly up to meet the nodded muzzle ---
-    let lickOffsetX = 0, lickOffsetY = 0;
-    if (lickW > 0.01) {
-      const isOuterFrontPaw = (c.ch === "o") && (c.ny > -0.14) && (isShiba ? (c.nx > 0.09 && c.nx < 0.25) : c.nx < -0.21);
-      if (isOuterFrontPaw) {
-        lickOffsetX += facing * lickW * (isShiba ? 0.14 : 0.10);
-        lickOffsetY -= lickW * (0.31 + 0.05 * lickBeat);
-      }
-    }
-
-    let finalX = dog.x + (rx + lickOffsetX) * dog.size;
-    let finalY = dog.y + (ry + lickOffsetY) * dog.size + (isShiba ? 0 : st.buttonRecoil * 2.2);
-    let finalZ = c.depth * 0.18 + (c.ch === "o" ? 0.04 : 0) + (isShiba ? 0.02 : 0.01);
-    let finalR = baseR * depthSize * accentR;
-    let finalAlpha = (c.ch === "d" ? 0.86 : 0.94) * (0.90 + 0.10 * c.depth);
-    let finalRgb = rgb;
-
-    // --- Smoothly blend into LAYING DOWN (39.jpg curled sleepy loaf) ---
-    const layW = isShiba ? st.shibaLayW : st.btnLayW;
-    if (layW > 0.004 && c.lay) {
-      const lc = c.lay;
-      const sleepBreath = 0.018 * Math.sin(t * 1.15 + (isShiba ? 0 : 1.5)) * smoothstep(-0.08, -0.34, lc.ny);
-      const lx = dog.x + lc.nx * dog.size;
-      const ly = dog.y + (lc.ny - sleepBreath + 0.015) * dog.size;
-      const lRgb = pal[lc.ch] || pal["#"];
-      const lAlpha = c.layPrimary ? (lc.ch === "d" ? 0.88 : 0.95) : 0;
-      const lR = baseR * (lc.ch === "n" ? 1.06 : lc.ch === "o" ? 1.04 : 0.98);
-      finalX += (lx - finalX) * layW;
-      finalY += (ly - finalY) * layW;
-      finalZ += (lc.depth * 0.18 - finalZ) * layW;
-      finalR += (lR - finalR) * layW;
-      finalAlpha += (lAlpha - finalAlpha) * layW;
-      finalRgb = [
-        finalRgb[0] + (lRgb[0] - finalRgb[0]) * layW,
-        finalRgb[1] + (lRgb[1] - finalRgb[1]) * layW,
-        finalRgb[2] + (lRgb[2] - finalRgb[2]) * layW
-      ];
-    }
-
-    // --- Smoothly blend into WANDER / SNIFF AROUND (walking quadruped with nose low & coherent turn) ---
-    const sniffW = isShiba ? st.shibaSniffW : st.btnSniffW;
-    if (sniffW > 0.004 && c.sniff) {
-      const sc = c.sniff;
-      const yaw = isShiba ? st.shibaFaceYaw : st.btnFaceYaw;
-      const face = Math.cos(yaw);
-      const turnFade = smoothstep(0.16, 0.56, Math.abs(face));
-      const walkLim = width < 520 ? 0.08 : 1.0;
-      const sniffScale = width < 520 ? 0.82 : 1.0;
-      const sniffOutX = width < 520 ? -facing * 0.12 * dog.size : 0;
-      const walkShift = (isShiba ? st.shibaWalkX : st.btnWalkX) * dog.size * walkLim + sniffOutX;
-      const isLeg = sc.ny > -0.22;
-      const stepPhase = t * 6.8 + (sc.nx > 0 ? 0 : Math.PI);
-      const stepLift = isLeg ? Math.max(0, Math.sin(stepPhase)) * 0.045 * smoothstep(-0.22, -0.02, sc.ny) : 0;
-      const sniffBob = smoothstep(0.18, 0.44, sc.nx * facing) * 0.024 * Math.sin(t * 9.0);
-      const sx = dog.x + walkShift + face * sc.nx * dog.size * sniffScale;
-      const sy = dog.y + (sc.ny - stepLift + sniffBob + 0.01) * dog.size * sniffScale;
-      const sRgb = pal[sc.ch] || pal["#"];
-      const sAlpha = c.sniffPrimary ? (sc.ch === "d" ? 0.88 : 0.95) * (0.25 + 0.75 * turnFade) : 0;
-      const sR = baseR * (sc.ch === "e" ? 1.24 : sc.ch === "n" ? 1.08 : 1.0);
-      finalX += (sx - finalX) * sniffW;
-      finalY += (sy - finalY) * sniffW;
-      finalZ += (sc.depth * 0.18 * Math.abs(face) - finalZ) * sniffW;
-      finalR += (sR - finalR) * sniffW;
-      finalAlpha += (sAlpha - finalAlpha) * sniffW;
-      finalRgb = [
-        finalRgb[0] + (sRgb[0] - finalRgb[0]) * sniffW,
-        finalRgb[1] + (sRgb[1] - finalRgb[1]) * sniffW,
-        finalRgb[2] + (sRgb[2] - finalRgb[2]) * sniffW
-      ];
-    }
-
-    out.x = finalX;
-    out.y = finalY;
-    out.z = finalZ;
-    out.r = finalR;
-    out.alpha = finalAlpha;
-    out.rgb = finalRgb;
-    out.shine = 0.42 * sheenWave + (isShiba ? 0.12 * Math.abs(st.shibaBob) * c.tailTip : 0.10 * st.buttonPerk * c.ear);
+    out.x = dog.x + f * (x - 0.10) * dog.size;
+    out.y = dog.y + (y - 0.029) * dog.size;
+    out.z = depth + (c.depth * 0.18 + (c.ch === "o" ? 0.04 : 0) + (isShiba ? 0.02 : 0.01));
+    out.r = baseR * depthSize * accentR * (1 + ds.fold * (0.26 * c.coat.back + 0.12 * c.coat.bib + 0.10 * ds.rollSin));
+    out.alpha = (c.ch === "d" ? 0.86 : 0.94) * (0.90 + 0.10 * c.depth);
+    out.rgb = rgb;
+    out.shine = 0.42 * sheenWave + (c.part.startsWith("ear") ? 0.10 * ds.treatAmt : 0);
     out.glow = palette.glow > 0 ? clamp(out.shine * 0.85, 0, 1) : 0;
     if (palette.sprites) {
       out.sprite = isShiba
         ? (c.ch === "o" ? palette.sprites.cream : palette.sprites.shiba)
-        : (c.ch === "e" ? palette.sprites.white : c.ch === "o" ? palette.sprites.white : palette.sprites.merle);
+        : (c.ch === "e" || c.ch === "o" ? palette.sprites.white : palette.sprites.merle);
     }
   }
 
@@ -1132,53 +1464,27 @@
     if (dirty || !geom) measureGeometry();
     if (scrollDirty || !boxes) updateScrollLayout();
 
-    // Update opening tug-of-war clock (0..3.6s tug on hippo rope, 3.6..5.8s arc up to cushions).
-    const tugDuration = tug.releasedAt;
     const tr = boxes.threadRect;
-    const inOpeningTug = PLAY_TUG && !reduceMotion && tr && tr.width > 40 && time < tugDuration + 2.4;
-    if (!openingDone) {
-      openingDone = true;
-      if (reduceMotion || scrollY > 12 || !tr || tr.width <= 40 || !PLAY_TUG) {
-        tug.active = false;
-        time = Math.max(time, tugDuration + 3.0);
-        snap = true;
-      } else {
-        tug.active = true;
-        // Start both dogs right beside the ends of the hippo tug toy on frame 0.
-        snap = true;
-      }
+    if (reduceMotion || !tr || tr.width <= 40 || (!openingDone && scrollY > 12)) {
+      time = Math.max(time, LANDED);
     }
-    if (!reduceMotion && tr && tr.width > 40 && time < tugDuration) {
-      tug.active = true;
-      // Alternating playful tug-of-war: Ivan pulls butt-rope left, Button pulls balls right, then quick double-shake.
-      const pL1 = smoothstep(0.25, 0.85, time) * (1 - smoothstep(1.15, 1.55, time));
-      const pR1 = smoothstep(1.35, 1.95, time) * (1 - smoothstep(2.25, 2.65, time));
-      const pSh = smoothstep(2.60, 2.85, time) * (1 - smoothstep(3.30, 3.58, time));
-      const shk = Math.sin((time - 2.60) * 18.0) * pSh;
-      tug.pullL = -10.5 * pL1 + 2.2 * pR1 - 5.5 * pSh + shk * 2.2;
-      tug.pullR = -2.8 * pL1 + 11.5 * pR1 + 5.8 * pSh + shk * 2.2;
-      tug.shakeY = shk * 2.8;
-      // Red balls slide cleanly from Button's end (0) all the way across the rope to Ivan's end (1) and back!
-      tug.ballSlide = clamp(
-        smoothstep(0.28, 1.05, time) * (1 - smoothstep(1.38, 2.15, time)) +
-        0.55 * smoothstep(2.55, 2.95, time) * (1 - smoothstep(3.25, 3.65, time)),
-        0, 1
-      );
-    } else if (tug.active && time >= tugDuration) {
-      tug.active = false;
-      tug.pullL = tug.pullR = tug.shakeY = tug.ballSlide = 0;
-    }
+    openingDone = true;
+    const opening = time < LANDED;
+    const motion = time < RELEASE + 1.9 ? tugMotion(time) : null;
+    const rope = tr && ropeGeometry(tr);
+    if (rope && paintThread) paintThread(still, still ? 0 : dt, rope, motion);
 
-    look += (lookGoal - look) * (still ? 1 : 1 - Math.exp(-5 * dt));
+    if (!still) look += (lookGoal - look) * (1 - Math.exp(-5 * dt));
     wake.strength *= Math.exp(-5.5 * dt);
 
     ctx.setTransform(renderScale, 0, 0, renderScale, 0, 0);
     ctx.clearRect(0, 0, width, bufferCssH);
     if (canvasShiftY) ctx.translate(0, canvasShiftY);
 
-    const anyVisible = boxes.meadow.baseY > -30 && boxes.meadow.baseY - boxes.shiba.size * 1.4 < height + 30;
+    const bottom = opening ? tr.bottom : boxes.meadow.baseY + boxes.shiba.size * 0.6;
+    const anyVisible = bottom > -30 && boxes.meadow.baseY - boxes.shiba.size * 1.4 < height + 30;
     if (anyVisible) {
-      const tScene = reduceMotion ? 0 : Math.max(0, time - (tugDuration + 1.6));
+      const tScene = reduceMotion ? 0 : Math.max(0, time - LANDED);
       const st = storyState(tScene);
       const useBloom = palette.glow > 0 && palette.sprites !== null;
       const haloScale = width < 520 ? 3.8 : 4.8;
@@ -1186,19 +1492,16 @@
       const highlightRgb = palette.dark ? [252, 246, 234] : [255, 250, 242];
       let rCount = 0;
 
-      // Compute opening tug poses with BOTH dogs' mouths clamped directly onto the rope ends!
-      const ropeYNow = tug.ropeY || (tr ? tr.top + tr.height * 0.52 : boxes.shiba.y);
-      const tugLeftEdge = tug.leftEnd || (tr ? tr.left + tr.width * 0.14 : boxes.shiba.x);
-      const tugRightEdge = tug.rightEnd || (tr ? tr.right - tr.width * 0.14 : boxes.button.x);
-      // Size the play-bow dogs so both fit comfortably alongside the hippo rope on desktop AND mobile!
-      const tugLeftRoom = Math.max(20, (tug.actualLeftEnd ?? tugLeftEdge) - 6);
-      const tugRightRoom = Math.max(20, width - (tug.actualRightEnd ?? tugRightEdge) - 6);
-      const tugMaxFlank = Math.min(tugLeftRoom, tugRightRoom);
-      const tugDogS = clamp(Math.min(tugMaxFlank / 1.44, width < 520 ? 52 : 76), 34, 76);
-      const tugDogB = tugDogS * 0.90;
-      const ivanMouthX = tug.actualLeftEnd ?? (tugLeftEdge + tug.pullL);
-      const btnMouthX = tug.actualRightEnd ?? (tugRightEdge + tug.pullR);
-      const mouthY = tug.actualRopeY ?? (ropeYNow + tug.shakeY * 0.65);
+      let starts;
+      if (opening) {
+        // Reserve room for the full arc of Winter's tail, including on phones.
+        const room = Math.min(rope.x, width - rope.x) - (OUTER_BALL + SLIP) * rope.step - 7;
+        const size = Math.min(width < 520 ? 74 : 112, room / 1.53, tr.height * 1.05);
+        starts = {
+          shiba: openingDog(true, time, rope, motion, size),
+          button: openingDog(false, time, rope, motion, size)
+        };
+      }
 
       for (let i = 0; i < TOTAL; i++) {
         const dot = dots[i];
@@ -1206,81 +1509,23 @@
         const isDog = c.kind === "shiba" || c.kind === "button";
         evaluateTarget(dot, tScene, st, target);
 
-        // During opening tug (0..3.8s) and graceful arc-up (3.8..5.7s), show the crisp 4-paw play-bow grids!
-        let tugOverride = false;
-        let climbPull = 0;
-        if (inOpeningTug && isDog && c.bow) {
-          const isShiba = c.kind === "shiba";
-          const uRaw = (time - (tugDuration + dot.seed * 0.34)) / 1.55;
-          const u = smoothstep(0, 1, uRaw);
-          if (u < 1) {
-            tugOverride = true;
-            const dSize = isShiba ? tugDogS : tugDogB;
-            const b = c.bow;
-            const anchorX = isShiba ? ivanMouthX : btnMouthX;
-            // Subtle tail wag & playful backward head-tug pull (ALL 4 paws stay anchored on floor!).
-            const backDist = clamp((isShiba ? (-0.28 - b.nx) : (b.nx - 0.28)) / 0.36, 0, 1);
-            const wagMask = backDist * smoothstep(-0.48, -0.78, b.ny);
-            const wagX = (isShiba ? 0.025 : 0.036) * Math.sin(time * 9.5 + (isShiba ? 0 : 1.7)) * wagMask;
-            const wagY = (isShiba ? 0.015 : 0.022) * Math.cos(time * 9.5 + (isShiba ? 0 : 1.7)) * wagMask;
-            // Tiny backward pull rock on torso/head while ALL 4 paws (ny > -0.05) stay planted on floor y=0!
-            const pullFactor = isShiba ? clamp(-tug.pullL / 12, -0.2, 1.0) : clamp(tug.pullR / 12, -0.2, 1.0);
-            const pawPin = smoothstep(-0.04, -0.22, b.ny);
-            const leanBack = (isShiba ? -1 : 1) * 0.024 * pullFactor * pawPin;
-            const tx0 = anchorX + (b.nx - c.bowMouthX + wagX + leanBack) * dSize;
-            const ty0 = mouthY + (b.ny - c.bowMouthY + wagY) * dSize + tug.shakeY * 0.35 * pawPin;
-            const palBow = isShiba ? palette.shiba : palette.button;
-            const bowRgb = palBow[b.ch] || palBow["#"];
-            const bowR = clamp(dSize * 0.0102, 0.50, 0.96) * (b.ch === "e" ? 1.24 : b.ch === "n" ? 1.10 : b.ch === "d" ? 0.92 : 1.0);
-            const bowAlpha = c.bowPrimary ? (b.ch === "d" ? 0.88 : 0.95) : 0;
-            if (u <= 0) {
-              target.x = tx0;
-              target.y = ty0;
-              target.z = b.depth * 0.16 + 0.08;
-              target.r = bowR;
-              target.alpha = bowAlpha;
-              target.rgb = bowRgb;
-              target.glow = palette.glow > 0 && b.ch === "e" ? 0.35 : 0;
-            } else {
-              // Sweeping curved ribbon leap well outside the heading & subtitle up to each cushion!
-              const arc = Math.sin(Math.PI * u);
-              const flare = (isShiba ? -1 : 1) * (width < 520 ? 34 : 138) * arc;
-              const swirl = (dot.seed - 0.5) * 14 * arc;
-              target.x = tx0 + (target.x - tx0) * u + flare + swirl;
-              target.y = ty0 + (target.y - ty0) * u - 26 * arc;
-              target.z = 0.15 + 0.25 * arc * Math.sin(u * Math.PI * 2 + dot.seed * 6.28);
-              target.r = bowR * (1 - u) + target.r * u;
-              target.alpha = bowAlpha * (1 - u) + target.alpha * u;
-              target.rgb = [
-                bowRgb[0] + (target.rgb[0] - bowRgb[0]) * u,
-                bowRgb[1] + (target.rgb[1] - bowRgb[1]) * u,
-                bowRgb[2] + (target.rgb[2] - bowRgb[2]) * u
-              ];
-              target.shine = Math.max(target.shine || 0, 0.42 * arc);
-              target.glow = palette.glow > 0 ? Math.max(target.glow, 0.65 * arc) : 0;
-              climbPull = 7.4;
-            }
-          }
-        } else if (inOpeningTug && (c.kind === "cushion" || c.kind === "arc")) {
-          // Softly fade cushions & floor arc in as the dogs climb up to rest on them.
-          const rev = smoothstep(tugDuration + 0.35, tugDuration + 1.55, time);
-          target.alpha *= rev;
-          target.glow *= rev;
+        if (opening) {
+          const elapsed = time - ((isDog ? c.kind : c.dog) === "shiba" ? IVAN_START : BUTTON_START);
+          if (isDog) openingTarget(c, starts[c.kind], elapsed, target);
+          if (c.kind === "cushion") weavePillow(c, starts[c.dog], elapsed, target);
+          if (c.kind === "prop") target.alpha = 0;
         }
 
-        const ready = snap || still || tugOverride || time >= dot.departAt;
-        if (snap || still) {
+        // Spring lag and pointer forces belong to the free motes only.
+        // Sampling attached dots directly keeps contact exact at every FPS.
+        if (snap || still || c.kind !== "mote") {
           dot.x = target.x;
           dot.y = target.y;
           dot.z = target.z;
           dot.vx = dot.vy = dot.vz = 0;
-        } else if (ready && dt > 0) {
-          const isMote = c.kind === "mote";
-          const isCushion = c.kind === "cushion";
-          const pull = climbPull || (isMote ? 2.4 : isCushion ? 8.2 : (c.kind === "arc" ? 5.2 : 6.4));
-          const damping = isMote ? 0.88 : isCushion ? 0.80 : 0.82;
-          advance(dot, target.x, target.y, target.z, dt, pull, damping, c.kind === "arc");
-          if (wake.strength > 0.02 && c.kind !== "arc" && c.kind !== "cushion") {
+        } else if (dt > 0) {
+          advance(dot, target.x, target.y, target.z, dt, 2.4, 0.88);
+          if (wake.strength > 0.02) {
             const dx = dot.x - wake.x;
             const dy = dot.y - wake.y;
             const dist = Math.hypot(dx, dy);
@@ -1292,15 +1537,12 @@
               dot.vy += (dy * repel + wake.vy * 0.65) * imp;
             }
           }
-          if (c.kind === "mote" || c.kind === "shiba" || c.kind === "button") {
-            deflectPortrait(dot);
-          }
+          deflectPortrait(dot);
         }
 
-        const inkRate = snap || recolor ? 1 : clamp(dt * 8.5, 0, 1);
+        const inkRate = snap || recolor || c.kind !== "mote" ? 1 : clamp(dt * 8.5, 0, 1);
         dot.r += (target.r - dot.r) * inkRate;
-        const goalAlpha = ready ? target.alpha : 0;
-        dot.alpha += (goalAlpha - dot.alpha) * (snap || (c.kind === "mote" && !ready) ? 1 : inkRate);
+        dot.alpha += (target.alpha - dot.alpha) * inkRate;
         dot.glow += (target.glow - dot.glow) * inkRate;
         const shine = target.shine || 0;
         for (let ch = 0; ch < 3; ch++) {
@@ -1347,49 +1589,6 @@
         ctx.arc(rX[idx], rY[idx], rR[idx], 0, Math.PI * 2);
         ctx.fill();
       }
-      // Delicate pink tongue dot during paw-licking + faint scent speck near nose while sniffing!
-      if (!inOpeningTug && !reduceMotion) {
-        const tongueRgb = palette.dark ? "rgb(238,164,172)" : "rgb(206,118,128)";
-        const scentRgb = palette.dark ? "rgb(230,203,140)" : "rgb(148,136,112)";
-        for (const [isShiba, lw, sw, dog, walkX, yaw] of [
-          [true, st.shibaLickW, st.shibaSniffW, boxes.shiba, st.shibaWalkX, st.shibaFaceYaw],
-          [false, st.btnLickW, st.btnSniffW, boxes.button, st.btnWalkX, st.btnFaceYaw]
-        ]) {
-          if (lw > 0.25) {
-            const flick = Math.max(0, Math.sin(tScene * 4.8 + (isShiba ? 0 : 1.4))) ** 1.4;
-            if (flick >= 0.15) {
-              const f = isShiba ? 1 : -1;
-              ctx.globalAlpha = clamp(lw * (0.35 + 0.65 * flick), 0, 0.95);
-              ctx.fillStyle = tongueRgb;
-              ctx.beginPath();
-              ctx.arc(
-                dog.x + f * ((isShiba ? 0.39 : 0.41) + 0.03 * flick) * dog.size,
-                dog.y + (-0.46 + 0.05 * flick) * dog.size,
-                clamp(dog.size * 0.014, 1.0, 1.85),
-                0,
-                Math.PI * 2
-              );
-              ctx.fill();
-            }
-          }
-          if (sw > 0.3) {
-            const walkLim = width < 520 ? 0.08 : 1.0;
-            const sniffScale = width < 520 ? 0.82 : 1.0;
-            const sniffOutX = width < 520 ? -(isShiba ? 1 : -1) * 0.12 * dog.size : 0;
-            const noseDir = (isShiba ? 1 : -1) * Math.cos(yaw);
-            const nx = dog.x + walkX * dog.size * walkLim + sniffOutX + noseDir * dog.size * 0.54 * sniffScale;
-            const ny = dog.y - dog.size * 0.08 * sniffScale;
-            ctx.fillStyle = scentRgb;
-            for (let k = 0; k < 2; k++) {
-              const u = fract(tScene * 0.9 + k * 0.5);
-              ctx.globalAlpha = sw * Math.sin(Math.PI * u) * 0.45;
-              ctx.beginPath();
-              ctx.arc(nx + noseDir * (4 + 8 * u), ny - 10 * u + Math.sin(u * 6 + k) * 2, 0.95, 0, Math.PI * 2);
-              ctx.fill();
-            }
-          }
-        }
-      }
       ctx.globalAlpha = 1;
     }
 
@@ -1407,7 +1606,10 @@
     schedule();
   }
 
-  // Hasbro Hungry Hungry Hippo plush rope tug-toy (Ivan pulls hippo left, Button pulls red balls right).
+  // Hasbro Hungry Hungry Hippo plush rope tug-toy:
+  //   LEFT (butt/tail): yellow rope knot + frayed tassel (Ivan bites here)
+  //   CENTER: yellow hippo plush (rope slides straight through its body)
+  //   RIGHT (mouth): TWO red plush balls fixed along the yellow rope (Button bites the outer ball)
   const HIPPO_GRID = [
     "....................yy",
     "................yyy.yy",
@@ -1417,15 +1619,38 @@
     "......yyyyyyyyyyyyyyyywkyyyyyyyyy",
     "...yyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
     "..yyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
-    "yy.yyyyyyyyyyyyyyyyyyyyyyyyyyyyw....rrrrr......rrrr",
-    "yy.yyyyyyyyyyyyyyyyyyyyyyww..w.....rrrrrr.....rrrrrr",
-    "...yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyrrrrrryyyyyrrrrryyyyyy",
-    "...yyyyyyyyyyyyyyyyyyyyyyyyw.wyyyyyyrrrrrryyyyrrrrrrywyyyy",
-    ".yyyyyyyyyyyyyyyyyyyyyyyyyyywww.....rrrrr.....rrrrrr",
-    "ybyyyyyyyyyyyyyyyyyyyybyyyyyyyy......rrr.......rrrr",
+    "...yyyyyyyyyyyyyyyyyyyyyyyyyyyyw",
+    "...yyyyyyyyyyyyyyyyyyyyyyww..w",
+    "...yyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+    "...yyyyyyyyyyyyyyyyyyyyyyyyw.wyy",
+    ".yyyyyyyyyyyyyyyyyyyyyyyyyyywww",
+    "ybyyyyyyyyyyyyyyyyyyyybyyyyyyyy",
     "bbyyyyyyyyyyyyyyyyyyyybb...yy",
     "ybyyyyyyyyyyyyyyyyyyyyby",
     ".yyyyy............yyyyb"
+  ];
+
+  const knotDots = [
+    [-0.5,-1.5,"y"],[0.5,-1.5,"b"],
+    [-1.3,-0.6,"y"],[-0.3,-0.6,"w"],[0.7,-0.6,"y"],[1.4,-0.6,"b"],
+    [-1.5,0.3,"b"],[-0.5,0.3,"y"],[0.5,0.3,"w"],[1.5,0.3,"y"],
+    [-1.1,1.2,"y"],[-0.1,1.2,"b"],[0.9,1.2,"y"],
+    [-0.4,1.9,"y"],[0.4,1.9,"w"]
+  ];
+
+  const tasselStrands = [
+    [-1.8, 1.4, "y"], [-2.5, 2.2, "y"], [-3.1, 2.9, "w"],
+    [-1.3, 2.2, "y"], [-1.9, 3.1, "y"], [-2.3, 3.9, "y"],
+    [-0.6, 2.5, "b"], [-0.9, 3.4, "y"], [-1.2, 4.1, "w"],
+    [-2.2, 0.8, "y"], [-3.0, 1.4, "y"], [-3.7, 1.9, "y"]
+  ];
+
+  const ballOffsets = [
+    [0,-2],[1,-2],[-1,-2],
+    [-2,-1],[-1,-1],[0,-1],[1,-1],[2,-1],
+    [-2.4,0],[-1.4,0],[-0.4,0],[0.4,0],[1.4,0],[2.4,0],
+    [-2,1],[-1,1],[0,1],[1,1],[2,1],
+    [-1,2],[0,2],[1,2]
   ];
 
   function mountDividerThread() {
@@ -1437,68 +1662,18 @@
     if (!tCtx) return;
 
     const H = HIPPO_GRID.length;
-    const W = Math.max(...HIPPO_GRID.map(r => r.length));
     const cells = [];
     for (let gy = 0; gy < H; gy++) {
       const row = HIPPO_GRID[gy];
       for (let gx = 0; gx < row.length; gx++) {
         const ch = row.charAt(gx);
-        if (ch === "y" || ch === "r" || ch === "b" || ch === "w" || ch === "k") {
-          // Keep red balls as distinct sliding objects along the continuous butt-to-mouth-to-tip rope!
-          const uRope = clamp(gx / Math.max(1, W - 1), 0, 1);
-          const isTail = gx <= 4;
-          const isBall = ch === "r";
-          cells.push({
-            gx, gy, ch, uRope, isTail,
-            isBall,
-            ballIdx: isBall ? (gx < 45 ? 0 : 1) : -1,
-            isRope: (gy >= 9 && gy <= 12 && (gx <= 3 || gx >= 29)),
-            isThrough: false,
-            nx: (gx + 0.5 - W * 0.5) / W,
-            ny: (gy + 0.5 - H * 0.5) / H,
-            seed: fract(Math.sin(gx * 12.9898 + gy * 78.233) * 43758.5453)
-          });
-        }
+        if (ch !== ".") cells.push({gx, gy, ch});
       }
     }
 
-    // Continuous straight braided rope threading straight THROUGH the hippo and under the sliding balls!
-    for (let gx = -10; gx <= -1; gx++) {
-      cells.push({
-        gx, gy: 10.5, ch: gx % 2 === 0 ? "y" : "w",
-        uRope: clamp((gx + 10) / (W + 13), 0, 0.16),
-        isTail: false, isBall: false, isRope: true, isThrough: true,
-        nx: (gx + 0.5 - W * 0.5) / W,
-        ny: (10.5 - H * 0.5) / H,
-        seed: fract(Math.sin(gx * 17.3 + 41.7) * 43758.5453)
-      });
-    }
-    // Unbroken braided rope behind the hippo body and behind the sliding red ball slots (gx = 0..W+3).
-    for (let gx = 0; gx <= W + 2; gx++) {
-      const exposedRight = gx >= 30;
-      if (!exposedRight && gx % 2 !== 0) continue;
-      cells.push({
-        gx, gy: 10.5, ch: exposedRight ? (gx % 2 === 0 ? "y" : "w") : (gx % 4 === 0 ? "b" : "w"),
-        uRope: clamp((gx + 10) / (W + 13), 0, 1),
-        isTail: false, isBall: false, isRope: true, isThrough: true,
-        nx: (gx + 0.5 - W * 0.5) / W,
-        ny: (10.5 - H * 0.5) / H,
-        seed: fract(Math.sin(gx * 29.1 + 13.7) * 43758.5453)
-      });
-    }
-    for (let gx = W; gx <= W + 3; gx++) {
-      cells.push({
-        gx, gy: 10.5, ch: gx % 2 === 0 ? "y" : "w",
-        uRope: clamp((gx + 10) / (W + 13), 0.85, 1),
-        isTail: false, isBall: false, isRope: true, isThrough: true,
-        nx: (gx + 0.5 - W * 0.5) / W,
-        ny: (10.5 - H * 0.5) / H,
-        seed: fract(Math.sin(gx * 19.7 + 71.3) * 43758.5453)
-      });
-    }
     const wakeT = {x: 0, y: 0, vy: 0, strength: 0, ts: 0};
-    let tw = 0, th = 0, tdpr = 1, tFrame = 0, tLast = 0, tClock = 0;
-    let pullL = 0, pullLv = 0, pullR = 0, pullRv = 0, shakeY = 0, shakeV = 0, dragSide = 0, dragAmt = 0;
+    let tw = 0, th = 0, tClock = 0;
+    let shakeY = 0, shakeV = 0, drag = 0, dragV = 0;
     let glintL = 0, glintR = 0, glintM = 0;
 
     function resizeThread() {
@@ -1506,7 +1681,7 @@
       if (!r.width || !r.height) return;
       tw = r.width;
       th = r.height;
-      tdpr = canvasScale(tw, th);
+      const tdpr = canvasScale(tw, th);
       const nw = Math.round(tw * tdpr);
       const nh = Math.round(th * tdpr);
       if (tCanvas.width !== nw || tCanvas.height !== nh) {
@@ -1514,42 +1689,22 @@
         tCanvas.height = nh;
       }
       tCtx.setTransform(tdpr, 0, 0, tdpr, 0, 0);
-      drawThread(performance.now());
+      invalidate();
     }
 
     function inject(u, impulse, glintAdd) {
       if (reduced.matches || held) return;
       shakeV = clamp(shakeV + impulse * 0.55, -80, 80);
-      if (u < 0.48) { pullLv -= 24; glintL = Math.min(1, glintL + glintAdd); }
-      else if (u > 0.62) { pullRv += 24; glintR = Math.min(1, glintR + glintAdd); }
-      else { pullLv -= 14; pullRv += 14; glintM = Math.min(1, glintM + glintAdd); }
-      scheduleThread();
+      if (u < 0.48) { dragV -= 28; glintL = Math.min(1, glintL + glintAdd); }
+      else if (u > 0.62) { dragV += 28; glintR = Math.min(1, glintR + glintAdd); }
+      else glintM = Math.min(1, glintM + glintAdd);
+      schedule();
     }
 
     function step(dt) {
       tClock += dt;
-      // Gentle unhurried alternating tug-of-war: Ivan pulls the yellow hippo left, Button pulls the red balls right.
-      let goalL, goalR;
-      if (tug.active) {
-        // Locked directly to Ivan & Button during the opening tug-of-war!
-        goalL = tug.pullL;
-        goalR = tug.pullR;
-      } else {
-        const tugPhase = tClock % 11.0;
-        const autoL = -3.4 * smoothstep(1.2, 1.9, tugPhase) * (1 - smoothstep(2.6, 3.5, tugPhase));
-        const autoR = 4.2 * smoothstep(6.2, 6.9, tugPhase) * (1 - smoothstep(7.6, 8.5, tugPhase));
-        const linkPullL = focusKind === "cv" ? -4.8 * focusAmt : 0;
-        const linkPullR = focusKind === "linkedin" ? 5.2 * focusAmt : 0;
-        goalL = autoL + linkPullL + (dragSide < 0 ? dragAmt : 0);
-        goalR = autoR + linkPullR + (dragSide > 0 ? dragAmt : 0);
-      }
-
-      const kAx = 28, dAx = 7.2;
-      pullLv += ((goalL - pullL) * kAx - dAx * pullLv) * dt;
-      pullL = clamp(pullL + pullLv * dt, -9, 3);
-      pullRv += ((goalR - pullR) * kAx - dAx * pullRv) * dt;
-      pullR = clamp(pullR + pullRv * dt, -3, 10);
-
+      dragV += (-35 * drag - 7.2 * dragV) * dt;
+      drag += dragV * dt;
       shakeV += (-58 * shakeY - 6.8 * shakeV) * dt;
       shakeY = clamp(shakeY + shakeV * dt, -6, 6);
 
@@ -1559,112 +1714,170 @@
       glintM *= decay;
     }
 
-    function drawThread(now) {
-      tFrame = 0;
-      if (!tw || !th || document.hidden) return;
-      const still = reduced.matches || held;
-      const dt = tLast && !still ? clamp((now - tLast) / 1000, 0, 0.05) : 0;
-      tLast = now;
+    // Rope friction drives the rocking motion of the plush.
+    let prevSlideCols = 0;
+    let hippoX = 0, hippoXV = 0;
+    let hippoY = 0, hippoYV = 0;
+    let hippoTilt = 0, hippoTiltV = 0;
+
+    paintThread = function (still, dt, rope, motion) {
+      if (!tw || !th) return;
       wakeT.strength *= Math.exp(-5.5 * dt);
-      const goal = focusX !== null && !reduced.matches ? 1 : 0;
+      const goal = focusKind && !reduced.matches ? 1 : 0;
       focusAmt += (goal - focusAmt) * (reduced.matches ? 1 : 1 - Math.exp(-7 * dt));
       if (!still && dt > 0) step(dt);
       else if (reduced.matches) {
-        pullL = pullR = pullLv = pullRv = shakeY = shakeV = 0;
+        drag = dragV = shakeY = shakeV = 0;
         glintL = glintR = glintM = 0;
       }
 
-      const drawW = Math.min(tw * 0.66, th * 0.74 * (W / H));
-      const drawH = drawW * (H / W);
-      const cx = tw * 0.53;
-      const cy = th * 0.48;
-      const stepPx = drawW / W;
+      const stepPx = rope.step;
+      const midCol = 20;
+      const cx = tw / 2;
+      const cy = th * 0.38;
       const dotR = clamp(stepPx * 0.34, 0.62, 1.38);
-      const tRectNow = threadBand.getBoundingClientRect();
-      // Publish exact rendered rope-end coordinates (including live elastic pull & shake)
-      // so both Ivan's and Button's jaws stay clamped 0px onto the moving rope tips every frame!
-      const tipL = pullL * (1 - 0) + pullR * 0;
-      const tipR = pullL * 0 + pullR * 1;
-      const liveBounce = (shakeY + (tug.active ? tug.shakeY : 0));
-      tug.leftEnd = tRectNow.left + cx + (-10 + 0.5 - W * 0.5) / W * drawW;
-      tug.rightEnd = tRectNow.left + cx + (W + 3.5 - W * 0.5) / W * drawW;
-      tug.ropeY = tRectNow.top + cy + (10.5 - H * 0.5) / H * drawH;
-      tug.actualLeftEnd = tug.leftEnd + tipL;
-      tug.actualRightEnd = tug.rightEnd + tipR;
-      tug.actualRopeY = tug.ropeY + liveBounce * 0.65;
-
-      const hlL = focusKind === "cv" ? focusAmt : 0;
-      const hlM = focusKind === "email" ? focusAmt : 0;
-      const hlR = focusKind === "linkedin" ? focusAmt : 0;
+      const liveBounce = motion ? motion.shake : shakeY;
+      const hlL = !motion && focusKind === "cv" ? focusAmt : 0;
+      const hlM = !motion && focusKind === "email" ? focusAmt : 0;
+      const hlR = !motion && focusKind === "linkedin" ? focusAmt : 0;
       const spY = palette.sprites?.toyYellow || null;
       const spR = palette.sprites?.toyRed || null;
 
-      // Compute sliding ball offset from right end (0) all the way across the rope to left end (1)!
-      // During opening tug it tracks tug.ballSlide; afterward it gently glides once per idle tug cycle.
-      const idleSlide = !tug.active
-        ? smoothstep(1.2, 2.5, tClock % 11.0) * (1 - smoothstep(5.5, 7.2, tClock % 11.0)) * 0.92
+      // Keep both grips outside the plush as the rope slides.
+      const idlePhase = reduced.matches ? 0 : Math.max(0, time - LANDED) % 11;
+      const idleSlideCols = !motion
+        ? (-4.8 * smoothstep(1.2, 2.3, idlePhase) * (1 - smoothstep(3.2, 4.4, idlePhase)) +
+           4.8 * smoothstep(6.0, 7.1, idlePhase) * (1 - smoothstep(8.0, 9.2, idlePhase)))
         : 0;
-      const slideU = tug.active ? tug.ballSlide : clamp(idleSlide + hlL * 0.85 - hlR * 0.15, 0, 1);
-      const slideSpanPx = drawW * 0.78;
+      const slideCols = motion ? motion.slide : clamp(idleSlideCols + drag - hlL * 4 + hlR * 4, -3.6, 3.6);
+      // Rope velocity drives the plush through damped springs.
+      if (!still && dt > 0) {
+        const ropeVel = clamp((slideCols - prevSlideCols) / Math.max(dt, 0.008), -40, 40);
+        prevSlideCols = slideCols;
+        const targetX = slideCols * 0.16;
+        hippoXV += ((ropeVel * 0.52) + (-42 * (hippoX - targetX) - 3.4 * hippoXV)) * dt;
+        hippoX = clamp(hippoX + hippoXV * dt, -3.4, 3.4);
+        const shudder = Math.abs(ropeVel) * 0.52 * Math.sin(tClock * 24.0);
+        hippoYV += (shudder + (-145 * hippoY - 5.0 * hippoYV)) * dt;
+        hippoY = clamp(hippoY + hippoYV * dt, -3.8, 3.8);
+        hippoTiltV += ((ropeVel * 0.18) + (-66 * hippoTilt - 3.8 * hippoTiltV)) * dt;
+        hippoTilt = clamp(hippoTilt + hippoTiltV * dt, -0.15, 0.15);
+      } else if (reduced.matches) {
+        prevSlideCols = hippoX = hippoXV = hippoY = hippoYV = hippoTilt = hippoTiltV = 0;
+      }
+      const hippoShiftX = hippoX * stepPx;
+      const bodyLeftX = cx + (2.4 - midCol) * stepPx + hippoShiftX;
+      const bodyRightX = cx + (30.4 - midCol) * stepPx + hippoShiftX;
+      const ropeYCenter = cy + 2 * stepPx + liveBounce;
+      const knotLeftX = cx + (KNOT + slideCols) * stepPx;
+      const ball1X = cx + (INNER_BALL + slideCols) * stepPx;
+      const ball2X = cx + (OUTER_BALL + slideCols) * stepPx;
 
       tCtx.clearRect(0, 0, tw, th);
-      // Paint static hippo & continuous rope first, then sliding red balls on top so they visibly travel end-to-end!
-      for (const passBalls of [false, true]) {
-        for (let i = 0; i < cells.length; i++) {
-          const c = cells[i];
-          if (c.isBall !== passBalls) continue;
-          const ropePull = pullL * (1 - c.uRope) + pullR * c.uRope;
-          const ballShift = c.isBall
-            ? -slideU * slideSpanPx + (c.ballIdx === 0 ? 0.0 : -0.02 * slideU * slideSpanPx)
-            : 0;
-          const sideShift = c.isBall
-            ? ropePull * 0.85 + ballShift
-            : c.isRope ? ropePull : (pullL * 0.65 + pullR * 0.30);
-          const tailSway = c.isTail && !still
-            ? Math.sin(tClock * 3.4 + c.gy * 0.6) * (0.9 + Math.abs(pullL) * 0.22)
-            : 0;
-          const bounce = (shakeY + (tug.active ? tug.shakeY : 0)) * (c.isBall ? 0.92 : c.isRope ? (0.5 + 0.6 * c.uRope) : 0.42);
-          const lift = -2.2 * (c.uRope > 0.32 ? hlR : c.uRope > 0 ? hlM : hlL);
-          let px = cx + c.nx * drawW + sideShift;
-          let py = cy + c.ny * drawH + bounce + tailSway + lift;
 
-          if (wakeT.strength > 0.04 && !still) {
-            const dx = px - wakeT.x;
-            const dy = py - wakeT.y;
-            const dist = Math.hypot(dx, dy);
-            if (dist < 30 && dist > 0.5) {
-              const push = (1 - dist / 30) * wakeT.strength * 2.4;
-              py += clamp(wakeT.vy * 0.008, -2.5, 2.5) * push;
-            }
+      // Hide the section of braid passing through the plush.
+      const braidSpan = stepPx * 1.15;
+      for (let i = 0; i * braidSpan <= ball2X - knotLeftX; i++) {
+        const x = knotLeftX + i * braidSpan;
+        if (x > bodyLeftX && x < bodyRightX) continue;
+        const u = (x - knotLeftX) / (ball2X - knotLeftX);
+        const stripe = i % 4;
+        const colCh = stripe === 2 ? "w" : stripe === 3 ? "b" : "y";
+        const rgb = palette.toy[colCh];
+        const lift = -2.2 * (u > 0.62 ? hlR : u > 0.34 ? hlM : hlL);
+        tCtx.globalAlpha = 0.92;
+        tCtx.fillStyle = "rgb(" + rgb[0] + "," + rgb[1] + "," + rgb[2] + ")";
+        tCtx.beginPath();
+        tCtx.arc(x, ropeYCenter + lift, dotR * 0.90, 0, Math.PI * 2);
+        tCtx.fill();
+      }
+
+      // All plush dots share the same pivot and rotation.
+      const hCx = cx + (16.4 - midCol) * stepPx + hippoShiftX;
+      const hCy = cy + liveBounce * 0.42 + hippoY - 2.2 * hlM;
+      const cosH = Math.cos(hippoTilt), sinH = Math.sin(hippoTilt);
+      const hl = Math.max(hlM, glintM);
+      for (const c of cells) {
+        const lx = (c.gx + 0.5 - 16.4) * stepPx;
+        const ly = (c.gy + 0.5 - H / 2) * stepPx;
+        const px = hCx + lx * cosH - ly * sinH;
+        let py = hCy + lx * sinH + ly * cosH;
+        if (wakeT.strength > 0.04 && !still) {
+          const dx = px - wakeT.x;
+          const dy = py - wakeT.y;
+          const dist = Math.hypot(dx, dy);
+          if (dist < 30 && dist > 0.5) {
+            py += clamp(wakeT.vy * 0.008, -2.5, 2.5) * (1 - dist / 30) * wakeT.strength * 2.4;
           }
+        }
+        const rgb = palette.toy[c.ch] || palette.toy.y;
+        const r = dotR * (c.ch === "k" ? 1.08 : c.ch === "w" ? 1.04 : 0.98);
+        if (palette.glow > 0 && hl > 0.12 && spY) {
+          const hr = r * 3.8;
+          tCtx.globalAlpha = clamp(hl * 0.22, 0, 0.26);
+          tCtx.drawImage(spY, px - hr, py - hr, hr * 2, hr * 2);
+        }
+        tCtx.globalAlpha = clamp((c.ch === "k" ? 0.96 : c.ch === "w" ? 0.92 : 0.89) + hl * 0.10, 0, 1);
+        tCtx.fillStyle = "rgb(" + rgb[0] + "," + rgb[1] + "," + rgb[2] + ")";
+        tCtx.beginPath();
+        tCtx.arc(px, py, r, 0, Math.PI * 2);
+        tCtx.fill();
+      }
 
-          const rgb = palette.toy[c.ch] || palette.toy.y;
-          const r = dotR * (c.isThrough ? 0.88 : c.ch === "k" ? 1.08 : c.ch === "w" ? 1.04 : c.ch === "r" ? 1.06 : 0.98);
-          const hl = c.isBall ? Math.max(hlR, glintR, slideU > 0.05 && slideU < 0.95 ? 0.35 : 0) : c.uRope > 0 ? Math.max(hlM, glintM) : Math.max(hlL, glintL);
-          const alpha = clamp((c.isThrough ? 0.88 : c.isBall ? 0.96 : c.ch === "k" ? 0.96 : c.ch === "w" ? 0.92 : 0.88) + hl * 0.12, 0, 1);
+      // Ivan grips the yellow knot at the tasseled end.
+      const kCy = ropeYCenter - 2.2 * hlL;
+      const kHl = Math.max(hlL, glintL);
+      if (palette.glow > 0 && kHl > 0.12 && spY) {
+        const hr = dotR * 11;
+        tCtx.globalAlpha = clamp(kHl * 0.22, 0, 0.26);
+        tCtx.drawImage(spY, knotLeftX - hr, kCy - hr, hr * 2, hr * 2);
+      }
+      tCtx.globalAlpha = clamp(0.95 + kHl * 0.05, 0, 1);
+      for (const [ox, oy, ch] of knotDots) {
+        const rgb = palette.toy[ch];
+        tCtx.fillStyle = "rgb(" + rgb[0] + "," + rgb[1] + "," + rgb[2] + ")";
+        tCtx.beginPath();
+        tCtx.arc(knotLeftX + ox * stepPx * 0.90, kCy + oy * stepPx * 0.90, dotR * 1.00, 0, Math.PI * 2);
+        tCtx.fill();
+      }
+      // Subtle frayed tassel strands hanging left/down from the yellow rope knot
+      const tasselSway = !reduced.matches ? Math.sin(tClock * 3.8) * (0.45 + Math.abs(slideCols) * 0.12) : 0;
+      tCtx.globalAlpha = 0.88;
+      for (const [ox, oy, ch] of tasselStrands) {
+        const rgb = palette.toy[ch];
+        const droop = Math.max(0, oy - 1.0) * 0.35;
+        tCtx.fillStyle = "rgb(" + rgb[0] + "," + rgb[1] + "," + rgb[2] + ")";
+        tCtx.beginPath();
+        tCtx.arc(knotLeftX + (ox + tasselSway * droop) * stepPx * 0.92, kCy + oy * stepPx * 0.92, dotR * 0.82, 0, Math.PI * 2);
+        tCtx.fill();
+      }
 
-          if (palette.glow > 0 && hl > 0.12) {
-            const sp = c.isBall ? spR : spY;
-            if (sp) {
-              const hr = r * 3.8;
-              tCtx.globalAlpha = clamp(hl * 0.24, 0, 0.28);
-              tCtx.drawImage(sp, px - hr, py - hr, hr * 2, hr * 2);
-            }
-          }
-          tCtx.globalAlpha = alpha;
+      // Both balls stay fixed to the rope. Button grips the outer one.
+      const ballSpecs = [
+        {bCx: ball1X, hl: Math.max(hlR * 0.7, glintM * 0.6), lift: -2.2 * hlR},
+        {bCx: ball2X, hl: Math.max(hlR, glintR), lift: -2.2 * hlR}
+      ];
+      const ballRgb = palette.toy.r;
+      const seamRgb = [Math.max(0, ballRgb[0] - 42), Math.max(0, ballRgb[1] - 28), Math.max(0, ballRgb[2] - 24)];
+      for (const b of ballSpecs) {
+        const bCy = ropeYCenter + b.lift;
+        if (palette.glow > 0 && b.hl > 0.12 && spR) {
+          const hr = dotR * 12;
+          tCtx.globalAlpha = clamp(b.hl * 0.22, 0, 0.26);
+          tCtx.drawImage(spR, b.bCx - hr, bCy - hr, hr * 2, hr * 2);
+        }
+        tCtx.globalAlpha = clamp(0.96 + b.hl * 0.04, 0, 1);
+        for (const [ox, oy] of ballOffsets) {
+          // Subtle recessed stitched seam down the middle of each plush red ball
+          const rgb = (Math.abs(ox) <= 0.5 && Math.abs(oy) >= 1) ? seamRgb : ballRgb;
           tCtx.fillStyle = "rgb(" + rgb[0] + "," + rgb[1] + "," + rgb[2] + ")";
           tCtx.beginPath();
-          tCtx.arc(px, py, r, 0, Math.PI * 2);
+          tCtx.arc(b.bCx + ox * stepPx * 0.94, bCy + oy * stepPx * 0.94, dotR * 1.04, 0, Math.PI * 2);
           tCtx.fill();
         }
       }
       tCtx.globalAlpha = 1;
-      if (!still) tFrame = requestAnimationFrame(drawThread);
-    }
-
-    function scheduleThread() {
-      if (!tFrame && !document.hidden) tFrame = requestAnimationFrame(drawThread);
-    }
+    };
 
     if (linksWrap) {
       const gaze = {cv: -0.9, email: 0, linkedin: 0.9};
@@ -1676,13 +1889,12 @@
         const el = linksWrap.querySelector(sel);
         if (!el) continue;
         const set = () => {
-          focusX = gaze[kind] * 0.82;
           focusKind = kind;
           lookGoal = gaze[kind];
-          scheduleThread();
+          schedule();
         };
         const clear = () => {
-          if (focusKind === kind) { focusX = null; focusKind = ""; lookGoal = 0; scheduleThread(); }
+          if (focusKind === kind) { focusKind = ""; lookGoal = 0; schedule(); }
         };
         el.addEventListener("pointerenter", e => { if (e.pointerType !== "touch" && !reduced.matches) set(); });
         el.addEventListener("pointerleave", clear);
@@ -1700,25 +1912,20 @@
       wakeT.vy = clamp((e.movementY || 0) / dtM, -700, 700);
       wakeT.strength = 1;
       wakeT.ts = e.timeStamp;
-      scheduleThread();
+      schedule();
     });
     threadBand.addEventListener("pointerdown", e => {
       if (held || reduced.matches) return;
       const r = threadBand.getBoundingClientRect();
       if (r.width > 0) {
         const u = (e.clientX - r.left) / r.width;
-        dragSide = u < 0.48 ? -1 : u > 0.62 ? 1 : 0;
-        dragAmt = dragSide * 6.5;
         inject(u, 42, 0.85);
-        setTimeout(() => { dragSide = 0; dragAmt = 0; }, 220);
       }
     });
     if (window.ResizeObserver) new ResizeObserver(resizeThread).observe(threadBand);
-    theme.addEventListener("change", () => { palette = readPalette(); recolor = true; tLast = 0; scheduleThread(); schedule(); });
-    reduced.addEventListener("change", () => { tLast = 0; scheduleThread(); snap = true; schedule(); });
-    if (button) button.addEventListener("click", () => { tLast = 0; scheduleThread(); });
+    theme.addEventListener("change", () => { palette = readPalette(); recolor = true; schedule(); });
+    reduced.addEventListener("change", () => { last = 0; snap = true; schedule(); });
     resizeThread();
-    if (!PLAY_TUG || reduced.matches || scrollY > 12) setTimeout(() => inject(0.55, 18, 0.45), 650);
   }
 
   if (button) {

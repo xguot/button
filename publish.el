@@ -37,9 +37,9 @@
 (defconst site-org-dir (expand-file-name "org/" site-root))
 (defconst site-public-dir (expand-file-name "public/" site-root))
 (defconst site-url "https://xguot.github.io/button")
-(defconst site-title "Ruoyu (Lucy) Wu")
+(defconst site-title "Ruoyu Wu")
 (defconst site-default-description
-  "Ruoyu (Lucy) Wu — public policy and leadership at the University of Virginia, focused on health policy, economics, and federal oversight.")
+  "Ruoyu Wu — public policy and leadership at the University of Virginia, focused on health policy, economics, and federal oversight.")
 
 (defun site-esc (s)
   (xml-escape-string (or s "")))
