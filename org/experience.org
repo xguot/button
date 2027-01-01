@@ -1,6 +1,6 @@
 #+title: Experience
 #+setupfile: setup.org
-#+description: Research, teaching, and leadership experience of Ruoyu (Lucy) Wu.
+#+description: Research, teaching, and leadership experience of Ruoyu Wu.
 
 * Teaching & Research
   :PROPERTIES:

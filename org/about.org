@@ -1,6 +1,6 @@
 #+title: About
 #+setupfile: setup.org
-#+description: About Ruoyu (Lucy) Wu, Ivan (Shiba Inu), and Button (Shetland Sheepdog).
+#+description: Ruoyu Wu — public policy at the University of Virginia, with Ivan and Button.
 
 #+begin_export html
 <div class="about-intro">

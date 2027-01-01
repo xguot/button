@@ -1,6 +1,6 @@
 #+title: Curriculum Vitae
 #+setupfile: setup.org
-#+description: Curriculum Vitae of Ruoyu (Lucy) Wu — Public Policy and Leadership at the University of Virginia.
+#+description: Curriculum Vitae of Ruoyu Wu — Public Policy and Leadership at the University of Virginia.
 
 #+begin_export html
 <p>

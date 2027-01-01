@@ -1,6 +1,6 @@
 #+title: Internships
 #+setupfile: setup.org
-#+description: Ruoyu (Lucy) Wu’s internships in health policy and research.
+#+description: Health policy and research internships of Ruoyu Wu.
 
 * Cato Institute — Health Policy Studies
   :PROPERTIES:

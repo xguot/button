@@ -37,10 +37,9 @@
 (defconst site-org-dir (expand-file-name "org/" site-root))
 (defconst site-public-dir (expand-file-name "public/" site-root))
 (defconst site-url "https://ibutton.site")
-(defconst site-title "Ruoyu (Lucy) Wu")
-(defconst site-display-name "Ruoyu Wu")
+(defconst site-title "Ruoyu Wu")
 (defconst site-default-description
-  "Ruoyu (Lucy) Wu — public policy and leadership at the University of Virginia, focused on health policy, economics, and federal oversight.")
+  "Ruoyu Wu — public policy at the University of Virginia, health policy, and federal oversight.")
 
 (defun site-esc (s)
   (xml-escape-string (or s "")))
@@ -100,7 +99,7 @@
      "<a class=\"skip-link\" href=\"#content\">Skip to content</a>\n"
      "<nav id=\"main\" aria-label=\"Primary\">\n"
      (format "  <a class=\"logo-link\" href=\"%s/index.html\" aria-label=\"%s, home\"%s><span class=\"logo\"><img src=\"%s/favicon.svg\" alt=\"\" />%s</span></a>\n"
-             root (site-esc site-display-name) (if (string= active "home") " aria-current=\"page\"" "") root (site-esc site-display-name))
+             root (site-esc site-title) (if (string= active "home") " aria-current=\"page\"" "") root (site-esc site-title))
      "  <div id=\"site-links\">\n"
      (mapconcat (lambda (it)
                   (cl-destructuring-bind (k label href title) it
@@ -114,7 +113,7 @@
 (defun site-build-postamble-html (root)
   (concat
    "<div class=\"footer-row\">\n"
-   (format "<p class=\"author\">© 2027 %s</p>\n" (site-esc site-display-name))
+   (format "<p class=\"author\">© 2027 %s</p>\n" (site-esc site-title))
    "<nav class=\"footer-links\" aria-label=\"Contact\">"
    "<a href=\"mailto:llucywuu@gmail.com\">Email</a>"
    "<a href=\"https://www.linkedin.com/in/lucyruoyuwu/\">LinkedIn</a>"

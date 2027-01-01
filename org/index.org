@@ -1,6 +1,6 @@
-#+title: Ruoyu (Lucy) Wu · Health Policy & Research
+#+title: Ruoyu Wu · Health Policy
 #+setupfile: setup.org
-#+description: Ruoyu (Lucy) Wu — public policy and leadership at the University of Virginia, focused on health policy, economics, and federal oversight.
+#+description: Ruoyu Wu — public policy at the University of Virginia, health policy, and federal oversight.
 
 #+begin_export html
 <canvas class="living-dogs" aria-hidden="true"></canvas>
