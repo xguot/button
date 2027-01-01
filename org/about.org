@@ -22,14 +22,6 @@ I’m Ruoyu (Lucy) Wu, a Public Policy and Leadership student at the University 
     <a href="./dogs-pose.jpg"><img src="./dogs-pose.jpg" alt="Button peeking behind Ivan on the stairs" width="960" height="1280" loading="lazy" /></a>
     <figcaption>Classic duo pose</figcaption>
   </figure>
-  <figure>
-    <a href="./shiba-smile.jpg"><img src="./shiba-smile.jpg" alt="Ivan grinning on the stairs" width="960" height="1280" loading="lazy" /></a>
-    <figcaption>Ivan, smiling by the stairs</figcaption>
-  </figure>
-  <figure>
-    <a href="./button-smile.jpg"><img src="./button-smile.jpg" alt="Button smiling against a green slide" width="960" height="1280" loading="lazy" /></a>
-    <figcaption>Button, playground smile</figcaption>
-  </figure>
 </div>
 #+end_export
 

@@ -1,16 +1,19 @@
-/* Quiet masthead with dual dog portraits, subtle wash, and living two-dog dot-matrix canvas. */
+/* Quiet masthead with portrait, warm linen & slate wash, and living two-dog meadow canvas. */
 body {
   background-image:
-    radial-gradient(620px 250px at 38% 18.5rem, rgba(196, 135, 88, 0.11), rgba(168, 95, 48, 0.03) 56%, transparent 82%),
-    radial-gradient(620px 250px at 62% 18.5rem, rgba(119, 170, 153, 0.12), rgba(85, 106, 120, 0.04) 56%, transparent 82%);
+    radial-gradient(620px 250px at 36% 17.5rem, rgba(208, 134, 78, 0.11), rgba(168, 94, 46, 0.035) 56%, transparent 82%),
+    radial-gradient(620px 250px at 64% 17.5rem, rgba(110, 146, 170, 0.12), rgba(85, 111, 130, 0.035) 56%, transparent 82%),
+    radial-gradient(1080px 360px at 50% 21rem, rgba(125, 155, 132, 0.065), transparent 78%);
   background-repeat: no-repeat;
 }
 
 @media (prefers-color-scheme: dark) {
   body {
     background-image:
-      radial-gradient(600px 260px at 38% 21rem, rgba(207, 137, 86, 0.08), transparent 72%),
-      radial-gradient(640px 260px at 62% 21rem, rgba(137, 160, 174, 0.09), transparent 74%),
+      radial-gradient(ellipse 58% 24rem at 50% 0%, rgba(149, 177, 196, 0.06) 0%, rgba(216, 151, 99, 0.025) 50%, transparent 78%),
+      radial-gradient(580px 250px at 37% 20rem, rgba(216, 151, 99, 0.08), transparent 72%),
+      radial-gradient(600px 250px at 63% 20rem, rgba(149, 177, 196, 0.085), transparent 74%),
+      radial-gradient(960px 320px at 50% 23rem, rgba(125, 155, 132, 0.045), transparent 76%),
       var(--water-gradient);
     background-repeat: no-repeat;
   }
@@ -30,7 +33,7 @@ nav#main {
 .hero-roost {
   position: relative;
   width: fit-content;
-  margin: 0 auto 2.15rem;
+  margin: 0 auto 2.55rem;
 }
 
 .hero-duo {
@@ -41,20 +44,25 @@ nav#main {
 
 .hero-portrait {
   display: block;
+  position: relative;
+  z-index: 5;
   width: 9rem;
   height: 9rem;
   object-fit: cover;
   border-radius: 50%;
   background: #fff;
-  box-shadow: 0 0 0 1px var(--border-subtle), 0 0 0 5px var(--background);
+  box-shadow:
+    0 0 0 1px var(--border-subtle),
+    0 0 0 6px color-mix(in srgb, var(--background) 92%, var(--shiba-cream));
 }
 
 @media (prefers-color-scheme: dark) {
   .hero-portrait {
     box-shadow:
       0 0 0 1px var(--border-accent),
-      0 0 0 5px var(--background),
-      0 0 28px rgba(137, 160, 174, 0.10);
+      0 0 0 6px color-mix(in srgb, var(--background) 88%, #342f29),
+      0 0 32px rgba(216, 151, 99, 0.09),
+      0 0 46px rgba(149, 177, 196, 0.07);
   }
 }
 
@@ -68,7 +76,7 @@ nav#main {
 #content .home-intro p {
   max-width: 34rem;
   margin: 0.95rem auto;
-  line-height: 1.78;
+  line-height: 1.8;
 }
 
 #content .home-intro .subtitle {
@@ -80,13 +88,13 @@ nav#main {
 #content .home-links-wrap {
   position: relative;
   width: min(100%, 42rem);
-  margin: 0.2rem auto 0;
+  margin: 0.25rem auto 0;
 }
 
 .home-thread {
   position: relative;
   width: min(88vw, 97%);
-  height: 2.6rem;
+  height: 2.75rem;
   margin: 0.1rem auto 0.2rem;
   pointer-events: auto;
   touch-action: pan-y;
@@ -120,7 +128,7 @@ nav#main {
   padding: 0.2rem 0.25rem;
   color: var(--heading);
   text-decoration: none;
-  transition: color 0.18s ease, transform 0.18s ease;
+  transition: color 0.18s ease, transform 0.18s ease, text-decoration-color 0.18s ease;
 }
 
 .home-intro h1 sup {
@@ -139,8 +147,8 @@ nav#main {
   text-decoration: none;
 }
 
-.home-links a.home-link--cv { --home-icon-color: var(--shiba-coat); }
-.home-links a.home-link--intern { --home-icon-color: var(--link); }
+.home-links a.home-link--cv     { --home-icon-color: var(--shiba-coat); }
+.home-links a.home-link--intern { --home-icon-color: var(--meadow-mid); }
 .home-links a.home-link--email  { --home-icon-color: var(--button-merle); }
 
 .home-links a.home-link svg {
@@ -151,15 +159,22 @@ nav#main {
   stroke-linecap: round;
   stroke-linejoin: round;
   opacity: 0.9;
+  transition: transform 0.18s ease, stroke 0.18s ease, opacity 0.18s ease;
 }
 
 #content .home-links a.home-link:hover,
 #content .home-links a.home-link:focus-visible {
   color: var(--home-icon-color);
   text-decoration: underline;
+  text-decoration-color: color-mix(in srgb, var(--home-icon-color) 62%, transparent);
   text-underline-offset: 0.28em;
   transform: translateY(-1px);
   filter: none;
+}
+
+#content .home-links a.home-link:hover svg {
+  opacity: 1;
+  transform: scale(1.06);
 }
 
 .home-intro + .outline-2 {
@@ -268,7 +283,7 @@ nav#main {
   }
 
   .hero-roost {
-    margin-bottom: 1.9rem;
+    margin-bottom: 2.2rem;
   }
 
   .home-intro {
@@ -287,7 +302,7 @@ nav#main {
 
   .home-thread {
     width: min(90vw, 97%);
-    height: 2.3rem;
+    height: 2.4rem;
   }
 
   nav#main { padding-right: 0; }

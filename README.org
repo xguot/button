@@ -1,7 +1,7 @@
 #+title: button
 #+options: toc:nil num:nil
 
-Personal site for Ruoyu (Lucy) Wu, covering health policy internships and experience, with Button (20 lb Sheltie) and a 40 lb Shiba Inu as site mascots.
+Personal site for Ruoyu (Lucy) Wu, covering health policy internships and experience, with Button (20 lb Sheltie) and Ivan (40 lb Shiba Inu) as site mascots.
 
 Requires Emacs 28+, =htmlize=, and Make (=python3= to preview, =pdflatex= for the CV).
 

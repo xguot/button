@@ -85,7 +85,7 @@
 </div>
 #+end_export
 
-[[file:about.org][More photos & about →]]
+[[file:about.org][Together photos & about →]]
 
 #+begin_export html
 <aside class="name-note" id="lucy-note" role="doc-footnote">

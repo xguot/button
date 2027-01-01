@@ -157,8 +157,8 @@
      (delq nil
            (list
             "<meta name=\"color-scheme\" content=\"light dark\" />"
-            "<meta name=\"theme-color\" content=\"#c48758\" media=\"(prefers-color-scheme: light)\" />"
-            "<meta name=\"theme-color\" content=\"#141616\" media=\"(prefers-color-scheme: dark)\" />"
+            "<meta name=\"theme-color\" content=\"#3f596a\" media=\"(prefers-color-scheme: light)\" />"
+            "<meta name=\"theme-color\" content=\"#141413\" media=\"(prefers-color-scheme: dark)\" />"
             (format "<link rel=\"canonical\" href=\"%s\" />" (site-esc canonical))
             (format "<meta property=\"og:title\" content=\"%s\" />" (site-esc full-title))
             "<meta property=\"og:type\" content=\"website\" />"
