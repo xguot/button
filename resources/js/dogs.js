@@ -157,7 +157,101 @@
   ];
   const BUTTON_BOW_GRID_MOUTH = [-0.5906, -0.3313];
 
-  const CYCLE_DURATION = 34;
+  const IVAN_LAY_GRID = [
+    ".................######",
+    ".............##############",
+    "........#...################",
+    "....ddd###.#####################...d",
+    "...dddd#########################...d",
+    "...###########################oo###d",
+    "...################################dd",
+    "...###############################tt##",
+    "...oooooooo########################t##",
+    "...ooooooooo######################nnn##",
+    "...ooooooooo##############oooooooo#nnn##",
+    ".....ooooooo#############ooooooooooo######",
+    "......##ooo##############oooooooooooooooonn",
+    ".......########oooooo#ooooooooooooo#ooooonn",
+    ".........#####ooooooo#ooooooooooooo#ooooo",
+    "................ooo....ooooooooooo",
+    ""
+  ];
+
+  const BUTTON_LAY_GRID = [
+    "....................###########",
+    "...............oooo##############",
+    ".............oooooooo##############",
+    "............oooooooooodd############......ooo",
+    "...........oooooooooooddd###########.....oooo",
+    "..........#oooooooooooddd#############...ooooo",
+    ".........##ooooooooooo#####dddd########.oooooo",
+    "........#ttooooooooooo####ddddd#dddd#########",
+    ".......##ttooooooooooo#####ddd##dddd#########",
+    ".......#nn#####oooooooooo####################",
+    ".......#nnnttttoooooooooodd##################",
+    "......ooo#tttttoooooooooodd##################",
+    "....ooooo#tttt#ooooooooo####################",
+    "..nnooooo####..ooooooooooooooooo#########",
+    "..nnooooo##....ooooooooooooooooo######",
+    "...oo..........oooooooooo..ooo..###",
+    ""
+  ];
+
+  const IVAN_SNIFF_GRID = [
+    ".......d#ooo",
+    "......dd#oooo",
+    ".....ddd#oooo",
+    ".....ddd#.oo",
+    ".....ddd#",
+    ".....ddd#",
+    ".....ddd###",
+    "......dd####",
+    ".......d######...#####",
+    ".......d##################",
+    "........######################",
+    ".........#######################.#",
+    "........##########################...d",
+    ".........##########################..d",
+    ".........#####dd##################o##d",
+    "..........####dd############ooo###o##dd",
+    "..........###ddd############ooo#####tt#",
+    "..........###ddd........####od#######n#",
+    "..........###ddd........####dd#######n##",
+    "..........###ddd........###ddd.#oooo####",
+    ".........####dd.........###.dd..ooooo####",
+    ".........####dd.........###.ddd...ooo#ooooo",
+    ".........####dd.........###.ddd........oooon",
+    ".........####dd.........###.ddd.........oonn",
+    ".........####dd........####.ddd...........o",
+    ".........#oooooo.......#oooodoooo",
+    ".........#oooooo........oooo.dd",
+    ""
+  ];
+
+  const BUTTON_SNIFF_GRID = [
+    "......................######..####",
+    "...................################......ooo",
+    "...............oooo#########d########...ooooo",
+    ".............oooooo###d####ddd##########ooooo",
+    ".......d...d.oooooo#dddd###ddd##########ooooo",
+    ".......##.##ooooooo#dddd################oooo",
+    ".......##.##ooooooo###d########dd#######ooo",
+    ".......#####ooooooo##########dddd#######o",
+    ".......#t####oooooo##########ddd###..###o",
+    "......#######oooooo#########.ddd###",
+    "......#ne#####ooooo##........ddd###",
+    ".....oo#ttt####doo###........ddd###",
+    "....oootttt###.######........######",
+    "..ooooo#tt#....oooooo.........######",
+    "onoooo.........oo.ooo.........######",
+    "nnoo..........ooo.oooo........######",
+    "..............ooo.oooo........######",
+    ".............ooooooooo.......oooooo#",
+    "...............o.ooooo.......oooooo#",
+    ""
+  ];
+
+  const CYCLE_DURATION = 44;
   const ARC_DOTS = 72;
   const MOTE_DOTS = 12;
 
@@ -475,6 +569,30 @@
   }
   attachBowTargets(shibaCells, IVAN_BOW_GRID, "shiba", true, IVAN_BOW_GRID_MOUTH);
   attachBowTargets(buttonCells, BUTTON_BOW_GRID, "button", false, BUTTON_BOW_GRID_MOUTH);
+
+  // Attach dedicated lay (39.jpg curled loaf) and sniff/wander poses scaled to each dog's true sitting size.
+  function attachPose(sitCells, poseRows, kind, facesRight, refH, propName) {
+    const raw = parseDogGrid(poseRows, kind, facesRight);
+    const scale = poseRows.length / refH;
+    const poseCells = raw.map(c => ({...c, nx: c.nx * scale, ny: c.ny * scale}));
+    const key = c => (facesRight ? c.nx : -c.nx) * 1.35 - c.ny * 0.65;
+    const sitOrder = sitCells.map((_, i) => i).sort((a, b) => key(sitCells[a]) - key(sitCells[b]));
+    const sorted = [...poseCells].sort((a, b) => key(a) - key(b));
+    for (let k = 0; k < sitOrder.length; k++) {
+      const sc = sitCells[sitOrder[k]];
+      if (k < sorted.length) {
+        sc[propName] = sorted[k];
+        sc[propName + "Primary"] = true;
+      } else {
+        sc[propName] = sorted[Math.floor(k * sorted.length / sitOrder.length)];
+        sc[propName + "Primary"] = false;
+      }
+    }
+  }
+  attachPose(shibaCells, IVAN_LAY_GRID, "shiba", true, SHIBA_GRID.length, "lay");
+  attachPose(buttonCells, BUTTON_LAY_GRID, "button", false, BUTTON_GRID.length, "lay");
+  attachPose(shibaCells, IVAN_SNIFF_GRID, "shiba", true, SHIBA_GRID.length, "sniff");
+  attachPose(buttonCells, BUTTON_SNIFF_GRID, "button", false, BUTTON_GRID.length * 0.78, "sniff");
   const items = [];
   for (const c of shibaCells) items.push(c);
   for (const c of buttonCells) items.push(c);
@@ -716,10 +834,38 @@
     const shibaTrack = puffTrack * (-0.07 + 0.14 * smoothstep(0.15, 0.72, puffU));
     const buttonTrack = puffTrack * (-0.11 + 0.16 * smoothstep(0.35, 0.85, puffU));
 
+    // Staggered looping behaviors (smoothly blended weights in 0..1):
+    // Ivan:   0-8 sit -> 8-16 wander/sniff -> 16-24 lick paw -> 24-36 lay down -> 36-44 sit
+    const shibaSniffW = smoothstep(7.6, 8.8, tc) * (1 - smoothstep(15.2, 16.4, tc));
+    const shibaLickW  = smoothstep(16.2, 17.1, tc) * (1 - smoothstep(22.6, 23.5, tc));
+    const shibaLayW   = smoothstep(23.8, 25.0, tc) * (1 - smoothstep(35.0, 36.2, tc));
+    const shibaWalkU = clamp((tc - 8.2) / 7.6, 0, 1);
+    const shibaWalkX = -Math.sin(Math.PI * shibaWalkU) * 0.18;
+    const shibaTurnOut = 1 - smoothstep(0.47, 0.53, shibaWalkU);
+    const shibaFaceYaw = shibaSniffW > 0.01 ? Math.PI * shibaTurnOut : 0;
+
+    // Button: 0-10 sit -> 10-21 lay down (39.jpg) -> 21-29 lick paw -> 29-39 wander/sniff -> 39-44 sit
+    const btnLayW   = smoothstep(9.8, 11.0, tc) * (1 - smoothstep(20.0, 21.2, tc));
+    const btnLickW  = smoothstep(21.4, 22.3, tc) * (1 - smoothstep(27.8, 28.7, tc));
+    const btnSniffW = smoothstep(29.0, 30.2, tc) * (1 - smoothstep(38.0, 39.2, tc));
+    const btnWalkU = clamp((tc - 29.6) / 9.0, 0, 1);
+    const btnWalkX = Math.sin(Math.PI * btnWalkU) * 0.18;
+    const btnTurnOut = 1 - smoothstep(0.47, 0.53, btnWalkU);
+    const btnFaceYaw = btnSniffW > 0.01 ? Math.PI * btnTurnOut : 0;
+
+    const btnPillowSquish = buttonBow * (1 - btnLayW - btnSniffW) + 0.10 * btnLayW;
+    const shibaMatSquish = 0.08 * shibaLayW;
+
     return {
       tc, breeze, gust,
-      shibaGlanceUp, shibaBob, shibaPerk, shibaTrack,
-      buttonBow, buttonRecoil, buttonPerk, buttonWagBoost, buttonTrack,
+      shibaGlanceUp: shibaGlanceUp * (1 - Math.max(shibaSniffW, shibaLickW, shibaLayW)),
+      shibaBob: shibaBob * (1 - Math.max(shibaSniffW, shibaLickW, shibaLayW)),
+      shibaPerk, shibaTrack: shibaTrack * (1 - Math.max(shibaSniffW, shibaLickW, shibaLayW)),
+      buttonBow: buttonBow * (1 - Math.max(btnSniffW, btnLickW, btnLayW)),
+      buttonRecoil: buttonRecoil * (1 - Math.max(btnSniffW, btnLickW, btnLayW)),
+      buttonPerk, buttonWagBoost, buttonTrack: buttonTrack * (1 - Math.max(btnSniffW, btnLickW, btnLayW)),
+      shibaSniffW, shibaLickW, shibaLayW, shibaWalkX, shibaFaceYaw, shibaMatSquish,
+      btnSniffW, btnLickW, btnLayW, btnWalkX, btnFaceYaw, btnPillowSquish,
       puffU, puffActive
     };
   }
@@ -750,7 +896,7 @@
     if (c.kind === "cushion") {
       const isShiba = c.dog === "shiba";
       const dog = isShiba ? boxes.shiba : boxes.button;
-      const squish = isShiba ? 0 : (st.buttonBow * 1.45 - st.buttonRecoil * 0.35);
+      const squish = isShiba ? st.shibaMatSquish : (st.btnPillowSquish * 1.35 - st.buttonRecoil * 0.35);
       const yScale = 1 - clamp(squish, -0.18, 0.24);
       const xSpread = 1 + clamp(squish, -0.10, 0.14) * 0.22;
       const px = dog.x + c.ox * dog.size * xSpread;
@@ -849,10 +995,14 @@
 
     const earPerk = (isShiba ? 0.022 * st.shibaPerk : 0.020 * st.buttonPerk) * c.ear;
     const idleTilt = 0.032 * Math.sin(t * 0.72 + (isShiba ? 0 : 2.1)) * Math.max(0, Math.sin(t * 0.34)) ** 5;
+    const lickW = isShiba ? st.shibaLickW : st.btnLickW;
+    const lickBeat = lickW > 0.01 ? Math.max(0, Math.sin(t * 4.8 + (isShiba ? 0 : 1.4))) ** 1.4 : 0;
+    const lickTilt = facing * lickW * (0.28 + 0.14 * lickBeat);
     const tilt = (
       idleTilt +
       look * 0.12 +
-      (isShiba ? st.shibaGlanceUp + st.shibaTrack : st.buttonTrack + st.buttonBow * 1.6)
+      (isShiba ? st.shibaGlanceUp + st.shibaTrack : st.buttonTrack + st.buttonBow * 1.6) +
+      lickTilt
     ) * c.head;
 
     const bowShift = isShiba ? 0 : st.buttonBow * c.chestBow;
@@ -874,12 +1024,83 @@
     const depthSize = 0.90 + 0.16 * c.depth + 0.14 * sheenWave;
     const accentR = c.ch === "e" ? 1.24 : c.ch === "o" ? 1.02 : c.ch === "n" ? 1.10 : c.ch === "d" ? 0.92 : 1.0;
 
-    out.x = dog.x + rx * dog.size;
-    out.y = dog.y + ry * dog.size + (isShiba ? 0 : st.buttonRecoil * 2.2);
-    out.z = (c.depth * 0.18 + (c.ch === "o" ? 0.04 : 0) + (isShiba ? 0.02 : 0.01));
-    out.r = baseR * depthSize * accentR;
-    out.alpha = (c.ch === "d" ? 0.86 : 0.94) * (0.90 + 0.10 * c.depth);
-    out.rgb = rgb;
+    // --- Gentle paw-licking lift: outer front paw arcs cleanly up to meet the nodded muzzle ---
+    let lickOffsetX = 0, lickOffsetY = 0;
+    if (lickW > 0.01) {
+      const isOuterFrontPaw = (c.ch === "o") && (c.ny > -0.14) && (isShiba ? (c.nx > 0.09 && c.nx < 0.25) : c.nx < -0.21);
+      if (isOuterFrontPaw) {
+        lickOffsetX += facing * lickW * (isShiba ? 0.14 : 0.10);
+        lickOffsetY -= lickW * (0.31 + 0.05 * lickBeat);
+      }
+    }
+
+    let finalX = dog.x + (rx + lickOffsetX) * dog.size;
+    let finalY = dog.y + (ry + lickOffsetY) * dog.size + (isShiba ? 0 : st.buttonRecoil * 2.2);
+    let finalZ = c.depth * 0.18 + (c.ch === "o" ? 0.04 : 0) + (isShiba ? 0.02 : 0.01);
+    let finalR = baseR * depthSize * accentR;
+    let finalAlpha = (c.ch === "d" ? 0.86 : 0.94) * (0.90 + 0.10 * c.depth);
+    let finalRgb = rgb;
+
+    // --- Smoothly blend into LAYING DOWN (39.jpg curled sleepy loaf) ---
+    const layW = isShiba ? st.shibaLayW : st.btnLayW;
+    if (layW > 0.004 && c.lay) {
+      const lc = c.lay;
+      const sleepBreath = 0.018 * Math.sin(t * 1.15 + (isShiba ? 0 : 1.5)) * smoothstep(-0.08, -0.34, lc.ny);
+      const lx = dog.x + lc.nx * dog.size;
+      const ly = dog.y + (lc.ny - sleepBreath + 0.015) * dog.size;
+      const lRgb = pal[lc.ch] || pal["#"];
+      const lAlpha = c.layPrimary ? (lc.ch === "d" ? 0.88 : 0.95) : 0;
+      const lR = baseR * (lc.ch === "n" ? 1.06 : lc.ch === "o" ? 1.04 : 0.98);
+      finalX += (lx - finalX) * layW;
+      finalY += (ly - finalY) * layW;
+      finalZ += (lc.depth * 0.18 - finalZ) * layW;
+      finalR += (lR - finalR) * layW;
+      finalAlpha += (lAlpha - finalAlpha) * layW;
+      finalRgb = [
+        finalRgb[0] + (lRgb[0] - finalRgb[0]) * layW,
+        finalRgb[1] + (lRgb[1] - finalRgb[1]) * layW,
+        finalRgb[2] + (lRgb[2] - finalRgb[2]) * layW
+      ];
+    }
+
+    // --- Smoothly blend into WANDER / SNIFF AROUND (walking quadruped with nose low & coherent turn) ---
+    const sniffW = isShiba ? st.shibaSniffW : st.btnSniffW;
+    if (sniffW > 0.004 && c.sniff) {
+      const sc = c.sniff;
+      const yaw = isShiba ? st.shibaFaceYaw : st.btnFaceYaw;
+      const face = Math.cos(yaw);
+      const turnFade = smoothstep(0.16, 0.56, Math.abs(face));
+      const walkLim = width < 520 ? 0.08 : 1.0;
+      const sniffScale = width < 520 ? 0.82 : 1.0;
+      const sniffOutX = width < 520 ? -facing * 0.12 * dog.size : 0;
+      const walkShift = (isShiba ? st.shibaWalkX : st.btnWalkX) * dog.size * walkLim + sniffOutX;
+      const isLeg = sc.ny > -0.22;
+      const stepPhase = t * 6.8 + (sc.nx > 0 ? 0 : Math.PI);
+      const stepLift = isLeg ? Math.max(0, Math.sin(stepPhase)) * 0.045 * smoothstep(-0.22, -0.02, sc.ny) : 0;
+      const sniffBob = smoothstep(0.18, 0.44, sc.nx * facing) * 0.024 * Math.sin(t * 9.0);
+      const sx = dog.x + walkShift + face * sc.nx * dog.size * sniffScale;
+      const sy = dog.y + (sc.ny - stepLift + sniffBob + 0.01) * dog.size * sniffScale;
+      const sRgb = pal[sc.ch] || pal["#"];
+      const sAlpha = c.sniffPrimary ? (sc.ch === "d" ? 0.88 : 0.95) * (0.25 + 0.75 * turnFade) : 0;
+      const sR = baseR * (sc.ch === "e" ? 1.24 : sc.ch === "n" ? 1.08 : 1.0);
+      finalX += (sx - finalX) * sniffW;
+      finalY += (sy - finalY) * sniffW;
+      finalZ += (sc.depth * 0.18 * Math.abs(face) - finalZ) * sniffW;
+      finalR += (sR - finalR) * sniffW;
+      finalAlpha += (sAlpha - finalAlpha) * sniffW;
+      finalRgb = [
+        finalRgb[0] + (sRgb[0] - finalRgb[0]) * sniffW,
+        finalRgb[1] + (sRgb[1] - finalRgb[1]) * sniffW,
+        finalRgb[2] + (sRgb[2] - finalRgb[2]) * sniffW
+      ];
+    }
+
+    out.x = finalX;
+    out.y = finalY;
+    out.z = finalZ;
+    out.r = finalR;
+    out.alpha = finalAlpha;
+    out.rgb = finalRgb;
     out.shine = 0.42 * sheenWave + (isShiba ? 0.12 * Math.abs(st.shibaBob) * c.tailTip : 0.10 * st.buttonPerk * c.ear);
     out.glow = palette.glow > 0 ? clamp(out.shine * 0.85, 0, 1) : 0;
     if (palette.sprites) {
@@ -957,7 +1178,8 @@
 
     const anyVisible = boxes.meadow.baseY > -30 && boxes.meadow.baseY - boxes.shiba.size * 1.4 < height + 30;
     if (anyVisible) {
-      const st = storyState(reduceMotion ? 0 : time);
+      const tScene = reduceMotion ? 0 : Math.max(0, time - (tugDuration + 1.6));
+      const st = storyState(tScene);
       const useBloom = palette.glow > 0 && palette.sprites !== null;
       const haloScale = width < 520 ? 3.8 : 4.8;
       const haloAlpha = width < 520 ? 0.25 : 0.32;
@@ -977,7 +1199,6 @@
       const ivanMouthX = tug.actualLeftEnd ?? (tugLeftEdge + tug.pullL);
       const btnMouthX = tug.actualRightEnd ?? (tugRightEdge + tug.pullR);
       const mouthY = tug.actualRopeY ?? (ropeYNow + tug.shakeY * 0.65);
-      const tScene = reduceMotion ? 0 : Math.max(0, time - (tugDuration + 1.6));
 
       for (let i = 0; i < TOTAL; i++) {
         const dot = dots[i];
@@ -1125,6 +1346,49 @@
         ctx.beginPath();
         ctx.arc(rX[idx], rY[idx], rR[idx], 0, Math.PI * 2);
         ctx.fill();
+      }
+      // Delicate pink tongue dot during paw-licking + faint scent speck near nose while sniffing!
+      if (!inOpeningTug && !reduceMotion) {
+        const tongueRgb = palette.dark ? "rgb(238,164,172)" : "rgb(206,118,128)";
+        const scentRgb = palette.dark ? "rgb(230,203,140)" : "rgb(148,136,112)";
+        for (const [isShiba, lw, sw, dog, walkX, yaw] of [
+          [true, st.shibaLickW, st.shibaSniffW, boxes.shiba, st.shibaWalkX, st.shibaFaceYaw],
+          [false, st.btnLickW, st.btnSniffW, boxes.button, st.btnWalkX, st.btnFaceYaw]
+        ]) {
+          if (lw > 0.25) {
+            const flick = Math.max(0, Math.sin(tScene * 4.8 + (isShiba ? 0 : 1.4))) ** 1.4;
+            if (flick >= 0.15) {
+              const f = isShiba ? 1 : -1;
+              ctx.globalAlpha = clamp(lw * (0.35 + 0.65 * flick), 0, 0.95);
+              ctx.fillStyle = tongueRgb;
+              ctx.beginPath();
+              ctx.arc(
+                dog.x + f * ((isShiba ? 0.39 : 0.41) + 0.03 * flick) * dog.size,
+                dog.y + (-0.46 + 0.05 * flick) * dog.size,
+                clamp(dog.size * 0.014, 1.0, 1.85),
+                0,
+                Math.PI * 2
+              );
+              ctx.fill();
+            }
+          }
+          if (sw > 0.3) {
+            const walkLim = width < 520 ? 0.08 : 1.0;
+            const sniffScale = width < 520 ? 0.82 : 1.0;
+            const sniffOutX = width < 520 ? -(isShiba ? 1 : -1) * 0.12 * dog.size : 0;
+            const noseDir = (isShiba ? 1 : -1) * Math.cos(yaw);
+            const nx = dog.x + walkX * dog.size * walkLim + sniffOutX + noseDir * dog.size * 0.54 * sniffScale;
+            const ny = dog.y - dog.size * 0.08 * sniffScale;
+            ctx.fillStyle = scentRgb;
+            for (let k = 0; k < 2; k++) {
+              const u = fract(tScene * 0.9 + k * 0.5);
+              ctx.globalAlpha = sw * Math.sin(Math.PI * u) * 0.45;
+              ctx.beginPath();
+              ctx.arc(nx + noseDir * (4 + 8 * u), ny - 10 * u + Math.sin(u * 6 + k) * 2, 0.95, 0, Math.PI * 2);
+              ctx.fill();
+            }
+          }
+        }
       }
       ctx.globalAlpha = 1;
     }
