@@ -74,7 +74,7 @@
       <img src="./shiba-sit.jpg" alt="Male Shiba Inu, 40 lbs, sitting attentively" width="960" height="1280" loading="lazy" />
     </a>
     <figcaption>
-      <strong>[Shiba’s Name]</strong>
+      <strong>Ivan</strong>
       <span>Male Shiba Inu · 40 lbs</span>
     </figcaption>
   </figure>
