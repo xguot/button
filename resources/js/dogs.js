@@ -5,7 +5,7 @@
   // Pre-baked side-profile silhouettes so Safari, Chrome, and Firefox render
   // identical dot lattices without runtime SVG rasterization.
   //   # = main coat   o = cream/white markings   t = tan cheek/brow
-  //   d = dark fur accent   n = nose or pupil   e = blue iris   . = empty/eye/smile
+  //   d = dark fur accent   n = nose or eye   . = empty/smile
   const SHIBA_GRID = [
     ".......................#o",
     "......................oo#...d#",
@@ -54,7 +54,7 @@
     "....##o###dd##o##",
     "....##ott##dd##d",
     "....#o####dd###d#",
-    "....o#.ne#dd###d",
+    "....o#onn#dd###d",
     "..ooot####dd#####",
     ".oooottttttttd###",
     "nnooottttttttdd##",
@@ -94,17 +94,17 @@
     shiba: {
       turns: [34, 96, 163.7, 212],
       visits: [
-        ["treat", 1.3, 15.4], ["water", 18.8, 32], ["chew", 38, 65],
+        ["catch", 9.4, 16.6], ["water", 18.8, 32], ["chew", 38, 65],
         ["sleep", 69, 94, "side"], ["kong", 100, 118],
         ["treat", 123, 137], ["kong", 142, 161], ["water", 168, 181],
-        ["chew", 185, 210], ["sleep", 216, 238, "stretch"]
+        ["catch", 182.5, 188.6], ["chew", 190, 210], ["sleep", 216, 238, "stretch"]
       ]
     },
     button: {
       turns: [0.52, 59.5, 116.5, 193],
       visits: [
-        ["chew", 3.6, 27], ["sleep", 31, 56, "back"], ["kong", 64, 81],
-        ["treat", 86, 97.7], ["water", 102, 114],
+        ["catch", 2.55, 8.35], ["chew", 9.55, 27], ["sleep", 31, 56, "back"], ["kong", 64, 81],
+        ["catch", 86, 93.5], ["water", 102, 114],
         ["chew", 120, 146], ["water", 150, 163], ["sleep", 166, 191, "side"],
         ["kong", 197.5, 215], ["treat", 220, 232]
       ]
@@ -119,6 +119,15 @@
     "oyy...yyo",
     "oo.....oo"
   ];
+  const SNACKS = [
+    TREAT_GRID,
+    [".rr.rr.", "rorrhhr", "rhhhhhr", ".rhhhr.", "..rhr..", "...r..."],
+    ["..yyy...y", ".oyyyy.yy", "ybbyyyyyy", ".yyyyy.yy", "..yyy...y"]
+  ];
+  // Sample once per page. The routine clock selects each throw, so pausing
+  // or resizing in flight cannot change the biscuit or its arrival time.
+  const snackSeed = Math.random();
+
   const ANTLER_GRID = [
     ".t..t...t.",
     ".i..i..i..",
@@ -150,6 +159,13 @@
     "wccssccww",
     ".wcccccw.",
     "..wwwww.."
+  ];
+  const WINTER_BOWL_GRID = [
+    ".gaaaaag.",
+    "ggggggggg",
+    "smlmmlmms",
+    ".smlmmms.",
+    "..ggggg.."
   ];
   const Z_SMALL = [
     "zzzz",
@@ -189,7 +205,16 @@
   function buildDailyProps() {
     const pts = [];
     for (const dog of ["shiba", "button"]) {
-      // 1. Golden bone biscuit treat near mouth + 3 happy crumb sparkles
+      // Center the airborne biscuits on their spin axis, unlike the props
+      // that rest on the pillow with their bottom row at the anchor.
+      SNACKS.forEach((grid, idx) => {
+        const step = 0.027;
+        for (const pt of buildPropGrid(grid, "catch", dog, step, false, {idx})) {
+          pt.ly += grid.length * step / 2;
+          pts.push(pt);
+        }
+      });
+      // 1. Golden bone biscuit near the mouth and three crumbs
       for (const p of buildPropGrid(TREAT_GRID, "treat", dog, 0.024, false)) pts.push(p);
       for (let i = 0; i < 3; i++) {
         pts.push({kind: "prop", scene: "treat", dog, ch: i === 0 ? "o" : "y", lx: 0, ly: 0, sub: "crumb", idx: i, seed: fract(0.23 + i * 0.31)});
@@ -202,8 +227,9 @@
       }
       // 3. Classic red rubber peanut-butter Kong
       for (const p of buildPropGrid(KONG_GRID, "kong", dog, 0.032, false)) pts.push(p);
-      // 4. Ceramic water bowl + 3 animated aqua droplets + pink lapping tongue dot
-      for (const p of buildPropGrid(BOWL_GRID, "water", dog, 0.033, false)) pts.push(p);
+      // 4. Ivan's ceramic bowl and Winter's yellow-trimmed steel bowl.
+      const bowl = dog === "shiba" ? BOWL_GRID : WINTER_BOWL_GRID;
+      for (const p of buildPropGrid(bowl, "water", dog, 0.033)) pts.push(p);
       for (let i = 0; i < 3; i++) {
         pts.push({kind: "prop", scene: "water", dog, ch: "a", lx: (i - 1) * 0.055, ly: 0, sub: "drop", idx: i, seed: fract(0.17 + i * 0.29)});
       }
@@ -503,8 +529,7 @@
         kind, ch, part, x, y, gx, gy, z, lateral, leg, coat, skin: [],
         depth,
         along: clamp((x - y * 0.45 + 0.72) / 1.55, 0, 1),
-        isEye: facesRight ? gy === 7 && (gx === 28 || gx === 29)
-          : gy === 8 && (gx === 7 || gx === 8),
+        isEye: ch === "n" && gy === (facesRight ? 7 : 8),
         seed: fract(Math.sin(gx * 12.9898 + gy * 78.233) * 43758.5453)
       };
     }), w, h);
@@ -525,10 +550,9 @@
       "o": parseHex(cs.getPropertyValue("--button-white"), dark ? [238, 242, 245] : [130, 152, 168]),
       "t": parseHex(cs.getPropertyValue("--button-tan"), dark ? [203, 141, 95] : [159, 99, 58]),
       "d": parseHex(cs.getPropertyValue("--button-dark"), dark ? [82, 104, 120] : [48, 66, 80]),
-      "e": parseHex(cs.getPropertyValue("--button-eye"), dark ? [125, 206, 255] : [46, 150, 212]),
-      "n": dark ? [30, 34, 38] : [28, 32, 36],
-      pupil: [4, 7, 10]
+      "n": dark ? [30, 34, 38] : [28, 32, 36]
     };
+    const aqua = parseHex(cs.getPropertyValue("--meadow-aqua"), dark ? [134, 194, 223] : [51, 120, 152]);
     const meadowLight = parseHex(cs.getPropertyValue("--meadow-light"), dark ? [178, 203, 182] : [130, 160, 137]);
     const dandelion = parseHex(cs.getPropertyValue("--dandelion"), dark ? [230, 203, 140] : [184, 140, 66]);
     const toy = {
@@ -550,7 +574,7 @@
     const needle = {
       ivory:  dark ? [214, 210, 200]: [193, 181, 163],
       indigo: button["#"],
-      aqua:   button.e,
+      aqua,
       taupe:  dark ? [168, 152, 136]: [150, 136, 122],
       trim:   parseHex(cs.getPropertyValue("--secondary"), slate)
     };
@@ -566,7 +590,10 @@
       p: dark ? [228, 178, 104] : [184, 128, 58],   // peanut butter swirl
       c: slate,                                    // ceramic bowl body
       s: dark ? [168, 188, 202] : [132, 156, 174],  // ceramic glaze stripe
-      a: button.e,                                 // cool shimmering water
+      g: dark ? [255, 218, 110] : [216, 161, 26],  // yellow rim and foot
+      m: dark ? [197, 211, 220] : [142, 157, 169],  // brushed steel
+      l: dark ? [245, 249, 250] : [186, 199, 208],  // reflected light
+      a: aqua,                                     // cool shimmering water
       r: dark ? [228, 130, 130] : [206, 98, 106],   // pink lapping tongue
       z: dark ? [224, 214, 186] : [132, 118, 100]   // sleepy z glyphs
     };
@@ -644,8 +671,6 @@
     });
   }
 
-  const winterPupil = items.findIndex(c => c.kind === "button" && c.isEye && c.ch === "n");
-  const winterIris = items.findIndex(c => c.kind === "button" && c.isEye && c.ch === "e");
   const TOTAL = items.length;
   const dots = items.map(cell => ({
     cell,
@@ -1083,6 +1108,7 @@
   function pillowPoint(ds, c) {
     const p = coatPoint(ds.pose, c);
     let x = p.x, y = p.y, depth = 0;
+    if (ds.toss) y -= ds.toss.lift;
     const {side, stretch, fold} = ds;
     const fur = c.coat;
     if (fold) {
@@ -1116,6 +1142,34 @@
     return {x, y, depth};
   }
 
+  function catchMotion(shiba, outward, visit, tc) {
+    const seed = fract(snackSeed + visit * 0.618034);
+    const age = tc - (2.05 + 0.65 * seed);
+    const flight = outward ? 1.32 : 1.02;
+    const u = clamp(1 + age / flight, 0, 1);
+    const hop = shiba ? 0 : outward ? 0.115 : 0.047;
+    const air = clamp((age + 0.20) / 0.40, 0, 1);
+    const lift = 4 * air * (1 - air) * hop;
+    const load = smoothstep(-0.67, -0.39, age) * (1 - smoothstep(-0.39, -0.20, age));
+    const land = smoothstep(0.2, 0.34, age) * (1 - smoothstep(0.34, 0.78, age));
+    const tuck = (shiba ? 0.05 : 0.16) * (load + 0.86 * land);
+    const track = smoothstep(0.06, 0.80, u) * (1 - quintic((age - 0.07) / 0.68));
+    const rise = smoothstep(-0.39, -0.06, age) * (1 - smoothstep(0.06, 0.33, age));
+    const snap = smoothstep(-0.29, -0.04, age) * (1 - smoothstep(0, 0.12, age));
+    const chew = smoothstep(0.12, 0.46, age) * (1 - smoothstep(1.65, 2.43, age));
+    const pitch = outward ? -0.48 : -0.67;
+    const spine = shiba ? -0.065 : -0.14;
+    return {
+      age, u, outward, lift, tuck, track, rise, snap, chew, pitch, spine,
+      snack: Math.floor(seed * SNACKS.length),
+      spin: (1 - u) * (seed < 0.5 ? -1 : 1) * (2.4 + 2.8 * seed),
+      // Solve the landing point at peak reach, independent of the live
+      // head while it is still tracking the incoming biscuit.
+      aim: dogPose(shiba, spine, pitch, 0, 0, 0).mouth,
+      peak: hop
+    };
+  }
+
   function dogSchedule(dog, t) {
     const isShiba = dog === "shiba";
     const routine = ROUTINES[dog];
@@ -1134,6 +1188,8 @@
     const [activity, start, end, style] = visit || ["idle", 0, 0];
     const tc = clock - start;
     const duration = end - start;
+    const toss = activity === "catch"
+      ? catchMotion(isShiba, facing === (isShiba ? -1 : 1), t - tc, tc) : null;
     const winEnv = (a, b, fade) => smoothstep(a, a + fade, tc) * (1 - smoothstep(b - fade, b, tc));
 
     // Let the object settle and the ears prick before the elbows fold.
@@ -1166,7 +1222,7 @@
     const rest = quintic(nap / 2.88) * (1 - quintic((nap - wakeAt) / 3.12));
     const sleepTuck = quintic((nap - 1.71) / 2.48) * (1 - quintic((nap - wakeAt) / 1.88));
     const sleepAmt = smoothstep(2.85, 4.65, nap) * (1 - smoothstep(wakeAt - 0.47, wakeAt + 0.83, nap));
-    const lie = Math.max(reach, down, rest);
+    const lie = Math.max(reach, down, rest, toss ? toss.tuck : 0);
     const side = style === "side" || style === "back" ? winEnv(6.62, wakeAt - 0.24, 2.48) : 0;
     const belly = style === "back" ? winEnv(11.42, 18.62, 2.24) : 0;
 
@@ -1183,21 +1239,31 @@
     const lap = 0.5 - 0.5 * Math.cos(2 * Math.PI * lapPhase);
     const munch = 0.5 + 0.5 * Math.sin(t * (isShiba ? 9.3 : 11.5) + 0.74 * Math.sin(phase));
     const bend = sleepTuck * (isShiba ? 0.12 : 0.19);
-    const spine = 0.83 * lie + 0.295 * sleepTuck + 0.24 * reach + 0.008 * breath
+    let spine = 0.83 * lie + 0.295 * sleepTuck + 0.24 * reach + 0.008 * breath
       + 0.096 * chewGnaw + 0.062 * waterLap + 0.055 * kongPlay;
-    const pitch = 0.235 * lie + 0.12 * notice + quiet * (0.03 * Math.sin(t * 0.81) + look * 0.09)
+    let pitch = 0.235 * lie + 0.12 * notice + quiet * (0.03 * Math.sin(t * 0.81) + look * 0.09)
       + treatMunch * (0.05 + 0.08 * munch)
       + chewGnaw * (0.355 + 0.065 * bite)
       + kongPlay * (0.25 + 0.027 * sniff)
       + waterLap * (0.325 + 0.025 * lap)
       + sleepTuck * (isShiba ? 0.162 : 0.075) + 0.56 * reach;
-    const wag = ((isShiba ? 0.04 : 0.075) * Math.sin(t * (isShiba ? 2.1 : 2.9))
+    let wag = ((isShiba ? 0.04 : 0.075) * Math.sin(t * (isShiba ? 2.1 : 2.9))
       + (treatAmt * 0.12 + kongPlay * 0.08) * Math.sin(t * (isShiba ? 6.8 : 8.3)))
       * (1 - sleepTuck);
     const ears = 0.09 * notice + 0.05 * treatAmt - 0.58 * sleepTuck - 0.07 * side - 0.09 * belly + 0.035 * sniff * quiet;
-    const jawOpen = 0.085 * (treatMunch * (1 - munch) + chewGnaw * (1 - bite)) + 0.09 * waterLap * lap;
+    let jawOpen = 0.085 * (treatMunch * (1 - munch) + chewGnaw * (1 - bite)) + 0.09 * waterLap * lap;
+    let pawLift = 0;
+    if (toss) {
+      // Keep the hindquarters planted during the windup. The front paws
+      // fold at the elbows as the chest rises, then reach for the cushion.
+      spine += (toss.spine - spine) * toss.rise;
+      pitch += (toss.pitch - pitch) * toss.track + 0.105 * toss.chew * munch;
+      jawOpen += 0.22 * toss.snap + 0.085 * toss.chew * (1 - munch);
+      pawLift = (isShiba ? 0.018 : 0.093) * toss.rise;
+      wag += 0.15 * (toss.track + toss.chew) * Math.sin(8.4 * t);
+    }
     const tail = wag - (isShiba ? 0.13 : 0.82) * sleepTuck;
-    const pose = dogPose(isShiba, spine, pitch, lie, tail, ears, {jawOpen, bend, settle: sleepTuck});
+    const pose = dogPose(isShiba, spine, pitch, lie, tail, ears, {jawOpen, bend, pawLift, settle: sleepTuck});
     const yaw = Math.PI * turn;
     // Roll onto a flank, then optionally onto the back. Return by
     // reversing the same motion before pushing up through the elbows.
@@ -1216,7 +1282,7 @@
     }) : null;
     const blink = smoothstep(0.984, 1, Math.cos(t * (isShiba ? 1.29 : 1.63) + Math.sin(t * 0.43) + 2));
     const state = {
-      facing, pickup, turn, side, belly, legs, stretch: sleepTuck,
+      facing, pickup, toss, turn, side, belly, legs, stretch: sleepTuck,
       rollCos: Math.cos(roll), rollSin: Math.sin(roll), support: 0, fold: lie,
       loft: (isShiba ? 0.083 : 0.116) - 0.041 * sleepTuck + 0.008 * breath,
       yaw, turnSin: Math.sin(yaw),
@@ -1238,9 +1304,29 @@
     return state;
   }
 
+  // Use a ballistic path to a fixed intercept. After contact the biscuit
+  // travels with the muzzle through the landing and disappears on the bite.
+  function placeSnack(ds, dog) {
+    const a = ds.toss;
+    const f = ds.facing;
+    const {u, age, aim} = a;
+    const x = f * (aim.x - 0.10), y = aim.y - 0.029 - a.peak;
+    const room = (f > 0 ? width - dog.x : dog.x) / dog.size;
+    const fromX = a.outward ? f * Math.min(3.6, room + 0.16) : x + 0.22 * f;
+    const fromY = a.outward ? -0.59 : (boxes.cy - boxes.R - 23 - dog.y) / dog.size;
+    const arc = a.outward ? 0.39 : 0.22 * (y - fromY);
+    a.x = age < 0 ? fromX + (x - fromX) * u : f * (ds.pose.mouth.x - 0.10);
+    a.y = age < 0 ? fromY + (y - fromY) * u - 4 * arc * u * (1 - u)
+      : ds.pose.mouth.y - 0.029 - a.lift;
+    a.eaten = smoothstep(0.02, 0.62, age);
+    a.alpha = smoothstep(0, 0.09, u) * (1 - a.eaten);
+  }
+
   function storyState(t) {
     const shiba = dogSchedule("shiba", t);
     const button = dogSchedule("button", t);
+    if (shiba.toss) placeSnack(shiba, boxes.shiba);
+    if (button.toss) placeSnack(button, boxes.button);
     const tc = t % 38;
     const puffU = clamp((tc - 16.0) / 7.8, 0, 1);
     const puffActive = tc >= 16.0 && tc <= 23.8;
@@ -1265,7 +1351,24 @@
       const mouthY = ds.pose.mouth.y - 0.029;
       let vis = 0, ax = mouthX, ay = -0.020, dx = 0, dy = 0, scale = 1, glowBoost = 0, shine = 0;
       let angle = 0;
-      if (c.scene === "treat") {
+      if (c.scene === "catch") {
+        const a = ds.toss;
+        if (a && a.snack === c.idx) {
+          ax = a.x;
+          ay = a.y;
+          vis = a.alpha;
+          angle = f * a.spin;
+          scale = 1 - 0.64 * a.eaten;
+          shine = 0.12 * vis;
+        }
+      } else if (c.sub === "crumb" && ds.toss) {
+        const age = clamp((ds.toss.age - 0.16 - c.idx * 0.12) / 0.54, 0, 1);
+        ax = ds.toss.x;
+        ay = ds.toss.y;
+        dx = f * (0.04 + c.idx * 0.05) * age;
+        dy = -0.18 * age + 0.46 * age ** 2;
+        vis = Math.sin(Math.PI * age);
+      } else if (c.scene === "treat") {
         const plate = isShiba ? 0.56 : 0.52;
         ax = f * plate + (mouthX + f * 0.038 - f * plate) * ds.pickup;
         ay += (mouthY + 0.072 - ay) * ds.pickup;
@@ -1416,8 +1519,7 @@
     const sheenWave = Math.exp(-(((c.along - 1.55 * sheenPhase + 0.24) * 6.8) ** 2));
     const {x, y, depth} = pillowPoint(ds, c);
     const f = ds.facing;
-    const winterEye = !isShiba && c.isEye;
-    const baseRgb = winterEye && c.ch === "n" ? pal.pupil : pal[c.ch] || pal["#"];
+    const baseRgb = pal[c.ch] || pal["#"];
     const eyeClose = c.isEye ? ds.eyeClose : 0;
     const lidA = pal["#"], lidB = pal["d"];
     const rgb = eyeClose > 0.01
@@ -1430,39 +1532,21 @@
 
     const baseR = clamp(dog.size * 0.0084, palette.dark ? 0.56 : 0.64, 1.16);
     const depthSize = 0.90 + 0.16 * c.depth + 0.14 * sheenWave;
-    const accentR = winterEye ? 1 : c.ch === "o" ? 1.02 : c.ch === "n" ? 1.10 : c.ch === "d" ? 0.92 : 1.0;
+    const accentR = c.ch === "o" ? 1.02 : c.ch === "n" ? 1.10 : c.ch === "d" ? 0.92 : 1.0;
 
     out.x = dog.x + f * (x - 0.10) * dog.size;
     out.y = dog.y + (y - 0.029) * dog.size;
     out.z = depth + (c.depth * 0.18 + (c.ch === "o" ? 0.04 : 0) + (isShiba ? 0.02 : 0.01));
     out.r = baseR * depthSize * accentR * (1 + ds.fold * (0.26 * c.coat.back + 0.12 * c.coat.bib + 0.10 * ds.rollSin));
     out.alpha = (c.ch === "d" ? 0.86 : 0.94) * (0.90 + 0.10 * c.depth);
-    if (winterEye) out.alpha += (1 - out.alpha) * (1 - eyeClose);
     out.rgb = rgb;
-    out.shine = winterEye ? 0 : 0.42 * sheenWave + (c.part.startsWith("ear") ? 0.10 * ds.treatAmt : 0);
+    out.shine = 0.42 * sheenWave + (c.part.startsWith("ear") ? 0.10 * ds.treatAmt : 0);
     out.glow = palette.glow > 0 ? clamp(out.shine * 0.85, 0, 1) : 0;
     if (palette.sprites) {
       out.sprite = isShiba
         ? (c.ch === "o" ? palette.sprites.cream : palette.sprites.shiba)
-        : (c.ch === "e" || c.ch === "o" ? palette.sprites.white : palette.sprites.merle);
+        : (c.ch === "o" ? palette.sprites.white : palette.sprites.merle);
     }
-  }
-
-  // Bring the two projected dots together at the edge of the pupil.
-  // Leave their grid positions intact for blinks, sleep and the flight.
-  function styleWinterEye(open) {
-    const p = winterPupil, i = winterIris;
-    const dx = rX[i] - rX[p], dy = rY[i] - rY[p];
-    const gap = Math.hypot(dx, dy);
-    const size = rR[p] + rR[i];
-    const amount = open * (1 - smoothstep(2 * size, 3 * size, gap));
-    rR[p] *= 1 + 0.52 * amount;
-    rR[i] *= 1 - 0.28 * amount;
-    const inset = amount * Math.max(0, 1 - (rR[p] + 0.48 * rR[i]) / Math.max(gap, 0.01));
-    rX[p] += dx * inset * 0.4;
-    rY[p] += dy * inset * 0.4;
-    rX[i] -= dx * inset * 0.6;
-    rY[i] -= dy * inset * 0.6;
   }
 
   function packColor(rgb) {
@@ -1531,6 +1615,7 @@
       for (let i = 0; i < TOTAL; i++) {
         const dot = dots[i];
         const c = dot.cell;
+        if (c.scene === "catch" && st[c.dog].toss?.snack !== c.idx) continue;
         const isDog = c.kind === "shiba" || c.kind === "button";
         evaluateTarget(dot, tScene, st, target);
 
@@ -1605,8 +1690,6 @@
         }
         rOrder[rCount++] = i;
       }
-
-      styleWinterEye(1 - st.button.eyeClose);
 
       // Sort back-to-front so meadow arc & ambient motes tuck delicately behind Ivan & Button.
       const slice = rOrder.slice(0, rCount);
