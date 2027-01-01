@@ -37,6 +37,7 @@
 
 #+html: <span id="internships-heading"></span>
 
+- *Cato Institute* — Incoming Health Policy Studies intern, January–April 2027.
 - *U.S. Government Accountability Office (GAO)* — Healthcare policy intern on Medicare appeals and CMS oversight.
 - *UVA Office of the Vice President for Research* — Research communication intern translating scientific and public health work.
 

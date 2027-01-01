@@ -1,6 +1,15 @@
 #+title: Internships
 #+setupfile: setup.org
-#+description: Healthcare policy and research internships held by Ruoyu (Lucy) Wu.
+#+description: Ruoyu (Lucy) Wu’s internships in health policy and research.
+
+* Cato Institute — Health Policy Studies
+  :PROPERTIES:
+  :CUSTOM_ID: cato
+  :END:
+
+/Incoming Health Policy Studies Intern · Washington, DC · Jan 2027–Apr 2027/
+
+I’ll track federal and state proposals affecting health insurance and prescription drugs, then summarize key developments in weekly briefing memos for Cato scholars. I’ll also check claims in draft policy analyses against government data and published studies.
 
 * U.S. Government Accountability Office (GAO) — Health Care Team
   :PROPERTIES:

@@ -39,7 +39,7 @@ B.A. candidate in Public Policy and Leadership, University of Virginia \\
   :CUSTOM_ID: experience
   :END:
 
-- See [[file:internships.org][internships]] for *U.S. GAO* and *UVA OVPR*.
+- See [[file:internships.org][internships]] for the *Cato Institute*, *U.S. GAO*, and *UVA OVPR*.
 - See [[file:experience.org][experience]] for *UVA Statistics*, *Erisir Lab*, *FISH*, *Cube360*, and *Karsh Institute*.
 
 * Skills, Certifications & Languages
