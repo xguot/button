@@ -74,6 +74,22 @@ nav#main {
   text-wrap: balance;
 }
 
+.home-intro h1 sup {
+  font: 400 0.8rem/0 var(--sans);
+  letter-spacing: 0;
+  margin-left: 0.15em;
+  vertical-align: super;
+}
+
+.home-intro h1 sup a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 1.5rem;
+  min-height: 1.5rem;
+  text-decoration: none;
+}
+
 #content .home-intro p {
   max-width: 34rem;
   margin: 0.95rem auto;
