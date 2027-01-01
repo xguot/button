@@ -119,8 +119,8 @@ nav#main {
 .home-thread {
   position: relative;
   width: min(62vw, 15.8rem);
-  height: 6.4rem;
-  margin: 0.4rem auto 0.95rem;
+  height: 7.0rem;
+  margin: 0.45rem auto 0.95rem;
   pointer-events: auto;
   touch-action: pan-y;
   cursor: grab;

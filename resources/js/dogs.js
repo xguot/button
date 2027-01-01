@@ -702,6 +702,7 @@
   let focusAmt = 0, focusKind = "", lookGoal = 0, look = 0;
   const wake = {x: 0, y: 0, vx: 0, vy: 0, strength: 0, touch: false, ts: 0};
   const PAW_TRAVEL = 0.108;
+  const DESKTOP_DOG_SIZE = 128;
   const RELEASE = 4.65;
   const FLIGHT = 0.40;
   const BUTTON_START = RELEASE + 1.46;
@@ -909,7 +910,7 @@
     const rightRoom = Math.max(0, width - duoRect.right - 14);
     const flank = Math.min(leftRoom, rightRoom);
     // Keep the cushions and extended paws clear of the portrait and viewport edges.
-    const shibaSize = clamp(Math.min(flank / (width < 520 ? 1.58 : 1.50), duoRect.height * 0.92), 38, 128);
+    const shibaSize = clamp(Math.min(flank / (width < 520 ? 1.58 : 1.50), duoRect.height * 0.92), 38, DESKTOP_DOG_SIZE);
     const buttonSize = shibaSize * 0.90;
     const shibaX = clamp(duoRect.left - shibaSize * (width < 520 ? 0.74 : 0.78) - (width < 520 ? 10 : 18), shibaSize * 0.71 + 6, duoRect.left - shibaSize * 0.71 - 6);
     const buttonX = clamp(duoRect.right + buttonSize * (width < 520 ? 0.76 : 0.80) + (width < 520 ? 10 : 18), duoRect.right + buttonSize * 0.71 + 6, width - buttonSize * 0.71 - 6);
@@ -1605,7 +1606,7 @@
       if (opening) {
         // Reserve room for the full arc of Winter's tail, including on phones.
         const room = Math.min(rope.x, width - rope.x) - (OUTER_BALL + SLIP) * rope.step - 7;
-        const size = Math.min(width < 520 ? 74 : 112, room / 1.53, tr.height * 1.05);
+        const size = Math.min(width < 520 ? 74 : DESKTOP_DOG_SIZE, room / 1.53, tr.height * 1.16);
         starts = {
           shiba: openingDog(true, time, rope, motion, size),
           button: openingDog(false, time, rope, motion, size)
