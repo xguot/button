@@ -36,7 +36,7 @@
   (file-name-directory (expand-file-name (or load-file-name buffer-file-name))))
 (defconst site-org-dir (expand-file-name "org/" site-root))
 (defconst site-public-dir (expand-file-name "public/" site-root))
-(defconst site-url "https://xguot.github.io/button")
+(defconst site-url "https://ibutton.site")
 (defconst site-title "Ruoyu Wu")
 (defconst site-default-description
   "Ruoyu Wu — public policy and leadership at the University of Virginia, focused on health policy, economics, and federal oversight.")
@@ -263,6 +263,8 @@
 
 (defun site-publish-all ()
   (org-publish "site" t)
+  (copy-file (expand-file-name "static/CNAME" site-root)
+             (expand-file-name "CNAME" site-public-dir) t)
   (site-generate-sitemap))
 
 (defun site-collect-ids (html-file)
@@ -279,7 +281,7 @@
         (html-files (directory-files-recursively site-public-dir "\\.html$")))
     (cl-flet ((fail (fmt &rest args) (push (apply #'format fmt args) errs)))
       (dolist (rel '(".nojekyll" "index.html" "experience.html" "internships.html"
-                     "about.html" "cv.html" "404.html" "sitemap.xml" "robots.txt"
+                     "about.html" "cv.html" "404.html" "sitemap.xml" "robots.txt" "CNAME"
                      "Ruoyu_Wu_CV.pdf"
                      "favicon.svg" "resources/js/dogs.js"
                      "resources/style/org.css" "resources/style/index.css"
