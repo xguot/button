@@ -161,10 +161,13 @@
             "<meta name=\"theme-color\" content=\"#3f596a\" media=\"(prefers-color-scheme: light)\" />"
             "<meta name=\"theme-color\" content=\"#141413\" media=\"(prefers-color-scheme: dark)\" />"
             (format "<link rel=\"canonical\" href=\"%s\" />" (site-esc canonical))
+            (format "<meta property=\"og:site_name\" content=\"%s\" />" (site-esc site-title))
             (format "<meta property=\"og:title\" content=\"%s\" />" (site-esc full-title))
             "<meta property=\"og:type\" content=\"website\" />"
             (format "<meta property=\"og:url\" content=\"%s\" />" (site-esc canonical))
             (format "<meta property=\"og:description\" content=\"%s\" />" (site-esc desc))
+            (when home
+              "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"WebSite\",\"name\":\"Ruoyu Wu\",\"alternateName\":[\"Ruoyu (Lucy) Wu\",\"ibutton.site\"],\"url\":\"https://ibutton.site/\"},{\"@type\":\"Person\",\"name\":\"Ruoyu Wu\",\"alternateName\":\"Lucy Wu\",\"url\":\"https://ibutton.site/\",\"sameAs\":[\"https://www.linkedin.com/in/lucyruoyuwu/\"]}]}</script>")
             (format "<link rel=\"icon\" type=\"image/svg+xml\" href=\"%s/favicon.svg\" />" root)
             (format "<link rel=\"stylesheet\" href=\"%s/resources/style/org.css?v=%s\" type=\"text/css\" />"
                     root (site-asset-version "resources/style/org.css"))
